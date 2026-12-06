@@ -2,6 +2,11 @@ package com.mrcrayfish.furniture;
 
 import com.mrcrayfish.furniture.block.FurnitureBlock;
 import com.mrcrayfish.furniture.block.InteractiveFurnitureBlock;
+import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
+import com.mrcrayfish.furniture.storage.FurnitureStorage;
+import net.minecraft.world.level.block.EntityBlock;
+import com.mrcrayfish.furniture.storage.StorageBlockEntity;
+import net.minecraft.world.level.block.Block;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -11,6 +16,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.loot.LootTable;
+import java.util.Map;
 
 /**
  * Runtime sanity check executed once a server finished starting. It verifies that the data driven
@@ -87,6 +93,27 @@ public final class FurnitureSelfTest
             fail("only " + recipes + " recipes were loaded");
         }
 
+        int storage = 0;
+        for(Map.Entry<String, Block> entry : FurnitureRegistry.blocks().entrySet())
+        {
+            boolean expected = FurnitureStorage.isStorage(entry.getKey());
+            boolean actual = entry.getValue() instanceof EntityBlock;
+            if(expected != actual)
+            {
+                fail("storage mismatch for " + entry.getKey() + " (expected " + expected + ")");
+            }
+            if(actual)
+            {
+                storage++;
+            }
+            if(expected && FurnitureBlockEntities.storageType().isValid(entry.getValue().defaultBlockState()) == false)
+            {
+                fail("block entity type does not accept " + entry.getKey());
+            }
+        }
+
+        checkContainers();
+
         int seats = 0;
         for(String id : FurnitureRegistry.blocks().keySet())
         {
@@ -100,10 +127,53 @@ public final class FurnitureSelfTest
         {
             FurnitureMod.LOGGER.info("Self test passed: {} blocks, {} states ({} with an empty collision shape), {} items, {} recipes, {} seat blocks",
                     FurnitureRegistry.blocks().size(), states, emptyShapes, FurnitureRegistry.items().size(), recipes, seats);
+            FurnitureMod.LOGGER.info("Self test storage: {} container blocks backed by block entity type {}", storage,
+                    BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(FurnitureBlockEntities.storageType()));
         }
         else
         {
             FurnitureMod.LOGGER.error("Self test reported {} problem(s)", failures);
+        }
+    }
+
+    /**
+     * Exercises the generic storage block entity without a level: slot writes, partial removal,
+     * clearing and stack size clamping.
+     */
+    private static void checkContainers()
+    {
+        Block cabinet = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "cabinet_oak"));
+        Block fridge = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "fridge"));
+        if(cabinet == null || fridge == null)
+        {
+            fail("storage test blocks are missing");
+            return;
+        }
+        StorageBlockEntity storage = new StorageBlockEntity(FurnitureBlockEntities.storageType(),
+                net.minecraft.core.BlockPos.ZERO, cabinet.defaultBlockState(), 27);
+        if(storage.getContainerSize() != 27 || !storage.isEmpty())
+        {
+            fail("fresh storage container is not empty with 27 slots");
+        }
+        storage.setItem(3, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.STONE, 64));
+        if(storage.getItem(3).getCount() != 64)
+        {
+            fail("storage container did not keep the inserted stack");
+        }
+        net.minecraft.world.item.ItemStack removed = storage.removeItem(3, 24);
+        if(removed.getCount() != 24 || storage.getItem(3).getCount() != 40)
+        {
+            fail("storage container split stacks incorrectly");
+        }
+        storage.setItem(4, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.DIRT, 100));
+        if(storage.getItem(4).getCount() > storage.getMaxStackSize())
+        {
+            fail("storage container did not clamp the stack size");
+        }
+        storage.clearContent();
+        if(!storage.isEmpty())
+        {
+            fail("storage container did not clear its content");
         }
     }
 

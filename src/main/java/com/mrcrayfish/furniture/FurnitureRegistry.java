@@ -3,6 +3,9 @@ package com.mrcrayfish.furniture;
 import com.mrcrayfish.furniture.block.FurnitureBlock;
 import com.mrcrayfish.furniture.block.InteractiveFurnitureBlock;
 import com.mrcrayfish.furniture.data.FurnitureData;
+import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
+import com.mrcrayfish.furniture.storage.FurnitureStorage;
+import com.mrcrayfish.furniture.storage.StorageFurnitureBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -47,9 +50,19 @@ public final class FurnitureRegistry
             Identifier identifier = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, id);
             BlockBehaviour.Properties properties = createProperties(id)
                     .setId(ResourceKey.create(Registries.BLOCK, identifier));
-            FurnitureBlock block = InteractiveFurnitureBlock.isInteractive(id)
-                    ? InteractiveFurnitureBlock.create(definition, properties)
-                    : FurnitureBlock.create(definition, properties);
+            FurnitureBlock block;
+            if(FurnitureStorage.isStorage(id))
+            {
+                block = StorageFurnitureBlock.create(definition, properties, FurnitureStorage.rows(id));
+            }
+            else if(InteractiveFurnitureBlock.isInteractive(id))
+            {
+                block = InteractiveFurnitureBlock.create(definition, properties);
+            }
+            else
+            {
+                block = FurnitureBlock.create(definition, properties);
+            }
             Registry.register(BuiltInRegistries.BLOCK, identifier, block);
             BLOCKS.put(id, block);
         }
@@ -78,6 +91,10 @@ public final class FurnitureRegistry
             ITEMS.put(id, item);
         }
         InteractiveFurnitureBlock.buildTogglePartners(BLOCKS.keySet());
+        FurnitureBlockEntities.register(BLOCKS.entrySet().stream()
+                .filter(entry -> entry.getValue() instanceof StorageFurnitureBlock)
+                .map(Map.Entry::getValue)
+                .toList());
         BLOCKS.values().stream().filter(FurnitureBlock.class::isInstance)
                 .map(FurnitureBlock.class::cast).forEach(FurnitureBlock::initializeShapes);
     }

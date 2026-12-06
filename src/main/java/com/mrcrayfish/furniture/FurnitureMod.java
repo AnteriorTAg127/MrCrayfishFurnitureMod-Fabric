@@ -1,6 +1,7 @@
 package com.mrcrayfish.furniture;
 
 import com.mrcrayfish.furniture.data.FurnitureData;
+import com.mrcrayfish.furniture.sound.FurnitureSounds;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
@@ -25,6 +26,7 @@ public class FurnitureMod implements ModInitializer
         data = FurnitureData.load("/data/cfm/furniture.json");
         LOGGER.info("Loaded {} furniture blocks and {} items", data.blocks().size(), data.items().size());
         FurnitureRegistry.register(data);
+        FurnitureSounds.register();
         FurnitureSelfTest.register();
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, FurnitureRegistry.TAB_KEY, FabricCreativeModeTab.builder()
                 .title(Component.translatable("itemGroup.cfm.furniture"))

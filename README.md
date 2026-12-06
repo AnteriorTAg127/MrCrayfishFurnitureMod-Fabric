@@ -22,10 +22,15 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Crafting recipes (430) converted from the 1.12 JSON format | done |
 | Loot tables (blocks drop themselves) | done |
 | Translations (15 locales) converted from `.lang` to JSON | done |
-| Block behaviours (seating, storage GUIs, oven/microwave/fridge, blinds, lights, doors) | pending |
-| Block entities and their renderers (49 tile entities upstream) | pending |
+| Sittable blocks (24 chairs, stools, couches, benches) riding an invisible seat entity | done |
+| Toggle blocks (lights, blinds, doors, taps, bins, toasters …) with their original sounds | done |
+| Dyeable furniture (16 colours collapsed onto one block per family) | done |
+| Storage blocks (47 cabinets, fridges, freezers, ovens, crates …) backed by one generic block entity and container menu | done |
+| Sound effects (28 `sounds.json` events, ogg files, subtitles) | done |
+| Runtime self test (states, shapes, items, loot tables, recipes, containers) | done |
+| Block-specific simulation (oven cooking, toaster timer, dishwasher cycles, TV, computer) | pending |
+| Custom block entity renderers for items held by furniture | pending |
 | Items (hammer, knife, soap, drinks, packages, …) — registered, no behaviour yet | partial |
-| Sounds | pending |
 
 ## How the conversion works
 
@@ -35,6 +40,7 @@ upstream 1.12.2 resources by the scripts in `tools/`:
 ```bash
 python3 tools/convert_assets.py        # blockstates, models, textures, shapes, loot tables
 python3 tools/convert_recipes_lang.py  # recipes and lang files
+python3 tools/convert_sounds.py        # sounds.json, ogg files and subtitles
 python3 tools/validate_assets.py       # consistency checks (coverage, models, textures)
 ```
 

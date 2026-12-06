@@ -3,6 +3,7 @@ package com.mrcrayfish.furniture.block;
 import com.mrcrayfish.furniture.FurnitureEntities;
 import com.mrcrayfish.furniture.FurnitureMod;
 import com.mrcrayfish.furniture.data.FurnitureData;
+import com.mrcrayfish.furniture.sound.FurnitureSounds;
 import com.mrcrayfish.furniture.entity.SeatEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.component.DataComponents;
@@ -186,10 +187,41 @@ public class InteractiveFurnitureBlock extends FurnitureBlock
         String flipped = value.equals("true") ? "false" : "true";
         if(!level.isClientSide())
         {
-            level.setBlock(pos, withValue(state, property, flipped), Block.UPDATE_ALL);
-            level.playSound(null, pos, SoundEvents.WOODEN_TRAPDOOR_OPEN, SoundSource.BLOCKS, 0.6F, 1.2F);
+            BlockState updated = withValue(state, property, flipped);
+            level.setBlock(pos, updated, Block.UPDATE_ALL);
+            this.playToggleSound(level, pos, updated);
         }
         return true;
+    }
+
+    /**
+     * Maps a furniture block to the sound effect shipped by the mod for that family.
+     *
+     * @return the cfm sound path, or null when the block keeps a vanilla sound
+     */
+    public static String toggleSoundPath(String id, boolean active)
+    {
+        if(id.contains("door_bell")) return "door_bell";
+        if(id.contains("light_switch")) return "light_switch";
+        if(id.contains("fire_alarm")) return "fire_alarm";
+        if(id.contains("bin")) return active ? "bin_open" : "bin_close";
+        if(id.contains("toaster")) return active ? "toaster_down" : "toaster_up";
+        if(id.contains("microwave")) return "microwave_running";
+        if(id.contains("dishwasher")) return "dishwasher";
+        if(id.contains("washing_machine")) return "washing_machine";
+        if(id.contains("blender")) return "blender";
+        if(id.contains("sliding_door")) return active ? "sliding_door_open" : "sliding_door_close";
+        if(id.contains("electric_fence")) return "zap";
+        if(id.contains("trampoline")) return "bounce";
+        if(id.contains("shower")) return "shower";
+        if(id.contains("toilet")) return "flush";
+        if(id.contains("tap") || id.contains("sink")) return "tap";
+        if(id.contains("chopping_board")) return "knife_chop";
+        if(id.contains("cabinet") || id.contains("fridge") || id.contains("freezer"))
+        {
+            return active ? "cabinet_open" : "cabinet_close";
+        }
+        return null;
     }
 
     @Override
@@ -197,6 +229,12 @@ public class InteractiveFurnitureBlock extends FurnitureBlock
     {
         String id = this.definition().id();
         boolean active = valueOf(state, "lit") != null ? "true".equals(valueOf(state, "lit")) : id.endsWith("_on");
+        String custom = toggleSoundPath(id, active);
+        if(custom != null)
+        {
+            level.playSound(null, pos, FurnitureSounds.get(custom), SoundSource.BLOCKS, 0.8F, 1.0F);
+            return;
+        }
         var event = id.contains("light") || id.contains("lamp") || id.contains("fire")
                 ? (active ? SoundEvents.LANTERN_PLACE : SoundEvents.LANTERN_BREAK)
                 : (active ? SoundEvents.WOODEN_TRAPDOOR_OPEN : SoundEvents.WOODEN_TRAPDOOR_CLOSE);
