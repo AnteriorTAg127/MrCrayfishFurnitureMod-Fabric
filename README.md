@@ -28,12 +28,13 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Storage blocks (47 cabinets, fridges, freezers, crates …) backed by one generic block entity and container menu | done |
 | Sound effects (28 `sounds.json` events, ogg files, subtitles) | done |
 | Runtime self test (states, shapes, items, loot tables, recipes, containers) | done |
-| Recipe-driven appliance simulation (grill, microwave, dishwasher, washing machine, blender, TV, computer, stereo) | pending |
+| Recipe-driven appliance simulation (dishwasher, washing machine, blender, TV, computer, stereo) | pending |
 | Custom block entity renderers for items held by furniture | pending |
 | Tool and food items (hammer rotates furniture, knife is a sword, meals carry food components, drinks consume into a cup) | done |
 | Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
 | Toaster (inserts bread slices, toasts for 200 ticks, pops out toast, comparator output) | done |
 | Oven (three input slots, fuel slot, four output slots, cooks vanilla smelting recipes in 100 ticks) | done |
+| Grill (same cooker with a 140 tick cooking time) and microwave (40 ticks, no fuel needed) | done |
 | Trampoline bounce, fire pit ignition, electric fence damage | done |
 | Light switch (links up to 16 blocks of lamps, switch item stores the positions, sneak-click clears) | done |
 | Fire alarm (9x9x9 fire scan, 34 tick siren, powers the block below while ringing) | done |
@@ -92,8 +93,8 @@ directory (`org.gradle.java.home` and `GRADLE_USER_HOME`), which keeps the host 
   `minecraft:logs` tag (the tool requirement is dropped).
 * Blocks whose 1.12 models relied on Forge-only `submodel` entries (e.g. `castle_netting`) fall back to a
   simple cube model.
-* Storage blocks, the toaster, the oven, sitting, toggles, dyeing and the trampoline/fire pit/electric
-  fence effects are implemented. The remaining appliance GUIs (grill, microwave, dishwasher, washing
+* Storage blocks, the toaster, the oven, the grill, the microwave, sitting, toggles, dyeing and the
+  trampoline/fire pit/electric fence effects are implemented. The remaining appliance GUIs (dishwasher, washing
   machine, blender, TV, computer, stereo) and the client side rendering of items held by furniture are
   still missing; 1.12 fed those GUIs from recipe files generated at runtime, so their defaults were
   empty anyway.

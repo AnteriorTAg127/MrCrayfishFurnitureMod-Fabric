@@ -64,7 +64,7 @@ public final class FurnitureRegistry
             {
                 block = FurnitureBlock.construct(definition, properties, com.mrcrayfish.furniture.appliance.FireAlarmBlock::new);
             }
-            else if(id.equals("oven"))
+            else if(id.equals("oven") || id.equals("grill") || id.equals("microwave"))
             {
                 block = com.mrcrayfish.furniture.appliance.OvenBlock.create(definition, properties);
             }

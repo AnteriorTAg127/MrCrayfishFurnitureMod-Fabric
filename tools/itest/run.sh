@@ -72,7 +72,7 @@ echo "running the integration test, server log: $LOG"
 ./gradlew runServer --console=plain >"$LOG" 2>&1 &
 server_pid=$!
 for _ in $(seq 1 "$TIMEOUT"); do
-    if grep -q "CFMTEST_DONE\|Self test reported" "$LOG" 2>/dev/null; then
+    if grep -q "CFMTEST_DONE" "$LOG" 2>/dev/null; then
         break
     fi
     if ! kill -0 "$server_pid" 2>/dev/null; then
@@ -92,7 +92,7 @@ if grep -q "CFMTEST_FAIL" "$LOG"; then
 fi
 
 missing=0
-for token in CFMTEST_LOAD_RAN CFMTEST_PLACED CFMTEST_IS_TOASTER CFMTEST_PASS_TOAST CFMTEST_PASS_TOAST_TYPE CFMTEST_PASS_PERSIST CFMTEST_ALARM_SETUP CFMTEST_PASS_ALARM CFMTEST_PASS_ALARM_POWER; do
+for token in CFMTEST_LOAD_RAN CFMTEST_PLACED CFMTEST_IS_TOASTER CFMTEST_PASS_TOAST CFMTEST_PASS_TOAST_TYPE CFMTEST_PASS_OVEN CFMTEST_PASS_MICROWAVE CFMTEST_PASS_GRILL CFMTEST_PASS_PERSIST CFMTEST_ALARM_SETUP CFMTEST_PASS_ALARM CFMTEST_PASS_ALARM_POWER; do
     if ! grep -q "$token" "$LOG"; then
         echo "integration test FAILED: missing $token"
         missing=1

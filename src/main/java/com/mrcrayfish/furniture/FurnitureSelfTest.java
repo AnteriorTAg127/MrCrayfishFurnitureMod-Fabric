@@ -101,7 +101,8 @@ public final class FurnitureSelfTest
         int storage = 0;
         for(Map.Entry<String, Block> entry : FurnitureRegistry.blocks().entrySet())
         {
-            boolean expected = FurnitureStorage.isStorage(entry.getKey()) || entry.getKey().equals("toaster")
+            boolean expected = FurnitureStorage.isStorage(entry.getKey()) || COOKER_IDS.contains(entry.getKey())
+                    || entry.getKey().equals("toaster")
                     || entry.getKey().equals("light_switch_off") || entry.getKey().equals("light_switch_on");
             boolean actual = entry.getValue() instanceof EntityBlock;
             if(expected != actual)
@@ -112,7 +113,7 @@ public final class FurnitureSelfTest
             {
                 storage++;
             }
-            if(FurnitureStorage.isStorage(entry.getKey()) && !entry.getKey().equals("oven")
+            if(FurnitureStorage.isStorage(entry.getKey()) && !COOKER_IDS.contains(entry.getKey())
                     && !FurnitureBlockEntities.storageType().isValid(entry.getValue().defaultBlockState()))
             {
                 fail("block entity type does not accept " + entry.getKey());
@@ -259,6 +260,8 @@ public final class FurnitureSelfTest
     /**
      * Verifies the oven block entity layout, the fuel detection and the output merging without a level.
      */
+    private static final java.util.Set<String> COOKER_IDS = java.util.Set.of("oven", "grill", "microwave");
+
     private static void checkOven()
     {
         Block ovenBlock = FurnitureRegistry.blocks().get("oven");

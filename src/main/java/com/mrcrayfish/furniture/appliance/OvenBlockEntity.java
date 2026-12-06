@@ -4,6 +4,7 @@ import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
 import com.mrcrayfish.furniture.storage.StorageBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.item.crafting.SingleRecipeInput;
@@ -25,8 +26,13 @@ public class OvenBlockEntity extends StorageBlockEntity
     public static final int FUEL_SLOT = 3;
     public static final int OUTPUT_SLOT = 4;
     public static final int OUTPUT_SLOTS = 4;
-    public static final int COOK_TIME = 100;
+    public static final int OVEN_COOK_TIME = 100;
+    public static final int GRILL_COOK_TIME = 140;
+    public static final int MICROWAVE_COOK_TIME = 40;
     private static final int SIZE = 9;
+
+    private final int cookTimeTicks;
+    private final boolean needsFuel;
 
     private int burnTime;
     private int burnDuration;
@@ -35,6 +41,28 @@ public class OvenBlockEntity extends StorageBlockEntity
     public OvenBlockEntity(BlockPos pos, BlockState state)
     {
         super(FurnitureBlockEntities.ovenType(), pos, state, SIZE);
+        this.cookTimeTicks = cookTimeFor(state);
+        this.needsFuel = needsFuel(state);
+    }
+
+    /**
+     * The 1.12 oven, grill and microwave all cooked food; the port keeps one cooker block entity and
+     * only varies the cooking time. The microwave heats without fuel, like the original.
+     */
+    public static int cookTimeFor(BlockState state)
+    {
+        String id = BuiltInRegistries.BLOCK.getKey(state.getBlock()).getPath();
+        return switch(id)
+        {
+            case "grill" -> GRILL_COOK_TIME;
+            case "microwave" -> MICROWAVE_COOK_TIME;
+            default -> OVEN_COOK_TIME;
+        };
+    }
+
+    public static boolean needsFuel(BlockState state)
+    {
+        return !BuiltInRegistries.BLOCK.getKey(state.getBlock()).getPath().equals("microwave");
     }
 
     public static void tick(Level level, BlockPos pos, BlockState state, OvenBlockEntity oven)
@@ -53,7 +81,7 @@ public class OvenBlockEntity extends StorageBlockEntity
             oven.burnTime--;
             dirty = true;
         }
-        else if(cooking)
+        else if(cooking && oven.needsFuel)
         {
             ItemStack fuel = oven.getItem(FUEL_SLOT);
             if(!fuel.isEmpty() && level.fuelValues().isFuel(fuel))
@@ -65,7 +93,7 @@ public class OvenBlockEntity extends StorageBlockEntity
             }
         }
 
-        if(!cooking || oven.burnTime <= 0)
+        if(!cooking || (oven.needsFuel && oven.burnTime <= 0))
         {
             if(oven.cookTime != 0)
             {
@@ -79,7 +107,7 @@ public class OvenBlockEntity extends StorageBlockEntity
             return;
         }
 
-        if(++oven.cookTime < COOK_TIME)
+        if(++oven.cookTime < oven.cookTimeTicks)
         {
             oven.setChanged();
             return;
@@ -101,7 +129,7 @@ public class OvenBlockEntity extends StorageBlockEntity
         ItemStack result = recipe.assemble(recipeInput);
         if(!oven.storeOutput(result))
         {
-            oven.cookTime = COOK_TIME - 1;
+            oven.cookTime = oven.cookTimeTicks - 1;
             oven.setChanged();
             return;
         }

@@ -16,3 +16,8 @@ say CFMTEST_ALARM_SETUP
 setblock 9 -50 0 cfm:oven[facing=north]
 data merge block 9 -50 0 {Items:[{Slot:0b,id:"minecraft:beef",count:1},{Slot:3b,id:"minecraft:coal",count:1}]}
 say CFMTEST_OVEN_SETUP
+setblock 12 -50 0 cfm:microwave[facing=north]
+data merge block 12 -50 0 {Items:[{Slot:0b,id:"minecraft:beef",count:1}]}
+setblock 15 -50 0 cfm:grill[facing=north]
+data merge block 15 -50 0 {Items:[{Slot:0b,id:"minecraft:porkchop",count:1},{Slot:3b,id:"minecraft:coal",count:1}]}
+say CFMTEST_COOKER_SETUP

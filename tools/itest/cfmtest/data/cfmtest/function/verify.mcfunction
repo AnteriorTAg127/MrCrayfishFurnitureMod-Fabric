@@ -13,4 +13,8 @@ execute if block 6 -50 0 cfm:fire_alarm_on run say CFMTEST_PASS_ALARM
 execute unless block 6 -50 0 cfm:fire_alarm_on run say CFMTEST_FAIL_ALARM
 execute if block 6 -51 0 minecraft:redstone_lamp[lit=true] run say CFMTEST_PASS_ALARM_POWER
 execute unless block 6 -51 0 minecraft:redstone_lamp[lit=true] run say CFMTEST_FAIL_ALARM_POWER
+execute if data block 12 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_beef"}]} run say CFMTEST_PASS_MICROWAVE
+execute unless data block 12 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_beef"}]} run say CFMTEST_FAIL_MICROWAVE
+execute if data block 15 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_porkchop"}]} run say CFMTEST_PASS_GRILL
+execute unless data block 15 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_porkchop"}]} run say CFMTEST_FAIL_GRILL
 say CFMTEST_DONE
