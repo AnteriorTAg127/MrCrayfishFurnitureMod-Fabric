@@ -56,6 +56,14 @@ public final class FurnitureRegistry
             {
                 block = FurnitureBlock.construct(definition, properties, com.mrcrayfish.furniture.appliance.ToasterBlock::new);
             }
+            else if(id.equals("light_switch_off") || id.equals("light_switch_on"))
+            {
+                block = FurnitureBlock.construct(definition, properties, com.mrcrayfish.furniture.appliance.LightSwitchBlock::new);
+            }
+            else if(id.equals("fire_alarm_off") || id.equals("fire_alarm_on"))
+            {
+                block = FurnitureBlock.construct(definition, properties, com.mrcrayfish.furniture.appliance.FireAlarmBlock::new);
+            }
             else if(FurnitureStorage.isStorage(id))
             {
                 block = StorageFurnitureBlock.create(definition, properties, FurnitureStorage.rows(id));
@@ -78,8 +86,11 @@ public final class FurnitureRegistry
             {
                 continue;
             }
-            Item item = new BlockItem(entry.getValue(), new Item.Properties()
-                    .setId(ResourceKey.create(Registries.ITEM, identifier)));
+            Item item = entry.getValue() instanceof FurnitureBlock && entry.getKey().equals("light_switch_off")
+                    ? new com.mrcrayfish.furniture.item.LightSwitchItem(entry.getValue(), new Item.Properties()
+                        .setId(ResourceKey.create(Registries.ITEM, identifier)))
+                    : new BlockItem(entry.getValue(), new Item.Properties()
+                        .setId(ResourceKey.create(Registries.ITEM, identifier)));
             Registry.register(BuiltInRegistries.ITEM, identifier, item);
             ITEMS.put(entry.getKey(), item);
         }
@@ -99,6 +110,10 @@ public final class FurnitureRegistry
         InteractiveFurnitureBlock.buildTogglePartners(BLOCKS.keySet());
         FurnitureBlockEntities.registerToaster(BLOCKS.entrySet().stream()
                 .filter(entry -> entry.getValue() instanceof com.mrcrayfish.furniture.appliance.ToasterBlock)
+                .map(Map.Entry::getValue)
+                .toList());
+        FurnitureBlockEntities.registerLightSwitch(BLOCKS.entrySet().stream()
+                .filter(entry -> entry.getKey().equals("light_switch_off") || entry.getKey().equals("light_switch_on"))
                 .map(Map.Entry::getValue)
                 .toList());
         FurnitureBlockEntities.register(BLOCKS.entrySet().stream()

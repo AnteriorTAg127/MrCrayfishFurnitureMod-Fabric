@@ -34,6 +34,8 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
 | Toaster (inserts bread slices, toasts for 200 ticks, pops out toast, comparator output) | done |
 | Trampoline bounce, fire pit ignition, electric fence damage | done |
+| Light switch (links up to 16 blocks of lamps, switch item stores the positions, sneak-click clears) | done |
+| Fire alarm (9x9x9 fire scan, 34 tick siren, powers the block below while ringing) | done |
 | 1.12 → modern vanilla texture flattening (101 renamed texture names) | done |
 | In-game integration test data pack (`tools/itest`) | done |
 
@@ -41,6 +43,9 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 
 Everything under `src/main/resources/assets/cfm` and `src/main/resources/data/cfm` is generated from the
 upstream 1.12.2 resources by the scripts in `tools/`:
+
+`tools/itest/run.sh` needs no environment setup: it uses `$JAVA_HOME`, a sibling `../jdk25`, and
+`../gradle-home` when present.
 
 The generators read the original 1.12.2 checkout from `../upstream-1.12.2` (override with the
 `CFM_UPSTREAM` environment variable) and only write inside this repository:

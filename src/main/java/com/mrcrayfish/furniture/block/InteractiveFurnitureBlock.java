@@ -146,6 +146,15 @@ public class InteractiveFurnitureBlock extends FurnitureBlock
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult)
     {
         String id = this.definition().id();
+        if(level.getBlockEntity(pos) instanceof com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity lightSwitch)
+        {
+            if(!level.isClientSide())
+            {
+                lightSwitch.setPowered(level, id.equals("light_switch_off"));
+                level.playSound(null, pos, FurnitureSounds.get("light_switch"), SoundSource.BLOCKS, 0.6F, 0.9F + level.getRandom().nextFloat() * 0.1F);
+            }
+            return InteractionResult.SUCCESS;
+        }
         String partnerId = TOGGLE_PARTNERS.get(id);
         if(partnerId != null)
         {

@@ -98,7 +98,8 @@ public final class FurnitureSelfTest
         int storage = 0;
         for(Map.Entry<String, Block> entry : FurnitureRegistry.blocks().entrySet())
         {
-            boolean expected = FurnitureStorage.isStorage(entry.getKey()) || entry.getKey().equals("toaster");
+            boolean expected = FurnitureStorage.isStorage(entry.getKey()) || entry.getKey().equals("toaster")
+                    || entry.getKey().equals("light_switch_off") || entry.getKey().equals("light_switch_on");
             boolean actual = entry.getValue() instanceof EntityBlock;
             if(expected != actual)
             {
@@ -117,6 +118,8 @@ public final class FurnitureSelfTest
         checkContainers();
         checkItems();
         checkToaster();
+        checkLightSwitch();
+        checkFireAlarm();
 
         int seats = 0;
         for(String id : FurnitureRegistry.blocks().keySet())
@@ -245,6 +248,70 @@ public final class FurnitureSelfTest
         if(removed.isEmpty() || removed.getItem() != bread)
         {
             fail("toaster did not return the inserted bread slice");
+        }
+    }
+
+    private static void checkLightSwitch()
+    {
+        Block off = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "light_switch_off"));
+        Block on = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "light_switch_on"));
+        if(off == null || on == null)
+        {
+            fail("light switch blocks are missing");
+            return;
+        }
+        if(!FurnitureBlockEntities.lightSwitchType().isValid(off.defaultBlockState())
+                || !FurnitureBlockEntities.lightSwitchType().isValid(on.defaultBlockState()))
+        {
+            fail("light switch block entity type does not accept the switch blocks");
+        }
+        Item item = FurnitureRegistry.items().get("light_switch_off");
+        if(!(item instanceof com.mrcrayfish.furniture.item.LightSwitchItem))
+        {
+            fail("light switch item is not the linking variant");
+        }
+        com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity entity = new com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity(
+                FurnitureBlockEntities.lightSwitchType(), net.minecraft.core.BlockPos.ZERO, off.defaultBlockState());
+        if(!entity.addLight(new net.minecraft.core.BlockPos(3, 0, 0)))
+        {
+            fail("light switch refused a light within reach");
+        }
+        if(entity.addLight(new net.minecraft.core.BlockPos(40, 0, 0)))
+        {
+            fail("light switch accepted a light out of reach");
+        }
+        if(entity.lights().size() != 1)
+        {
+            fail("light switch stored " + entity.lights().size() + " lights instead of 1");
+        }
+    }
+
+    private static void checkFireAlarm()
+    {
+        Block idle = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "fire_alarm_off"));
+        Block ringing = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "fire_alarm_on"));
+        if(idle == null || ringing == null)
+        {
+            fail("fire alarm blocks are missing");
+            return;
+        }
+        if(!(idle instanceof com.mrcrayfish.furniture.appliance.FireAlarmBlock) || !(ringing instanceof com.mrcrayfish.furniture.appliance.FireAlarmBlock))
+        {
+            fail("fire alarm blocks do not use the alarm behaviour");
+            return;
+        }
+        BlockState state = ringing.defaultBlockState();
+        if(!state.isSignalSource())
+        {
+            fail("ringing fire alarm is not a signal source");
+        }
+        if(state.getSignal(net.minecraft.world.level.EmptyBlockGetter.INSTANCE, net.minecraft.core.BlockPos.ZERO, net.minecraft.core.Direction.DOWN) != 15)
+        {
+            fail("ringing fire alarm does not power the block below");
+        }
+        if(idle.defaultBlockState().isSignalSource())
+        {
+            fail("idle fire alarm should not emit power");
         }
     }
 

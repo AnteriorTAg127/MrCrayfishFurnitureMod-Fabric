@@ -15,6 +15,15 @@ TIMEOUT="${ITEST_TIMEOUT:-240}"
 LOG="${ITEST_LOG:-build/itest-server.log}"
 mkdir -p "$(dirname "$LOG")"
 
+# Locate a JDK: JAVA_HOME wins, then a sibling checkout (the usual layout for this port), then PATH.
+if [ -z "${JAVA_HOME:-}" ]; then
+    for candidate in "$PWD/../jdk25" "$PWD/../jdk-25" "$HOME/.jdks"/*; do
+        if [ -x "$candidate/bin/java" ]; then
+            export JAVA_HOME="$candidate"
+            break
+        fi
+    done
+fi
 if [ -n "${JAVA_HOME:-}" ]; then
     export PATH="$JAVA_HOME/bin:$PATH"
 fi
@@ -22,6 +31,11 @@ fi
 # The dev server refuses to start until the EULA is accepted.
 mkdir -p run
 printf 'eula=true\n' > run/eula.txt
+
+# Keep the Gradle caches inside the workspace by default so nothing is written to the home directory.
+if [ -z "${GRADLE_USER_HOME:-}" ] && [ -d "$PWD/../gradle-home" ]; then
+    export GRADLE_USER_HOME="$PWD/../gradle-home"
+fi
 
 # The world has to exist before a data pack can be installed into it.
 if [ ! -d run/world ]; then

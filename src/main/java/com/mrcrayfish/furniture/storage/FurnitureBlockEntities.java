@@ -19,6 +19,7 @@ public final class FurnitureBlockEntities
 {
     private static BlockEntityType<StorageBlockEntity> storage;
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.ToasterBlockEntity> toaster;
+    private static BlockEntityType<com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity> lightSwitch;
 
     public static void register(Iterable<Block> storageBlocks)
     {
@@ -39,6 +40,26 @@ public final class FurnitureBlockEntities
         toaster = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
                 ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
                 new BlockEntityType<>((pos, state) -> new com.mrcrayfish.furniture.appliance.ToasterBlockEntity(toasterType(), pos, state), validBlocks));
+    }
+
+    /** Registers the light switch block entity type for the switch blocks that were passed in. */
+    public static void registerLightSwitch(Iterable<Block> switchBlocks)
+    {
+        Set<Block> validBlocks = new LinkedHashSet<>();
+        switchBlocks.forEach(validBlocks::add);
+        Identifier id = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "light_switch");
+        lightSwitch = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+                ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
+                new BlockEntityType<>((pos, state) -> new com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity(lightSwitchType(), pos, state), validBlocks));
+    }
+
+    public static BlockEntityType<com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity> lightSwitchType()
+    {
+        if(lightSwitch == null)
+        {
+            throw new IllegalStateException("Light switch block entity type has not been registered yet");
+        }
+        return lightSwitch;
     }
 
     public static BlockEntityType<com.mrcrayfish.furniture.appliance.ToasterBlockEntity> toasterType()
