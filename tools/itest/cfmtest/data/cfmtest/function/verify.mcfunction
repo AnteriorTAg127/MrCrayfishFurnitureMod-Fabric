@@ -6,3 +6,7 @@ execute positioned 0.5 -50.0 0.5 unless entity @e[type=minecraft:item,distance=.
 execute positioned 0.5 -50.0 0.5 if entity @e[type=minecraft:item,distance=..3,nbt={Item:{id:"cfm:item_toast"}}] run say CFMTEST_PASS_TOAST_TYPE
 execute if data block 3 -50 0 Items[0] run say CFMTEST_PASS_PERSIST
 execute unless data block 3 -50 0 Items[0] run say CFMTEST_FAIL_PERSIST
+execute if block 6 -50 0 cfm:fire_alarm_on run say CFMTEST_PASS_ALARM
+execute unless block 6 -50 0 cfm:fire_alarm_on run say CFMTEST_FAIL_ALARM
+execute if block 6 -51 0 minecraft:redstone_lamp[lit=true] run say CFMTEST_PASS_ALARM_POWER
+execute unless block 6 -51 0 minecraft:redstone_lamp[lit=true] run say CFMTEST_FAIL_ALARM_POWER

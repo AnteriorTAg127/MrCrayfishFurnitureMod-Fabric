@@ -307,7 +307,7 @@ public final class FurnitureSelfTest
         }
         if(state.getSignal(net.minecraft.world.level.EmptyBlockGetter.INSTANCE, net.minecraft.core.BlockPos.ZERO, net.minecraft.core.Direction.DOWN) != 15)
         {
-            fail("ringing fire alarm does not power the block below");
+            fail("ringing fire alarm does not power its neighbours");
         }
         if(idle.defaultBlockState().isSignalSource())
         {

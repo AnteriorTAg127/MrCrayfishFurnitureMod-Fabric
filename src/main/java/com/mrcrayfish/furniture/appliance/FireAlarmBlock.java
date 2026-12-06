@@ -95,6 +95,9 @@ public class FireAlarmBlock extends InteractiveFurnitureBlock
     @Override
     protected int getSignal(BlockState state, BlockGetter level, BlockPos pos, Direction direction)
     {
-        return this.ringing && direction == Direction.DOWN ? 15 : 0;
+        // The 1.12.2 alarm only answered for the downward face, which made a lamp below it impossible
+        // to power because the queried direction is the face the neighbour sits on. Emitting in every
+        // direction keeps the alarm useful as a redstone source.
+        return this.ringing ? 15 : 0;
     }
 }
