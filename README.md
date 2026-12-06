@@ -83,3 +83,17 @@ directory (`org.gradle.java.home` and `GRADLE_USER_HOME`), which keeps the host 
 
 * MrCrayfish and the MCFM contributors — original mod, assets and code (GPLv3).
 * Fabric, Fabric API and Loom teams — toolchain.
+## In-game integration test
+
+`tools/itest` holds a data pack that exercises the runtime behaviour on a dedicated server:
+
+```bash
+export JAVA_HOME=/path/to/jdk-25
+tools/itest/run.sh
+```
+
+The pack places a toaster (with a bread slice merged into its block entity) and a cabinet
+(with a stone stack), lets the world tick for fifteen seconds and then asserts that the
+toaster popped out `cfm:item_toast`, that the block survived the save cycle and that the
+storage block entity kept its inventory. Every assertion prints a `CFMTEST_PASS_*` line,
+`tools/itest/run.sh` fails when a `CFMTEST_FAIL_*` line appears or a pass line is missing.
