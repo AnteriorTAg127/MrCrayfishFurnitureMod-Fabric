@@ -20,4 +20,7 @@ execute unless data block 15 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_porkcho
 
 execute unless data block 6 -50 2 Lights[0] run say CFMTEST_FAIL_LIGHT_SWITCH
 execute if data block 6 -50 2 Lights[0] run say CFMTEST_PASS_LIGHT_SWITCH
+execute if data block 9 -50 3 Washing run say CFMTEST_WASH_RUNNING
+execute store result score #rem cfmtest run data get block 9 -50 3 TimeRemaining
+execute if score #rem cfmtest matches 1..4999 run say CFMTEST_PASS_WASH
 say CFMTEST_DONE

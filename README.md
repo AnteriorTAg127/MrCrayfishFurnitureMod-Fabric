@@ -28,7 +28,8 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Storage blocks (47 cabinets, fridges, freezers, crates …) backed by one generic block entity and container menu | done |
 | Sound effects (28 `sounds.json` events, ogg files, subtitles) | done |
 | Runtime self test (states, shapes, items, loot tables, recipes, containers) | done |
-| Recipe-driven appliance simulation (dishwasher, washing machine, blender, TV, computer, stereo) | pending |
+| Washing machine and dishwasher (soapy water bucket, five thousand tick wash, cycle sound, comparator) | done |
+| Remaining appliance simulation (blender, TV, computer, stereo) | pending |
 | Custom block entity renderers for items held by furniture | pending |
 | Tool and food items (hammer rotates furniture, knife is a sword, meals carry food components, drinks consume into a cup) | done |
 | Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
@@ -94,7 +95,7 @@ directory (`org.gradle.java.home` and `GRADLE_USER_HOME`), which keeps the host 
 * Blocks whose 1.12 models relied on Forge-only `submodel` entries (e.g. `castle_netting`) fall back to a
   simple cube model.
 * Storage blocks, the toaster, the oven, the grill, the microwave, sitting, toggles, dyeing and the
-  trampoline/fire pit/electric fence effects are implemented. The remaining appliance GUIs (dishwasher, washing
+  trampoline/fire pit/electric fence effects are implemented. The remaining appliance GUIs (blender, TV, computer,
   machine, blender, TV, computer, stereo) and the client side rendering of items held by furniture are
   still missing; 1.12 fed those GUIs from recipe files generated at runtime, so their defaults were
   empty anyway.

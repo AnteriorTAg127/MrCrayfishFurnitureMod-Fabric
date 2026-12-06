@@ -21,6 +21,7 @@ public final class FurnitureBlockEntities
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.ToasterBlockEntity> toaster;
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity> lightSwitch;
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.OvenBlockEntity> oven;
+    private static BlockEntityType<com.mrcrayfish.furniture.appliance.WashBlockEntity> wash;
 
     public static void register(Iterable<Block> storageBlocks)
     {
@@ -33,6 +34,18 @@ public final class FurnitureBlockEntities
     }
 
     /** Registers the toaster block entity type for the blocks that were passed in. */
+    /** Registers the shared washing machine and dishwasher block entity type. */
+    public static void registerWash(Iterable<Block> washBlocks)
+    {
+        Set<Block> validBlocks = new LinkedHashSet<>();
+        washBlocks.forEach(validBlocks::add);
+        Identifier id = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "wash");
+        wash = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+                ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
+                new BlockEntityType<>((pos, state) -> new com.mrcrayfish.furniture.appliance.WashBlockEntity(washType(), pos, state,
+                        state.getBlock() instanceof com.mrcrayfish.furniture.appliance.WashBlock washBlock ? washBlock.slots() : 7), validBlocks));
+    }
+
     public static void registerToaster(Iterable<Block> toasterBlocks)
     {
         Set<Block> validBlocks = new LinkedHashSet<>();
@@ -63,6 +76,15 @@ public final class FurnitureBlockEntities
         oven = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
                 ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
                 new BlockEntityType<>((pos, state) -> new com.mrcrayfish.furniture.appliance.OvenBlockEntity(pos, state), validBlocks));
+    }
+
+    public static BlockEntityType<com.mrcrayfish.furniture.appliance.WashBlockEntity> washType()
+    {
+        if(wash == null)
+        {
+            throw new IllegalStateException("The wash block entity type is not registered yet");
+        }
+        return wash;
     }
 
     public static BlockEntityType<com.mrcrayfish.furniture.appliance.OvenBlockEntity> ovenType()

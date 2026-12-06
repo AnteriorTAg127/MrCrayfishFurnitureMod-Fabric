@@ -24,3 +24,6 @@ say CFMTEST_COOKER_SETUP
 setblock 6 -50 2 cfm:light_switch_off[facing=north]
 data merge block 6 -50 2 {Lights:[L;1374389546958L]}
 say CFMTEST_LIGHT_SWITCH_SETUP
+setblock 9 -50 3 cfm:washing_machine[facing=north]
+data merge block 9 -50 3 {Items:[{Slot:0b,id:"minecraft:leather_boots",count:1},{Slot:4b,id:"cfm:item_soap_water",count:1}],Washing:1b,TimeRemaining:5000,Progress:0}
+say CFMTEST_WASH_SETUP

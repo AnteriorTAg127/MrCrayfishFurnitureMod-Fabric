@@ -44,6 +44,7 @@ public final class FurnitureRegistry
 
     public static void register(FurnitureData data)
     {
+        List<Block> washBlocks = new ArrayList<>();
         for(Map.Entry<String, FurnitureData.BlockDefinition> entry : data.blocks().entrySet())
         {
             String id = entry.getKey();
@@ -52,7 +53,13 @@ public final class FurnitureRegistry
             BlockBehaviour.Properties properties = createProperties(id)
                     .setId(ResourceKey.create(Registries.BLOCK, identifier));
             FurnitureBlock block;
-            if(id.equals("toaster"))
+            if(id.equals("dishwasher") || id.equals("washing_machine"))
+            {
+                block = com.mrcrayfish.furniture.appliance.WashBlock.create(definition, properties,
+                        id.equals("washing_machine") ? 5 : 7);
+                washBlocks.add(block);
+            }
+            else if(id.equals("toaster"))
             {
                 block = FurnitureBlock.construct(definition, properties, com.mrcrayfish.furniture.appliance.ToasterBlock::new);
             }
@@ -112,6 +119,7 @@ public final class FurnitureRegistry
             ITEMS.put(id, item);
         }
         InteractiveFurnitureBlock.buildTogglePartners(BLOCKS.keySet());
+        FurnitureBlockEntities.registerWash(washBlocks);
         FurnitureBlockEntities.registerToaster(BLOCKS.entrySet().stream()
                 .filter(entry -> entry.getValue() instanceof com.mrcrayfish.furniture.appliance.ToasterBlock)
                 .map(Map.Entry::getValue)

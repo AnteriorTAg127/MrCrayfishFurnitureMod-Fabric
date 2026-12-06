@@ -29,6 +29,8 @@ import java.util.Map;
  */
 public final class FurnitureSelfTest
 {
+    private static final java.util.Set<String> WASH_IDS = java.util.Set.of("dishwasher", "washing_machine");
+
     private static int failures;
 
     private static MinecraftServer server;
@@ -118,6 +120,7 @@ public final class FurnitureSelfTest
                 storage++;
             }
             if(FurnitureStorage.isStorage(entry.getKey()) && !COOKER_IDS.contains(entry.getKey())
+                    && !WASH_IDS.contains(entry.getKey())
                     && !FurnitureBlockEntities.storageType().isValid(entry.getValue().defaultBlockState()))
             {
                 fail("block entity type does not accept " + entry.getKey());
@@ -129,6 +132,7 @@ public final class FurnitureSelfTest
         checkToaster();
         checkOven();
         checkLightSwitch();
+        checkWashMachines();
         checkFireAlarm();
 
         int seats = 0;
@@ -293,6 +297,61 @@ public final class FurnitureSelfTest
         if(oven.isBurning() || oven.cookTime() != 0)
         {
             fail("oven started cooking without a level tick");
+        }
+    }
+
+    /**
+     * Checks that both wash machines keep their inventory, consume the soapy water bucket and run
+     * their cycle when started.
+     */
+    private static void checkWashMachines()
+    {
+        for(String id : WASH_IDS)
+        {
+            Block block = FurnitureRegistry.blocks().get(id);
+            if(!(block instanceof com.mrcrayfish.furniture.appliance.WashBlock washBlock))
+            {
+                fail(id + " is not a wash machine");
+                continue;
+            }
+            if(!FurnitureBlockEntities.washType().isValid(block.defaultBlockState()))
+            {
+                fail("the wash block entity type does not accept " + id);
+            }
+            var machine = new com.mrcrayfish.furniture.appliance.WashBlockEntity(FurnitureBlockEntities.washType(),
+                    BlockPos.ZERO, block.defaultBlockState(), washBlock.slots());
+            if(machine.getContainerSize() != washBlock.slots())
+            {
+                fail(id + " has " + machine.getContainerSize() + " slots instead of " + washBlock.slots());
+            }
+            if(machine.start())
+            {
+                fail(id + " started without soapy water");
+            }
+            machine.setItem(0, new ItemStack(Items.LEATHER_BOOTS));
+            Item soapWater = FurnitureRegistry.items().get("item_soap_water");
+            machine.setItem(machine.soapSlot(), new ItemStack(soapWater));
+            if(!machine.start())
+            {
+                fail(id + " refused to start with soapy water and a washable item");
+            }
+            if(machine.timeRemaining() != com.mrcrayfish.furniture.appliance.WashBlockEntity.WASH_TIME)
+            {
+                fail(id + " started with a remaining time of " + machine.timeRemaining());
+            }
+            if(!machine.getItem(machine.soapSlot()).is(Items.BUCKET))
+            {
+                fail(id + " did not leave an empty bucket behind");
+            }
+            if(machine.comparatorOutput() <= 0)
+            {
+                fail(id + " reports no comparator output while washing");
+            }
+            machine.stop();
+            if(machine.isWashing() || machine.comparatorOutput() != 0)
+            {
+                fail(id + " kept washing after the stop");
+            }
         }
     }
 
