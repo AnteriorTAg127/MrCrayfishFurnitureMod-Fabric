@@ -18,10 +18,11 @@ jobs:
           java-version: "25"
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
+      - name: Build
+        timeout-minutes: 30
+        run: ./gradlew build --console=plain
       - name: Validate converted assets
         run: python3 tools/validate_assets.py
-      - name: Build
-        run: ./gradlew build
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
