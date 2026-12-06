@@ -1,52 +1,52 @@
 {
   "variants": {
     "colour=0": {
-      "model": "cfm:block/gen/bar_stool_white_cadea08c7a2c"
+      "model": "cfm:block/gen/bar_stool_white_24885c1ecaf7"
     },
     "colour=1": {
-      "model": "cfm:block/gen/bar_stool_orange_e7e3b8953c68"
+      "model": "cfm:block/gen/bar_stool_orange_bcb0dd70c111"
     },
     "colour=2": {
-      "model": "cfm:block/gen/bar_stool_magenta_62ce8835f170"
+      "model": "cfm:block/gen/bar_stool_magenta_eddd6a2da222"
     },
     "colour=3": {
-      "model": "cfm:block/gen/bar_stool_light_blue_4005d23abce8"
+      "model": "cfm:block/gen/bar_stool_light_blue_02562d0b2f60"
     },
     "colour=4": {
-      "model": "cfm:block/gen/bar_stool_yellow_7fdd1c50001b"
+      "model": "cfm:block/gen/bar_stool_yellow_f2c9e6109e65"
     },
     "colour=5": {
-      "model": "cfm:block/gen/bar_stool_lime_be9f2ffd8356"
+      "model": "cfm:block/gen/bar_stool_lime_95478f3b1af1"
     },
     "colour=6": {
-      "model": "cfm:block/gen/bar_stool_pink_87d9be852515"
+      "model": "cfm:block/gen/bar_stool_pink_66c03f482037"
     },
     "colour=7": {
-      "model": "cfm:block/gen/bar_stool_gray_3afc8dbadb5c"
+      "model": "cfm:block/gen/bar_stool_gray_6b652764eef0"
     },
     "colour=8": {
-      "model": "cfm:block/gen/bar_stool_light_gray_5971e1f4d799"
+      "model": "cfm:block/gen/bar_stool_light_gray_ff0f714ddb60"
     },
     "colour=9": {
-      "model": "cfm:block/gen/bar_stool_cyan_b9fde3b17613"
+      "model": "cfm:block/gen/bar_stool_cyan_bc4d42518a8b"
     },
     "colour=10": {
-      "model": "cfm:block/gen/bar_stool_purple_67fd4dda11b4"
+      "model": "cfm:block/gen/bar_stool_purple_c35f5c7c46e5"
     },
     "colour=11": {
-      "model": "cfm:block/gen/bar_stool_blue_17e583706337"
+      "model": "cfm:block/gen/bar_stool_blue_d5c1dff755ee"
     },
     "colour=12": {
-      "model": "cfm:block/gen/bar_stool_brown_ba8b881cb529"
+      "model": "cfm:block/gen/bar_stool_brown_64934b5c1bca"
     },
     "colour=13": {
-      "model": "cfm:block/gen/bar_stool_green_cde1f842767e"
+      "model": "cfm:block/gen/bar_stool_green_fb8b6e7702a8"
     },
     "colour=14": {
-      "model": "cfm:block/gen/bar_stool_red_ed2783231957"
+      "model": "cfm:block/gen/bar_stool_red_4aa8d79ca16d"
     },
     "colour=15": {
-      "model": "cfm:block/gen/bar_stool_black_c89bee91c56d"
+      "model": "cfm:block/gen/bar_stool_black_6891bcefc3db"
     }
   }
 }

@@ -1,67 +1,67 @@
 {
   "variants": {
     "facing=north,type=both": {
-      "model": "cfm:block/gen/acacia_park_bench_single_8eca5e555b68",
+      "model": "cfm:block/gen/acacia_park_bench_single_590ef1807443",
       "y": 0
     },
     "facing=north,type=left": {
-      "model": "cfm:block/gen/acacia_park_bench_left_148e5d047d33",
+      "model": "cfm:block/gen/acacia_park_bench_left_763923fc5e3f",
       "y": 0
     },
     "facing=north,type=right": {
-      "model": "cfm:block/gen/acacia_park_bench_right_cc79acee74c2",
+      "model": "cfm:block/gen/acacia_park_bench_right_20d24e11293f",
       "y": 0
     },
     "facing=north,type=none": {
-      "model": "cfm:block/gen/acacia_park_bench_middle_abe0839f7921",
+      "model": "cfm:block/gen/acacia_park_bench_middle_ef70701f1d38",
       "y": 0
     },
     "facing=east,type=both": {
-      "model": "cfm:block/gen/acacia_park_bench_single_8eca5e555b68",
+      "model": "cfm:block/gen/acacia_park_bench_single_590ef1807443",
       "y": 90
     },
     "facing=east,type=left": {
-      "model": "cfm:block/gen/acacia_park_bench_left_148e5d047d33",
+      "model": "cfm:block/gen/acacia_park_bench_left_763923fc5e3f",
       "y": 90
     },
     "facing=east,type=right": {
-      "model": "cfm:block/gen/acacia_park_bench_right_cc79acee74c2",
+      "model": "cfm:block/gen/acacia_park_bench_right_20d24e11293f",
       "y": 90
     },
     "facing=east,type=none": {
-      "model": "cfm:block/gen/acacia_park_bench_middle_abe0839f7921",
+      "model": "cfm:block/gen/acacia_park_bench_middle_ef70701f1d38",
       "y": 90
     },
     "facing=south,type=both": {
-      "model": "cfm:block/gen/acacia_park_bench_single_8eca5e555b68",
+      "model": "cfm:block/gen/acacia_park_bench_single_590ef1807443",
       "y": 180
     },
     "facing=south,type=left": {
-      "model": "cfm:block/gen/acacia_park_bench_left_148e5d047d33",
+      "model": "cfm:block/gen/acacia_park_bench_left_763923fc5e3f",
       "y": 180
     },
     "facing=south,type=right": {
-      "model": "cfm:block/gen/acacia_park_bench_right_cc79acee74c2",
+      "model": "cfm:block/gen/acacia_park_bench_right_20d24e11293f",
       "y": 180
     },
     "facing=south,type=none": {
-      "model": "cfm:block/gen/acacia_park_bench_middle_abe0839f7921",
+      "model": "cfm:block/gen/acacia_park_bench_middle_ef70701f1d38",
       "y": 180
     },
     "facing=west,type=both": {
-      "model": "cfm:block/gen/acacia_park_bench_single_8eca5e555b68",
+      "model": "cfm:block/gen/acacia_park_bench_single_590ef1807443",
       "y": 270
     },
     "facing=west,type=left": {
-      "model": "cfm:block/gen/acacia_park_bench_left_148e5d047d33",
+      "model": "cfm:block/gen/acacia_park_bench_left_763923fc5e3f",
       "y": 270
     },
     "facing=west,type=right": {
-      "model": "cfm:block/gen/acacia_park_bench_right_cc79acee74c2",
+      "model": "cfm:block/gen/acacia_park_bench_right_20d24e11293f",
       "y": 270
     },
     "facing=west,type=none": {
-      "model": "cfm:block/gen/acacia_park_bench_middle_abe0839f7921",
+      "model": "cfm:block/gen/acacia_park_bench_middle_ef70701f1d38",
       "y": 270
     }
   }

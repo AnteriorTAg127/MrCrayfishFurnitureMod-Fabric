@@ -1,28 +1,28 @@
 {
   "variants": {
     "facing=north": {
-      "model": "cfm:block/gen/modern_light_off_0ad71cbc5ac2",
+      "model": "cfm:block/gen/modern_light_off_e823d83eea9e",
       "x": 90
     },
     "facing=east": {
-      "model": "cfm:block/gen/modern_light_off_0ad71cbc5ac2",
+      "model": "cfm:block/gen/modern_light_off_e823d83eea9e",
       "x": -90,
       "y": -90
     },
     "facing=south": {
-      "model": "cfm:block/gen/modern_light_off_0ad71cbc5ac2",
+      "model": "cfm:block/gen/modern_light_off_e823d83eea9e",
       "x": -90
     },
     "facing=west": {
-      "model": "cfm:block/gen/modern_light_off_0ad71cbc5ac2",
+      "model": "cfm:block/gen/modern_light_off_e823d83eea9e",
       "x": -90,
       "y": 90
     },
     "facing=up": {
-      "model": "cfm:block/gen/modern_light_off_0ad71cbc5ac2"
+      "model": "cfm:block/gen/modern_light_off_e823d83eea9e"
     },
     "facing=down": {
-      "model": "cfm:block/gen/modern_light_off_0ad71cbc5ac2",
+      "model": "cfm:block/gen/modern_light_off_e823d83eea9e",
       "x": 180
     }
   }

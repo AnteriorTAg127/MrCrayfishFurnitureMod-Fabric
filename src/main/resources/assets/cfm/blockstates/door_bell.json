@@ -1,33 +1,33 @@
 {
   "variants": {
     "facing=north,powered=false": {
-      "model": "cfm:block/gen/door_bell_pre_da70e5cd2081",
+      "model": "cfm:block/gen/door_bell_pre_59444f68dc28",
       "y": 270
     },
     "facing=south,powered=false": {
-      "model": "cfm:block/gen/door_bell_pre_da70e5cd2081",
+      "model": "cfm:block/gen/door_bell_pre_59444f68dc28",
       "y": 90
     },
     "facing=east,powered=false": {
-      "model": "cfm:block/gen/door_bell_pre_da70e5cd2081"
+      "model": "cfm:block/gen/door_bell_pre_59444f68dc28"
     },
     "facing=west,powered=false": {
-      "model": "cfm:block/gen/door_bell_pre_da70e5cd2081",
+      "model": "cfm:block/gen/door_bell_pre_59444f68dc28",
       "y": 180
     },
     "facing=north,powered=true": {
-      "model": "cfm:block/gen/door_bell_pressed_pre_fc6f78696223",
+      "model": "cfm:block/gen/door_bell_pressed_pre_831423e78c3b",
       "y": 270
     },
     "facing=south,powered=true": {
-      "model": "cfm:block/gen/door_bell_pressed_pre_fc6f78696223",
+      "model": "cfm:block/gen/door_bell_pressed_pre_831423e78c3b",
       "y": 90
     },
     "facing=east,powered=true": {
-      "model": "cfm:block/gen/door_bell_pressed_pre_fc6f78696223"
+      "model": "cfm:block/gen/door_bell_pressed_pre_831423e78c3b"
     },
     "facing=west,powered=true": {
-      "model": "cfm:block/gen/door_bell_pressed_pre_fc6f78696223",
+      "model": "cfm:block/gen/door_bell_pressed_pre_831423e78c3b",
       "y": 180
     }
   }

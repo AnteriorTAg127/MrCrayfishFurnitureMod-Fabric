@@ -1,16 +1,16 @@
 {
   "variants": {
     "stage=0": {
-      "model": "cfm:block/gen/fire_pit_0_9d6122357221"
+      "model": "cfm:block/gen/fire_pit_0_aee5c34815cb"
     },
     "stage=1": {
-      "model": "cfm:block/gen/fire_pit_1_bf2967588d55"
+      "model": "cfm:block/gen/fire_pit_1_50b82b119500"
     },
     "stage=2": {
-      "model": "cfm:block/gen/fire_pit_2_367936f21fd6"
+      "model": "cfm:block/gen/fire_pit_2_fdb3969c2ad3"
     },
     "stage=3": {
-      "model": "cfm:block/gen/fire_pit_3_c66288e007e6"
+      "model": "cfm:block/gen/fire_pit_3_13355610328a"
     }
   }
 }

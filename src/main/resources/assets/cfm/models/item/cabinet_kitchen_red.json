@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "1": "minecraft:block/hardened_clay_stained_red"
+    "1": "minecraft:block/red_terracotta"
   }
 }

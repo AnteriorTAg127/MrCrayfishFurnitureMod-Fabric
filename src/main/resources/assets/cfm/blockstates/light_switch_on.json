@@ -1,19 +1,19 @@
 {
   "variants": {
     "facing=north": {
-      "model": "cfm:block/gen/light_switch_on_09116ea9f16d",
+      "model": "cfm:block/gen/light_switch_on_77cef756bdfe",
       "y": 0
     },
     "facing=south": {
-      "model": "cfm:block/gen/light_switch_on_09116ea9f16d",
+      "model": "cfm:block/gen/light_switch_on_77cef756bdfe",
       "y": 180
     },
     "facing=east": {
-      "model": "cfm:block/gen/light_switch_on_09116ea9f16d",
+      "model": "cfm:block/gen/light_switch_on_77cef756bdfe",
       "y": 90
     },
     "facing=west": {
-      "model": "cfm:block/gen/light_switch_on_09116ea9f16d",
+      "model": "cfm:block/gen/light_switch_on_77cef756bdfe",
       "y": 270
     }
   }

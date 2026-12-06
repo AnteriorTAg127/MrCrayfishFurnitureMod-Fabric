@@ -1,18 +1,18 @@
 {
   "variants": {
     "facing=north": {
-      "model": "cfm:block/gen/shower_bottom_pre_e67cb994556f",
+      "model": "cfm:block/gen/shower_bottom_pre_59d9fc7f8b03",
       "y": 270
     },
     "facing=south": {
-      "model": "cfm:block/gen/shower_bottom_pre_e67cb994556f",
+      "model": "cfm:block/gen/shower_bottom_pre_59d9fc7f8b03",
       "y": 90
     },
     "facing=east": {
-      "model": "cfm:block/gen/shower_bottom_pre_e67cb994556f"
+      "model": "cfm:block/gen/shower_bottom_pre_59d9fc7f8b03"
     },
     "facing=west": {
-      "model": "cfm:block/gen/shower_bottom_pre_e67cb994556f",
+      "model": "cfm:block/gen/shower_bottom_pre_59d9fc7f8b03",
       "y": 180
     }
   }

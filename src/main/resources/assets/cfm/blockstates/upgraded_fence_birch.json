@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "cfm:block/gen/birch_fence_upgraded_post_234ce834ff5a"
+        "model": "cfm:block/gen/birch_fence_upgraded_post_6f1a74572cb3"
       },
       "when": {
         "post": true
@@ -10,7 +10,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/birch_fence_upgraded_post_top_0e3352d436f9"
+        "model": "cfm:block/gen/birch_fence_upgraded_post_top_37634ea2b7c3"
       },
       "when": {
         "post_top": true
@@ -18,7 +18,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/birch_fence_upgraded_side_672014851f27",
+        "model": "cfm:block/gen/birch_fence_upgraded_side_477b5ed18410",
         "y": 90
       },
       "when": {
@@ -27,7 +27,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/birch_fence_upgraded_side_672014851f27",
+        "model": "cfm:block/gen/birch_fence_upgraded_side_477b5ed18410",
         "y": 180
       },
       "when": {
@@ -36,7 +36,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/birch_fence_upgraded_side_672014851f27",
+        "model": "cfm:block/gen/birch_fence_upgraded_side_477b5ed18410",
         "y": 270
       },
       "when": {
@@ -45,7 +45,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/birch_fence_upgraded_side_672014851f27",
+        "model": "cfm:block/gen/birch_fence_upgraded_side_477b5ed18410",
         "y": 0
       },
       "when": {

@@ -1,78 +1,78 @@
 {
   "variants": {
     "back=false,forward=true,left=false,right=true": {
-      "model": "cfm:block/gen/modern_table_two_alt_4b2168a517fd",
+      "model": "cfm:block/gen/modern_table_two_alt_83bee13e2037",
       "y": 90,
       "uvlock": true
     },
     "back=false,forward=true,left=true,right=false": {
-      "model": "cfm:block/gen/modern_table_two_alt_4b2168a517fd",
+      "model": "cfm:block/gen/modern_table_two_alt_83bee13e2037",
       "y": 0,
       "uvlock": true
     },
     "back=true,forward=false,left=false,right=true": {
-      "model": "cfm:block/gen/modern_table_two_alt_4b2168a517fd",
+      "model": "cfm:block/gen/modern_table_two_alt_83bee13e2037",
       "y": 180,
       "uvlock": true
     },
     "back=true,forward=false,left=true,right=false": {
-      "model": "cfm:block/gen/modern_table_two_alt_4b2168a517fd",
+      "model": "cfm:block/gen/modern_table_two_alt_83bee13e2037",
       "y": 270,
       "uvlock": true
     },
     "back=false,forward=true,left=false,right=false": {
-      "model": "cfm:block/gen/modern_table_one_79d717e630f3",
+      "model": "cfm:block/gen/modern_table_one_8cb91a6015ee",
       "uvlock": true
     },
     "back=false,forward=false,left=false,right=true": {
-      "model": "cfm:block/gen/modern_table_one_79d717e630f3",
+      "model": "cfm:block/gen/modern_table_one_8cb91a6015ee",
       "y": 90,
       "uvlock": true
     },
     "back=false,forward=false,left=true,right=false": {
-      "model": "cfm:block/gen/modern_table_one_79d717e630f3",
+      "model": "cfm:block/gen/modern_table_one_8cb91a6015ee",
       "y": 270,
       "uvlock": true
     },
     "back=true,forward=false,left=false,right=false": {
-      "model": "cfm:block/gen/modern_table_one_79d717e630f3",
+      "model": "cfm:block/gen/modern_table_one_8cb91a6015ee",
       "y": 180,
       "uvlock": true
     },
     "back=false,forward=false,left=false,right=false": {
-      "model": "cfm:block/gen/modern_table_single_c1c2f2ffae54",
+      "model": "cfm:block/gen/modern_table_single_1b268a65fbfb",
       "uvlock": true
     },
     "back=true,forward=true,left=false,right=false": {
-      "model": "cfm:block/gen/modern_table_two_6d2868c445b6",
+      "model": "cfm:block/gen/modern_table_two_614060b7f9a0",
       "y": 90,
       "uvlock": true
     },
     "back=true,forward=true,left=true,right=false": {
-      "model": "cfm:block/gen/modern_table_three_5df8098f8c71",
+      "model": "cfm:block/gen/modern_table_three_dd12a5e3722d",
       "y": 270,
       "uvlock": true
     },
     "back=true,forward=true,left=false,right=true": {
-      "model": "cfm:block/gen/modern_table_three_5df8098f8c71",
+      "model": "cfm:block/gen/modern_table_three_dd12a5e3722d",
       "y": 90,
       "uvlock": true
     },
     "back=false,forward=false,left=true,right=true": {
-      "model": "cfm:block/gen/modern_table_two_6d2868c445b6",
+      "model": "cfm:block/gen/modern_table_two_614060b7f9a0",
       "uvlock": true
     },
     "back=false,forward=true,left=true,right=true": {
-      "model": "cfm:block/gen/modern_table_three_5df8098f8c71",
+      "model": "cfm:block/gen/modern_table_three_dd12a5e3722d",
       "uvlock": true
     },
     "back=true,forward=false,left=true,right=true": {
-      "model": "cfm:block/gen/modern_table_three_5df8098f8c71",
+      "model": "cfm:block/gen/modern_table_three_dd12a5e3722d",
       "y": 180,
       "uvlock": true
     },
     "back=true,forward=true,left=true,right=true": {
-      "model": "cfm:block/gen/modern_table_four_9fa364f81cd8",
+      "model": "cfm:block/gen/modern_table_four_ff2399d6fb72",
       "uvlock": true
     }
   }

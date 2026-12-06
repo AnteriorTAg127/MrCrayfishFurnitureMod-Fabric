@@ -1,18 +1,18 @@
 {
   "variants": {
     "facing=north": {
-      "model": "cfm:block/gen/fridge_9a11375a3b2d",
+      "model": "cfm:block/gen/fridge_986d898edf9d",
       "y": 270
     },
     "facing=south": {
-      "model": "cfm:block/gen/fridge_9a11375a3b2d",
+      "model": "cfm:block/gen/fridge_986d898edf9d",
       "y": 90
     },
     "facing=east": {
-      "model": "cfm:block/gen/fridge_9a11375a3b2d"
+      "model": "cfm:block/gen/fridge_986d898edf9d"
     },
     "facing=west": {
-      "model": "cfm:block/gen/fridge_9a11375a3b2d",
+      "model": "cfm:block/gen/fridge_986d898edf9d",
       "y": 180
     }
   }

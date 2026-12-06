@@ -1,10 +1,10 @@
 {
   "variants": {
     "mode=right_click": {
-      "model": "cfm:block/gen/ceiling_light_off_pre_d8c0a556c821"
+      "model": "cfm:block/gen/ceiling_light_off_pre_6cc209d77c0a"
     },
     "mode=redstone": {
-      "model": "cfm:block/gen/ceiling_light_off_pre_d8c0a556c821"
+      "model": "cfm:block/gen/ceiling_light_off_pre_6cc209d77c0a"
     }
   }
 }

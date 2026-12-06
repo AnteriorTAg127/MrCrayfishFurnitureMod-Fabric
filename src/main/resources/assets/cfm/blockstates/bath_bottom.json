@@ -1,258 +1,258 @@
 {
   "variants": {
     "facing=north,level=0": {
-      "model": "cfm:block/gen/bath_bottom_0_pre_72a3765f304b",
+      "model": "cfm:block/gen/bath_bottom_0_pre_147c73307829",
       "y": 270
     },
     "facing=north,level=1": {
-      "model": "cfm:block/gen/bath_bottom_1_pre_8ebea6bec355",
+      "model": "cfm:block/gen/bath_bottom_1_pre_28bf51fc72e6",
       "y": 270
     },
     "facing=north,level=2": {
-      "model": "cfm:block/gen/bath_bottom_2_pre_35b05a4794bf",
+      "model": "cfm:block/gen/bath_bottom_2_pre_e614fd6a0ab2",
       "y": 270
     },
     "facing=north,level=3": {
-      "model": "cfm:block/gen/bath_bottom_3_pre_b9c8395d07fe",
+      "model": "cfm:block/gen/bath_bottom_3_pre_9c3b7cfa53f4",
       "y": 270
     },
     "facing=north,level=4": {
-      "model": "cfm:block/gen/bath_bottom_4_pre_4e3edb7bec5b",
+      "model": "cfm:block/gen/bath_bottom_4_pre_76b8a371ca87",
       "y": 270
     },
     "facing=north,level=5": {
-      "model": "cfm:block/gen/bath_bottom_5_pre_fc0560b36ac3",
+      "model": "cfm:block/gen/bath_bottom_5_pre_8de06c5bd5dd",
       "y": 270
     },
     "facing=north,level=6": {
-      "model": "cfm:block/gen/bath_bottom_6_pre_ffc4db8eda45",
+      "model": "cfm:block/gen/bath_bottom_6_pre_ed276c87f391",
       "y": 270
     },
     "facing=north,level=7": {
-      "model": "cfm:block/gen/bath_bottom_7_pre_686725b44615",
+      "model": "cfm:block/gen/bath_bottom_7_pre_f8a8d777a845",
       "y": 270
     },
     "facing=north,level=8": {
-      "model": "cfm:block/gen/bath_bottom_8_pre_7669988ebcac",
+      "model": "cfm:block/gen/bath_bottom_8_pre_178222a1d13d",
       "y": 270
     },
     "facing=north,level=9": {
-      "model": "cfm:block/gen/bath_bottom_9_pre_8c92e516b34e",
+      "model": "cfm:block/gen/bath_bottom_9_pre_e22bedc10ad6",
       "y": 270
     },
     "facing=north,level=10": {
-      "model": "cfm:block/gen/bath_bottom_10_pre_1d74da1bc3df",
+      "model": "cfm:block/gen/bath_bottom_10_pre_4018ff68eb2c",
       "y": 270
     },
     "facing=north,level=11": {
-      "model": "cfm:block/gen/bath_bottom_11_pre_63991401316b",
+      "model": "cfm:block/gen/bath_bottom_11_pre_ad0ab8f35145",
       "y": 270
     },
     "facing=north,level=12": {
-      "model": "cfm:block/gen/bath_bottom_12_pre_76c5e0886d8a",
+      "model": "cfm:block/gen/bath_bottom_12_pre_4f82383de747",
       "y": 270
     },
     "facing=north,level=13": {
-      "model": "cfm:block/gen/bath_bottom_13_pre_a87cae239e3c",
+      "model": "cfm:block/gen/bath_bottom_13_pre_923bf7ca2b05",
       "y": 270
     },
     "facing=north,level=14": {
-      "model": "cfm:block/gen/bath_bottom_14_pre_8b0a828c7459",
+      "model": "cfm:block/gen/bath_bottom_14_pre_7844b661db3e",
       "y": 270
     },
     "facing=north,level=15": {
-      "model": "cfm:block/gen/bath_bottom_15_pre_75546f74d119",
+      "model": "cfm:block/gen/bath_bottom_15_pre_b5410d8b3cd4",
       "y": 270
     },
     "facing=north,level=16": {
-      "model": "cfm:block/gen/bath_bottom_16_pre_d4a0ed8717b2",
+      "model": "cfm:block/gen/bath_bottom_16_pre_d647544d2957",
       "y": 270
     },
     "facing=east,level=0": {
-      "model": "cfm:block/gen/bath_bottom_0_pre_72a3765f304b"
+      "model": "cfm:block/gen/bath_bottom_0_pre_147c73307829"
     },
     "facing=east,level=1": {
-      "model": "cfm:block/gen/bath_bottom_1_pre_8ebea6bec355"
+      "model": "cfm:block/gen/bath_bottom_1_pre_28bf51fc72e6"
     },
     "facing=east,level=2": {
-      "model": "cfm:block/gen/bath_bottom_2_pre_35b05a4794bf"
+      "model": "cfm:block/gen/bath_bottom_2_pre_e614fd6a0ab2"
     },
     "facing=east,level=3": {
-      "model": "cfm:block/gen/bath_bottom_3_pre_b9c8395d07fe"
+      "model": "cfm:block/gen/bath_bottom_3_pre_9c3b7cfa53f4"
     },
     "facing=east,level=4": {
-      "model": "cfm:block/gen/bath_bottom_4_pre_4e3edb7bec5b"
+      "model": "cfm:block/gen/bath_bottom_4_pre_76b8a371ca87"
     },
     "facing=east,level=5": {
-      "model": "cfm:block/gen/bath_bottom_5_pre_fc0560b36ac3"
+      "model": "cfm:block/gen/bath_bottom_5_pre_8de06c5bd5dd"
     },
     "facing=east,level=6": {
-      "model": "cfm:block/gen/bath_bottom_6_pre_ffc4db8eda45"
+      "model": "cfm:block/gen/bath_bottom_6_pre_ed276c87f391"
     },
     "facing=east,level=7": {
-      "model": "cfm:block/gen/bath_bottom_7_pre_686725b44615"
+      "model": "cfm:block/gen/bath_bottom_7_pre_f8a8d777a845"
     },
     "facing=east,level=8": {
-      "model": "cfm:block/gen/bath_bottom_8_pre_7669988ebcac"
+      "model": "cfm:block/gen/bath_bottom_8_pre_178222a1d13d"
     },
     "facing=east,level=9": {
-      "model": "cfm:block/gen/bath_bottom_9_pre_8c92e516b34e"
+      "model": "cfm:block/gen/bath_bottom_9_pre_e22bedc10ad6"
     },
     "facing=east,level=10": {
-      "model": "cfm:block/gen/bath_bottom_10_pre_1d74da1bc3df"
+      "model": "cfm:block/gen/bath_bottom_10_pre_4018ff68eb2c"
     },
     "facing=east,level=11": {
-      "model": "cfm:block/gen/bath_bottom_11_pre_63991401316b"
+      "model": "cfm:block/gen/bath_bottom_11_pre_ad0ab8f35145"
     },
     "facing=east,level=12": {
-      "model": "cfm:block/gen/bath_bottom_12_pre_76c5e0886d8a"
+      "model": "cfm:block/gen/bath_bottom_12_pre_4f82383de747"
     },
     "facing=east,level=13": {
-      "model": "cfm:block/gen/bath_bottom_13_pre_a87cae239e3c"
+      "model": "cfm:block/gen/bath_bottom_13_pre_923bf7ca2b05"
     },
     "facing=east,level=14": {
-      "model": "cfm:block/gen/bath_bottom_14_pre_8b0a828c7459"
+      "model": "cfm:block/gen/bath_bottom_14_pre_7844b661db3e"
     },
     "facing=east,level=15": {
-      "model": "cfm:block/gen/bath_bottom_15_pre_75546f74d119"
+      "model": "cfm:block/gen/bath_bottom_15_pre_b5410d8b3cd4"
     },
     "facing=east,level=16": {
-      "model": "cfm:block/gen/bath_bottom_16_pre_d4a0ed8717b2"
+      "model": "cfm:block/gen/bath_bottom_16_pre_d647544d2957"
     },
     "facing=south,level=0": {
-      "model": "cfm:block/gen/bath_bottom_0_pre_72a3765f304b",
+      "model": "cfm:block/gen/bath_bottom_0_pre_147c73307829",
       "y": 90
     },
     "facing=south,level=1": {
-      "model": "cfm:block/gen/bath_bottom_1_pre_8ebea6bec355",
+      "model": "cfm:block/gen/bath_bottom_1_pre_28bf51fc72e6",
       "y": 90
     },
     "facing=south,level=2": {
-      "model": "cfm:block/gen/bath_bottom_2_pre_35b05a4794bf",
+      "model": "cfm:block/gen/bath_bottom_2_pre_e614fd6a0ab2",
       "y": 90
     },
     "facing=south,level=3": {
-      "model": "cfm:block/gen/bath_bottom_3_pre_b9c8395d07fe",
+      "model": "cfm:block/gen/bath_bottom_3_pre_9c3b7cfa53f4",
       "y": 90
     },
     "facing=south,level=4": {
-      "model": "cfm:block/gen/bath_bottom_4_pre_4e3edb7bec5b",
+      "model": "cfm:block/gen/bath_bottom_4_pre_76b8a371ca87",
       "y": 90
     },
     "facing=south,level=5": {
-      "model": "cfm:block/gen/bath_bottom_5_pre_fc0560b36ac3",
+      "model": "cfm:block/gen/bath_bottom_5_pre_8de06c5bd5dd",
       "y": 90
     },
     "facing=south,level=6": {
-      "model": "cfm:block/gen/bath_bottom_6_pre_ffc4db8eda45",
+      "model": "cfm:block/gen/bath_bottom_6_pre_ed276c87f391",
       "y": 90
     },
     "facing=south,level=7": {
-      "model": "cfm:block/gen/bath_bottom_7_pre_686725b44615",
+      "model": "cfm:block/gen/bath_bottom_7_pre_f8a8d777a845",
       "y": 90
     },
     "facing=south,level=8": {
-      "model": "cfm:block/gen/bath_bottom_8_pre_7669988ebcac",
+      "model": "cfm:block/gen/bath_bottom_8_pre_178222a1d13d",
       "y": 90
     },
     "facing=south,level=9": {
-      "model": "cfm:block/gen/bath_bottom_9_pre_8c92e516b34e",
+      "model": "cfm:block/gen/bath_bottom_9_pre_e22bedc10ad6",
       "y": 90
     },
     "facing=south,level=10": {
-      "model": "cfm:block/gen/bath_bottom_10_pre_1d74da1bc3df",
+      "model": "cfm:block/gen/bath_bottom_10_pre_4018ff68eb2c",
       "y": 90
     },
     "facing=south,level=11": {
-      "model": "cfm:block/gen/bath_bottom_11_pre_63991401316b",
+      "model": "cfm:block/gen/bath_bottom_11_pre_ad0ab8f35145",
       "y": 90
     },
     "facing=south,level=12": {
-      "model": "cfm:block/gen/bath_bottom_12_pre_76c5e0886d8a",
+      "model": "cfm:block/gen/bath_bottom_12_pre_4f82383de747",
       "y": 90
     },
     "facing=south,level=13": {
-      "model": "cfm:block/gen/bath_bottom_13_pre_a87cae239e3c",
+      "model": "cfm:block/gen/bath_bottom_13_pre_923bf7ca2b05",
       "y": 90
     },
     "facing=south,level=14": {
-      "model": "cfm:block/gen/bath_bottom_14_pre_8b0a828c7459",
+      "model": "cfm:block/gen/bath_bottom_14_pre_7844b661db3e",
       "y": 90
     },
     "facing=south,level=15": {
-      "model": "cfm:block/gen/bath_bottom_15_pre_75546f74d119",
+      "model": "cfm:block/gen/bath_bottom_15_pre_b5410d8b3cd4",
       "y": 90
     },
     "facing=south,level=16": {
-      "model": "cfm:block/gen/bath_bottom_16_pre_d4a0ed8717b2",
+      "model": "cfm:block/gen/bath_bottom_16_pre_d647544d2957",
       "y": 90
     },
     "facing=west,level=0": {
-      "model": "cfm:block/gen/bath_bottom_0_pre_72a3765f304b",
+      "model": "cfm:block/gen/bath_bottom_0_pre_147c73307829",
       "y": 180
     },
     "facing=west,level=1": {
-      "model": "cfm:block/gen/bath_bottom_1_pre_8ebea6bec355",
+      "model": "cfm:block/gen/bath_bottom_1_pre_28bf51fc72e6",
       "y": 180
     },
     "facing=west,level=2": {
-      "model": "cfm:block/gen/bath_bottom_2_pre_35b05a4794bf",
+      "model": "cfm:block/gen/bath_bottom_2_pre_e614fd6a0ab2",
       "y": 180
     },
     "facing=west,level=3": {
-      "model": "cfm:block/gen/bath_bottom_3_pre_b9c8395d07fe",
+      "model": "cfm:block/gen/bath_bottom_3_pre_9c3b7cfa53f4",
       "y": 180
     },
     "facing=west,level=4": {
-      "model": "cfm:block/gen/bath_bottom_4_pre_4e3edb7bec5b",
+      "model": "cfm:block/gen/bath_bottom_4_pre_76b8a371ca87",
       "y": 180
     },
     "facing=west,level=5": {
-      "model": "cfm:block/gen/bath_bottom_5_pre_fc0560b36ac3",
+      "model": "cfm:block/gen/bath_bottom_5_pre_8de06c5bd5dd",
       "y": 180
     },
     "facing=west,level=6": {
-      "model": "cfm:block/gen/bath_bottom_6_pre_ffc4db8eda45",
+      "model": "cfm:block/gen/bath_bottom_6_pre_ed276c87f391",
       "y": 180
     },
     "facing=west,level=7": {
-      "model": "cfm:block/gen/bath_bottom_7_pre_686725b44615",
+      "model": "cfm:block/gen/bath_bottom_7_pre_f8a8d777a845",
       "y": 180
     },
     "facing=west,level=8": {
-      "model": "cfm:block/gen/bath_bottom_8_pre_7669988ebcac",
+      "model": "cfm:block/gen/bath_bottom_8_pre_178222a1d13d",
       "y": 180
     },
     "facing=west,level=9": {
-      "model": "cfm:block/gen/bath_bottom_9_pre_8c92e516b34e",
+      "model": "cfm:block/gen/bath_bottom_9_pre_e22bedc10ad6",
       "y": 180
     },
     "facing=west,level=10": {
-      "model": "cfm:block/gen/bath_bottom_10_pre_1d74da1bc3df",
+      "model": "cfm:block/gen/bath_bottom_10_pre_4018ff68eb2c",
       "y": 180
     },
     "facing=west,level=11": {
-      "model": "cfm:block/gen/bath_bottom_11_pre_63991401316b",
+      "model": "cfm:block/gen/bath_bottom_11_pre_ad0ab8f35145",
       "y": 180
     },
     "facing=west,level=12": {
-      "model": "cfm:block/gen/bath_bottom_12_pre_76c5e0886d8a",
+      "model": "cfm:block/gen/bath_bottom_12_pre_4f82383de747",
       "y": 180
     },
     "facing=west,level=13": {
-      "model": "cfm:block/gen/bath_bottom_13_pre_a87cae239e3c",
+      "model": "cfm:block/gen/bath_bottom_13_pre_923bf7ca2b05",
       "y": 180
     },
     "facing=west,level=14": {
-      "model": "cfm:block/gen/bath_bottom_14_pre_8b0a828c7459",
+      "model": "cfm:block/gen/bath_bottom_14_pre_7844b661db3e",
       "y": 180
     },
     "facing=west,level=15": {
-      "model": "cfm:block/gen/bath_bottom_15_pre_75546f74d119",
+      "model": "cfm:block/gen/bath_bottom_15_pre_b5410d8b3cd4",
       "y": 180
     },
     "facing=west,level=16": {
-      "model": "cfm:block/gen/bath_bottom_16_pre_d4a0ed8717b2",
+      "model": "cfm:block/gen/bath_bottom_16_pre_d647544d2957",
       "y": 180
     }
   }

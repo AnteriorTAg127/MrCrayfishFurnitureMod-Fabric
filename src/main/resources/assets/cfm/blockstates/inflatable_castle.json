@@ -4,993 +4,993 @@
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=white,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_e1bd11d8f9a8",
+      "model": "cfm:block/gen/inflatable_castle_end_ab6816ca0446",
       "y": 180
     },
     "color=white,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_e1bd11d8f9a8",
+      "model": "cfm:block/gen/inflatable_castle_end_ab6816ca0446",
       "y": 270
     },
     "color=white,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_e1bd11d8f9a8",
+      "model": "cfm:block/gen/inflatable_castle_end_ab6816ca0446",
       "y": 0
     },
     "color=white,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_e1bd11d8f9a8",
+      "model": "cfm:block/gen/inflatable_castle_end_ab6816ca0446",
       "y": 90
     },
     "color=white,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_a20eb2d5c360",
+      "model": "cfm:block/gen/inflatable_castle_middle_a6b1c1f3ba81",
       "y": 0
     },
     "color=white,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_a20eb2d5c360",
+      "model": "cfm:block/gen/inflatable_castle_middle_a6b1c1f3ba81",
       "y": 90
     },
     "color=white,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_de8f5f090994",
+      "model": "cfm:block/gen/inflatable_castle_corner_abcae01e58b9",
       "y": 0
     },
     "color=white,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_de8f5f090994",
+      "model": "cfm:block/gen/inflatable_castle_corner_abcae01e58b9",
       "y": 90
     },
     "color=white,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_de8f5f090994",
+      "model": "cfm:block/gen/inflatable_castle_corner_abcae01e58b9",
       "y": 270
     },
     "color=white,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_de8f5f090994",
+      "model": "cfm:block/gen/inflatable_castle_corner_abcae01e58b9",
       "y": 180
     },
     "color=white,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_cce839b53d87",
+      "model": "cfm:block/gen/inflatable_castle_three_2ce39664b2c2",
       "y": 0
     },
     "color=white,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_cce839b53d87",
+      "model": "cfm:block/gen/inflatable_castle_three_2ce39664b2c2",
       "y": 90
     },
     "color=white,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_cce839b53d87",
+      "model": "cfm:block/gen/inflatable_castle_three_2ce39664b2c2",
       "y": 180
     },
     "color=white,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_cce839b53d87",
+      "model": "cfm:block/gen/inflatable_castle_three_2ce39664b2c2",
       "y": 270
     },
     "color=white,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_9ea3cea4da83"
+      "model": "cfm:block/gen/inflatable_castle_all_3503bfb62912"
     },
     "color=orange,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=orange,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_2c472b11af93",
+      "model": "cfm:block/gen/inflatable_castle_end_71ada8dbf96c",
       "y": 180
     },
     "color=orange,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_2c472b11af93",
+      "model": "cfm:block/gen/inflatable_castle_end_71ada8dbf96c",
       "y": 270
     },
     "color=orange,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_2c472b11af93",
+      "model": "cfm:block/gen/inflatable_castle_end_71ada8dbf96c",
       "y": 0
     },
     "color=orange,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_2c472b11af93",
+      "model": "cfm:block/gen/inflatable_castle_end_71ada8dbf96c",
       "y": 90
     },
     "color=orange,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_f671fb2f9d44",
+      "model": "cfm:block/gen/inflatable_castle_middle_f08a1d7ee6e5",
       "y": 0
     },
     "color=orange,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_f671fb2f9d44",
+      "model": "cfm:block/gen/inflatable_castle_middle_f08a1d7ee6e5",
       "y": 90
     },
     "color=orange,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_006e74878e72",
+      "model": "cfm:block/gen/inflatable_castle_corner_0a4dd099bbaa",
       "y": 0
     },
     "color=orange,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_006e74878e72",
+      "model": "cfm:block/gen/inflatable_castle_corner_0a4dd099bbaa",
       "y": 90
     },
     "color=orange,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_006e74878e72",
+      "model": "cfm:block/gen/inflatable_castle_corner_0a4dd099bbaa",
       "y": 270
     },
     "color=orange,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_006e74878e72",
+      "model": "cfm:block/gen/inflatable_castle_corner_0a4dd099bbaa",
       "y": 180
     },
     "color=orange,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_c1323ab9f02e",
+      "model": "cfm:block/gen/inflatable_castle_three_ee77d1569711",
       "y": 0
     },
     "color=orange,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_c1323ab9f02e",
+      "model": "cfm:block/gen/inflatable_castle_three_ee77d1569711",
       "y": 90
     },
     "color=orange,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_c1323ab9f02e",
+      "model": "cfm:block/gen/inflatable_castle_three_ee77d1569711",
       "y": 180
     },
     "color=orange,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_c1323ab9f02e",
+      "model": "cfm:block/gen/inflatable_castle_three_ee77d1569711",
       "y": 270
     },
     "color=orange,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_6be33259175e"
+      "model": "cfm:block/gen/inflatable_castle_all_f7830f56e548"
     },
     "color=magenta,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=magenta,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_590a2d62a7e1",
+      "model": "cfm:block/gen/inflatable_castle_end_ffcc970a5c32",
       "y": 180
     },
     "color=magenta,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_590a2d62a7e1",
+      "model": "cfm:block/gen/inflatable_castle_end_ffcc970a5c32",
       "y": 270
     },
     "color=magenta,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_590a2d62a7e1",
+      "model": "cfm:block/gen/inflatable_castle_end_ffcc970a5c32",
       "y": 0
     },
     "color=magenta,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_590a2d62a7e1",
+      "model": "cfm:block/gen/inflatable_castle_end_ffcc970a5c32",
       "y": 90
     },
     "color=magenta,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_ad7e0557d139",
+      "model": "cfm:block/gen/inflatable_castle_middle_f17166395294",
       "y": 0
     },
     "color=magenta,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_ad7e0557d139",
+      "model": "cfm:block/gen/inflatable_castle_middle_f17166395294",
       "y": 90
     },
     "color=magenta,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_bd84b34e7e9e",
+      "model": "cfm:block/gen/inflatable_castle_corner_bea84abfa745",
       "y": 0
     },
     "color=magenta,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_bd84b34e7e9e",
+      "model": "cfm:block/gen/inflatable_castle_corner_bea84abfa745",
       "y": 90
     },
     "color=magenta,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_bd84b34e7e9e",
+      "model": "cfm:block/gen/inflatable_castle_corner_bea84abfa745",
       "y": 270
     },
     "color=magenta,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_bd84b34e7e9e",
+      "model": "cfm:block/gen/inflatable_castle_corner_bea84abfa745",
       "y": 180
     },
     "color=magenta,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_364e25a659b9",
+      "model": "cfm:block/gen/inflatable_castle_three_8a23a1049993",
       "y": 0
     },
     "color=magenta,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_364e25a659b9",
+      "model": "cfm:block/gen/inflatable_castle_three_8a23a1049993",
       "y": 90
     },
     "color=magenta,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_364e25a659b9",
+      "model": "cfm:block/gen/inflatable_castle_three_8a23a1049993",
       "y": 180
     },
     "color=magenta,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_364e25a659b9",
+      "model": "cfm:block/gen/inflatable_castle_three_8a23a1049993",
       "y": 270
     },
     "color=magenta,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_bb7238a31ed2"
+      "model": "cfm:block/gen/inflatable_castle_all_6c25acff2f99"
     },
     "color=light_blue,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=light_blue,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_40845a8ce245",
+      "model": "cfm:block/gen/inflatable_castle_end_3d3b44a3e3b5",
       "y": 180
     },
     "color=light_blue,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_40845a8ce245",
+      "model": "cfm:block/gen/inflatable_castle_end_3d3b44a3e3b5",
       "y": 270
     },
     "color=light_blue,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_40845a8ce245",
+      "model": "cfm:block/gen/inflatable_castle_end_3d3b44a3e3b5",
       "y": 0
     },
     "color=light_blue,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_40845a8ce245",
+      "model": "cfm:block/gen/inflatable_castle_end_3d3b44a3e3b5",
       "y": 90
     },
     "color=light_blue,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_ddae6ca77a7c",
+      "model": "cfm:block/gen/inflatable_castle_middle_60a7359f3692",
       "y": 0
     },
     "color=light_blue,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_ddae6ca77a7c",
+      "model": "cfm:block/gen/inflatable_castle_middle_60a7359f3692",
       "y": 90
     },
     "color=light_blue,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_bed6a59e9758",
+      "model": "cfm:block/gen/inflatable_castle_corner_a91f14d049cb",
       "y": 0
     },
     "color=light_blue,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_bed6a59e9758",
+      "model": "cfm:block/gen/inflatable_castle_corner_a91f14d049cb",
       "y": 90
     },
     "color=light_blue,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_bed6a59e9758",
+      "model": "cfm:block/gen/inflatable_castle_corner_a91f14d049cb",
       "y": 270
     },
     "color=light_blue,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_bed6a59e9758",
+      "model": "cfm:block/gen/inflatable_castle_corner_a91f14d049cb",
       "y": 180
     },
     "color=light_blue,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_97d44fee02d5",
+      "model": "cfm:block/gen/inflatable_castle_three_1beef9b41492",
       "y": 0
     },
     "color=light_blue,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_97d44fee02d5",
+      "model": "cfm:block/gen/inflatable_castle_three_1beef9b41492",
       "y": 90
     },
     "color=light_blue,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_97d44fee02d5",
+      "model": "cfm:block/gen/inflatable_castle_three_1beef9b41492",
       "y": 180
     },
     "color=light_blue,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_97d44fee02d5",
+      "model": "cfm:block/gen/inflatable_castle_three_1beef9b41492",
       "y": 270
     },
     "color=light_blue,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_4dd6e4243840"
+      "model": "cfm:block/gen/inflatable_castle_all_9d03d64dffb9"
     },
     "color=yellow,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=yellow,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_a462780850cd",
+      "model": "cfm:block/gen/inflatable_castle_end_328a2ff85167",
       "y": 180
     },
     "color=yellow,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_a462780850cd",
+      "model": "cfm:block/gen/inflatable_castle_end_328a2ff85167",
       "y": 270
     },
     "color=yellow,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_a462780850cd",
+      "model": "cfm:block/gen/inflatable_castle_end_328a2ff85167",
       "y": 0
     },
     "color=yellow,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_a462780850cd",
+      "model": "cfm:block/gen/inflatable_castle_end_328a2ff85167",
       "y": 90
     },
     "color=yellow,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_f41216b6d115",
+      "model": "cfm:block/gen/inflatable_castle_middle_d3f117d65b42",
       "y": 0
     },
     "color=yellow,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_f41216b6d115",
+      "model": "cfm:block/gen/inflatable_castle_middle_d3f117d65b42",
       "y": 90
     },
     "color=yellow,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_401baecd6fff",
+      "model": "cfm:block/gen/inflatable_castle_corner_a3fdfb677047",
       "y": 0
     },
     "color=yellow,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_401baecd6fff",
+      "model": "cfm:block/gen/inflatable_castle_corner_a3fdfb677047",
       "y": 90
     },
     "color=yellow,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_401baecd6fff",
+      "model": "cfm:block/gen/inflatable_castle_corner_a3fdfb677047",
       "y": 270
     },
     "color=yellow,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_401baecd6fff",
+      "model": "cfm:block/gen/inflatable_castle_corner_a3fdfb677047",
       "y": 180
     },
     "color=yellow,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_4d2a7b9601cb",
+      "model": "cfm:block/gen/inflatable_castle_three_302e5720d563",
       "y": 0
     },
     "color=yellow,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_4d2a7b9601cb",
+      "model": "cfm:block/gen/inflatable_castle_three_302e5720d563",
       "y": 90
     },
     "color=yellow,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_4d2a7b9601cb",
+      "model": "cfm:block/gen/inflatable_castle_three_302e5720d563",
       "y": 180
     },
     "color=yellow,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_4d2a7b9601cb",
+      "model": "cfm:block/gen/inflatable_castle_three_302e5720d563",
       "y": 270
     },
     "color=yellow,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_947b6c521d11"
+      "model": "cfm:block/gen/inflatable_castle_all_b00517091b2c"
     },
     "color=lime,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=lime,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_f1f0387591c1",
+      "model": "cfm:block/gen/inflatable_castle_end_b4c0cb7cac91",
       "y": 180
     },
     "color=lime,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_f1f0387591c1",
+      "model": "cfm:block/gen/inflatable_castle_end_b4c0cb7cac91",
       "y": 270
     },
     "color=lime,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_f1f0387591c1",
+      "model": "cfm:block/gen/inflatable_castle_end_b4c0cb7cac91",
       "y": 0
     },
     "color=lime,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_f1f0387591c1",
+      "model": "cfm:block/gen/inflatable_castle_end_b4c0cb7cac91",
       "y": 90
     },
     "color=lime,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_1f466cfa8fb7",
+      "model": "cfm:block/gen/inflatable_castle_middle_521d954d571b",
       "y": 0
     },
     "color=lime,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_1f466cfa8fb7",
+      "model": "cfm:block/gen/inflatable_castle_middle_521d954d571b",
       "y": 90
     },
     "color=lime,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_17120239fc29",
+      "model": "cfm:block/gen/inflatable_castle_corner_3f556463712c",
       "y": 0
     },
     "color=lime,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_17120239fc29",
+      "model": "cfm:block/gen/inflatable_castle_corner_3f556463712c",
       "y": 90
     },
     "color=lime,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_17120239fc29",
+      "model": "cfm:block/gen/inflatable_castle_corner_3f556463712c",
       "y": 270
     },
     "color=lime,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_17120239fc29",
+      "model": "cfm:block/gen/inflatable_castle_corner_3f556463712c",
       "y": 180
     },
     "color=lime,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_e111e3cec39c",
+      "model": "cfm:block/gen/inflatable_castle_three_bb5d69634b7a",
       "y": 0
     },
     "color=lime,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_e111e3cec39c",
+      "model": "cfm:block/gen/inflatable_castle_three_bb5d69634b7a",
       "y": 90
     },
     "color=lime,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_e111e3cec39c",
+      "model": "cfm:block/gen/inflatable_castle_three_bb5d69634b7a",
       "y": 180
     },
     "color=lime,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_e111e3cec39c",
+      "model": "cfm:block/gen/inflatable_castle_three_bb5d69634b7a",
       "y": 270
     },
     "color=lime,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_81b98a70e186"
+      "model": "cfm:block/gen/inflatable_castle_all_73a6df2c7e64"
     },
     "color=pink,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=pink,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_6e34716ae09d",
+      "model": "cfm:block/gen/inflatable_castle_end_f3e62b789ea7",
       "y": 180
     },
     "color=pink,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_6e34716ae09d",
+      "model": "cfm:block/gen/inflatable_castle_end_f3e62b789ea7",
       "y": 270
     },
     "color=pink,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_6e34716ae09d",
+      "model": "cfm:block/gen/inflatable_castle_end_f3e62b789ea7",
       "y": 0
     },
     "color=pink,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_6e34716ae09d",
+      "model": "cfm:block/gen/inflatable_castle_end_f3e62b789ea7",
       "y": 90
     },
     "color=pink,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_2948905c2ba4",
+      "model": "cfm:block/gen/inflatable_castle_middle_2eb947811781",
       "y": 0
     },
     "color=pink,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_2948905c2ba4",
+      "model": "cfm:block/gen/inflatable_castle_middle_2eb947811781",
       "y": 90
     },
     "color=pink,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_860966eadbdd",
+      "model": "cfm:block/gen/inflatable_castle_corner_c831fe201dc8",
       "y": 0
     },
     "color=pink,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_860966eadbdd",
+      "model": "cfm:block/gen/inflatable_castle_corner_c831fe201dc8",
       "y": 90
     },
     "color=pink,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_860966eadbdd",
+      "model": "cfm:block/gen/inflatable_castle_corner_c831fe201dc8",
       "y": 270
     },
     "color=pink,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_860966eadbdd",
+      "model": "cfm:block/gen/inflatable_castle_corner_c831fe201dc8",
       "y": 180
     },
     "color=pink,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_6ace3b54877d",
+      "model": "cfm:block/gen/inflatable_castle_three_8a8640e16913",
       "y": 0
     },
     "color=pink,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_6ace3b54877d",
+      "model": "cfm:block/gen/inflatable_castle_three_8a8640e16913",
       "y": 90
     },
     "color=pink,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_6ace3b54877d",
+      "model": "cfm:block/gen/inflatable_castle_three_8a8640e16913",
       "y": 180
     },
     "color=pink,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_6ace3b54877d",
+      "model": "cfm:block/gen/inflatable_castle_three_8a8640e16913",
       "y": 270
     },
     "color=pink,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_ff27b2c6ba5e"
+      "model": "cfm:block/gen/inflatable_castle_all_630b9248aa1b"
     },
     "color=gray,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=gray,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_aff61d81f5d8",
+      "model": "cfm:block/gen/inflatable_castle_end_a60a7c81e802",
       "y": 180
     },
     "color=gray,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_aff61d81f5d8",
+      "model": "cfm:block/gen/inflatable_castle_end_a60a7c81e802",
       "y": 270
     },
     "color=gray,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_aff61d81f5d8",
+      "model": "cfm:block/gen/inflatable_castle_end_a60a7c81e802",
       "y": 0
     },
     "color=gray,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_aff61d81f5d8",
+      "model": "cfm:block/gen/inflatable_castle_end_a60a7c81e802",
       "y": 90
     },
     "color=gray,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_1c7b7c83a37d",
+      "model": "cfm:block/gen/inflatable_castle_middle_55a377b7246c",
       "y": 0
     },
     "color=gray,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_1c7b7c83a37d",
+      "model": "cfm:block/gen/inflatable_castle_middle_55a377b7246c",
       "y": 90
     },
     "color=gray,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_a3fe44d5f7db",
+      "model": "cfm:block/gen/inflatable_castle_corner_2ddade104ecc",
       "y": 0
     },
     "color=gray,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_a3fe44d5f7db",
+      "model": "cfm:block/gen/inflatable_castle_corner_2ddade104ecc",
       "y": 90
     },
     "color=gray,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_a3fe44d5f7db",
+      "model": "cfm:block/gen/inflatable_castle_corner_2ddade104ecc",
       "y": 270
     },
     "color=gray,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_a3fe44d5f7db",
+      "model": "cfm:block/gen/inflatable_castle_corner_2ddade104ecc",
       "y": 180
     },
     "color=gray,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_b0d3621ccf82",
+      "model": "cfm:block/gen/inflatable_castle_three_c9e2bea41429",
       "y": 0
     },
     "color=gray,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_b0d3621ccf82",
+      "model": "cfm:block/gen/inflatable_castle_three_c9e2bea41429",
       "y": 90
     },
     "color=gray,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_b0d3621ccf82",
+      "model": "cfm:block/gen/inflatable_castle_three_c9e2bea41429",
       "y": 180
     },
     "color=gray,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_b0d3621ccf82",
+      "model": "cfm:block/gen/inflatable_castle_three_c9e2bea41429",
       "y": 270
     },
     "color=gray,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_a7ecb3d2d16b"
+      "model": "cfm:block/gen/inflatable_castle_all_f2bda0ed583b"
     },
     "color=silver,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=silver,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_70e612eb2c34",
+      "model": "cfm:block/gen/inflatable_castle_end_fcdaa2e9dda7",
       "y": 180
     },
     "color=silver,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_70e612eb2c34",
+      "model": "cfm:block/gen/inflatable_castle_end_fcdaa2e9dda7",
       "y": 270
     },
     "color=silver,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_70e612eb2c34",
+      "model": "cfm:block/gen/inflatable_castle_end_fcdaa2e9dda7",
       "y": 0
     },
     "color=silver,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_70e612eb2c34",
+      "model": "cfm:block/gen/inflatable_castle_end_fcdaa2e9dda7",
       "y": 90
     },
     "color=silver,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_ea6c3af5b4fe",
+      "model": "cfm:block/gen/inflatable_castle_middle_b8e7e165b16a",
       "y": 0
     },
     "color=silver,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_ea6c3af5b4fe",
+      "model": "cfm:block/gen/inflatable_castle_middle_b8e7e165b16a",
       "y": 90
     },
     "color=silver,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_42d879067368",
+      "model": "cfm:block/gen/inflatable_castle_corner_0d5416401371",
       "y": 0
     },
     "color=silver,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_42d879067368",
+      "model": "cfm:block/gen/inflatable_castle_corner_0d5416401371",
       "y": 90
     },
     "color=silver,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_42d879067368",
+      "model": "cfm:block/gen/inflatable_castle_corner_0d5416401371",
       "y": 270
     },
     "color=silver,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_42d879067368",
+      "model": "cfm:block/gen/inflatable_castle_corner_0d5416401371",
       "y": 180
     },
     "color=silver,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_a4a5fddf6a0f",
+      "model": "cfm:block/gen/inflatable_castle_three_6a5449b232ea",
       "y": 0
     },
     "color=silver,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_a4a5fddf6a0f",
+      "model": "cfm:block/gen/inflatable_castle_three_6a5449b232ea",
       "y": 90
     },
     "color=silver,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_a4a5fddf6a0f",
+      "model": "cfm:block/gen/inflatable_castle_three_6a5449b232ea",
       "y": 180
     },
     "color=silver,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_a4a5fddf6a0f",
+      "model": "cfm:block/gen/inflatable_castle_three_6a5449b232ea",
       "y": 270
     },
     "color=silver,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_22c95e65029d"
+      "model": "cfm:block/gen/inflatable_castle_all_2c08ee0b2017"
     },
     "color=cyan,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=cyan,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_d603f6c05198",
+      "model": "cfm:block/gen/inflatable_castle_end_3bc11ed4d350",
       "y": 180
     },
     "color=cyan,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_d603f6c05198",
+      "model": "cfm:block/gen/inflatable_castle_end_3bc11ed4d350",
       "y": 270
     },
     "color=cyan,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_d603f6c05198",
+      "model": "cfm:block/gen/inflatable_castle_end_3bc11ed4d350",
       "y": 0
     },
     "color=cyan,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_d603f6c05198",
+      "model": "cfm:block/gen/inflatable_castle_end_3bc11ed4d350",
       "y": 90
     },
     "color=cyan,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_46130533d5cb",
+      "model": "cfm:block/gen/inflatable_castle_middle_c278548634da",
       "y": 0
     },
     "color=cyan,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_46130533d5cb",
+      "model": "cfm:block/gen/inflatable_castle_middle_c278548634da",
       "y": 90
     },
     "color=cyan,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_381b5cced4e3",
+      "model": "cfm:block/gen/inflatable_castle_corner_50e127ccd3f0",
       "y": 0
     },
     "color=cyan,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_381b5cced4e3",
+      "model": "cfm:block/gen/inflatable_castle_corner_50e127ccd3f0",
       "y": 90
     },
     "color=cyan,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_381b5cced4e3",
+      "model": "cfm:block/gen/inflatable_castle_corner_50e127ccd3f0",
       "y": 270
     },
     "color=cyan,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_381b5cced4e3",
+      "model": "cfm:block/gen/inflatable_castle_corner_50e127ccd3f0",
       "y": 180
     },
     "color=cyan,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_1d0703bd0688",
+      "model": "cfm:block/gen/inflatable_castle_three_a2fc85bb6782",
       "y": 0
     },
     "color=cyan,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_1d0703bd0688",
+      "model": "cfm:block/gen/inflatable_castle_three_a2fc85bb6782",
       "y": 90
     },
     "color=cyan,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_1d0703bd0688",
+      "model": "cfm:block/gen/inflatable_castle_three_a2fc85bb6782",
       "y": 180
     },
     "color=cyan,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_1d0703bd0688",
+      "model": "cfm:block/gen/inflatable_castle_three_a2fc85bb6782",
       "y": 270
     },
     "color=cyan,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_d457937d0a73"
+      "model": "cfm:block/gen/inflatable_castle_all_53c45d170e84"
     },
     "color=purple,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=purple,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_2eafd455d659",
+      "model": "cfm:block/gen/inflatable_castle_end_2b575ca89cdd",
       "y": 180
     },
     "color=purple,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_2eafd455d659",
+      "model": "cfm:block/gen/inflatable_castle_end_2b575ca89cdd",
       "y": 270
     },
     "color=purple,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_2eafd455d659",
+      "model": "cfm:block/gen/inflatable_castle_end_2b575ca89cdd",
       "y": 0
     },
     "color=purple,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_2eafd455d659",
+      "model": "cfm:block/gen/inflatable_castle_end_2b575ca89cdd",
       "y": 90
     },
     "color=purple,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_be9846c97469",
+      "model": "cfm:block/gen/inflatable_castle_middle_1659498c2fb8",
       "y": 0
     },
     "color=purple,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_be9846c97469",
+      "model": "cfm:block/gen/inflatable_castle_middle_1659498c2fb8",
       "y": 90
     },
     "color=purple,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_75408b6d80b4",
+      "model": "cfm:block/gen/inflatable_castle_corner_4b3ac106ffc4",
       "y": 0
     },
     "color=purple,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_75408b6d80b4",
+      "model": "cfm:block/gen/inflatable_castle_corner_4b3ac106ffc4",
       "y": 90
     },
     "color=purple,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_75408b6d80b4",
+      "model": "cfm:block/gen/inflatable_castle_corner_4b3ac106ffc4",
       "y": 270
     },
     "color=purple,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_75408b6d80b4",
+      "model": "cfm:block/gen/inflatable_castle_corner_4b3ac106ffc4",
       "y": 180
     },
     "color=purple,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_2e85124a51be",
+      "model": "cfm:block/gen/inflatable_castle_three_af317bd681b9",
       "y": 0
     },
     "color=purple,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_2e85124a51be",
+      "model": "cfm:block/gen/inflatable_castle_three_af317bd681b9",
       "y": 90
     },
     "color=purple,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_2e85124a51be",
+      "model": "cfm:block/gen/inflatable_castle_three_af317bd681b9",
       "y": 180
     },
     "color=purple,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_2e85124a51be",
+      "model": "cfm:block/gen/inflatable_castle_three_af317bd681b9",
       "y": 270
     },
     "color=purple,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_ffc372f05fa8"
+      "model": "cfm:block/gen/inflatable_castle_all_c2c87d29d409"
     },
     "color=blue,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=blue,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_40b5e7ab2a09",
+      "model": "cfm:block/gen/inflatable_castle_end_8727c2ed03a9",
       "y": 180
     },
     "color=blue,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_40b5e7ab2a09",
+      "model": "cfm:block/gen/inflatable_castle_end_8727c2ed03a9",
       "y": 270
     },
     "color=blue,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_40b5e7ab2a09",
+      "model": "cfm:block/gen/inflatable_castle_end_8727c2ed03a9",
       "y": 0
     },
     "color=blue,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_40b5e7ab2a09",
+      "model": "cfm:block/gen/inflatable_castle_end_8727c2ed03a9",
       "y": 90
     },
     "color=blue,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_53b624737210",
+      "model": "cfm:block/gen/inflatable_castle_middle_3aec5e5cff5a",
       "y": 0
     },
     "color=blue,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_53b624737210",
+      "model": "cfm:block/gen/inflatable_castle_middle_3aec5e5cff5a",
       "y": 90
     },
     "color=blue,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_e75c65ec1935",
+      "model": "cfm:block/gen/inflatable_castle_corner_358f8cafc138",
       "y": 0
     },
     "color=blue,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_e75c65ec1935",
+      "model": "cfm:block/gen/inflatable_castle_corner_358f8cafc138",
       "y": 90
     },
     "color=blue,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_e75c65ec1935",
+      "model": "cfm:block/gen/inflatable_castle_corner_358f8cafc138",
       "y": 270
     },
     "color=blue,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_e75c65ec1935",
+      "model": "cfm:block/gen/inflatable_castle_corner_358f8cafc138",
       "y": 180
     },
     "color=blue,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_61e871c36a83",
+      "model": "cfm:block/gen/inflatable_castle_three_94e05515a772",
       "y": 0
     },
     "color=blue,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_61e871c36a83",
+      "model": "cfm:block/gen/inflatable_castle_three_94e05515a772",
       "y": 90
     },
     "color=blue,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_61e871c36a83",
+      "model": "cfm:block/gen/inflatable_castle_three_94e05515a772",
       "y": 180
     },
     "color=blue,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_61e871c36a83",
+      "model": "cfm:block/gen/inflatable_castle_three_94e05515a772",
       "y": 270
     },
     "color=blue,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_df4de0b21b60"
+      "model": "cfm:block/gen/inflatable_castle_all_5195256a9706"
     },
     "color=brown,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=brown,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_b2ef68aeafff",
+      "model": "cfm:block/gen/inflatable_castle_end_aedd26f4ce13",
       "y": 180
     },
     "color=brown,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_b2ef68aeafff",
+      "model": "cfm:block/gen/inflatable_castle_end_aedd26f4ce13",
       "y": 270
     },
     "color=brown,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_b2ef68aeafff",
+      "model": "cfm:block/gen/inflatable_castle_end_aedd26f4ce13",
       "y": 0
     },
     "color=brown,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_b2ef68aeafff",
+      "model": "cfm:block/gen/inflatable_castle_end_aedd26f4ce13",
       "y": 90
     },
     "color=brown,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_7898c1641664",
+      "model": "cfm:block/gen/inflatable_castle_middle_48237372ab33",
       "y": 0
     },
     "color=brown,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_7898c1641664",
+      "model": "cfm:block/gen/inflatable_castle_middle_48237372ab33",
       "y": 90
     },
     "color=brown,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_d820862d0681",
+      "model": "cfm:block/gen/inflatable_castle_corner_fa567dd98d7a",
       "y": 0
     },
     "color=brown,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_d820862d0681",
+      "model": "cfm:block/gen/inflatable_castle_corner_fa567dd98d7a",
       "y": 90
     },
     "color=brown,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_d820862d0681",
+      "model": "cfm:block/gen/inflatable_castle_corner_fa567dd98d7a",
       "y": 270
     },
     "color=brown,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_d820862d0681",
+      "model": "cfm:block/gen/inflatable_castle_corner_fa567dd98d7a",
       "y": 180
     },
     "color=brown,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_a465eb0c36ba",
+      "model": "cfm:block/gen/inflatable_castle_three_d5e8d6903453",
       "y": 0
     },
     "color=brown,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_a465eb0c36ba",
+      "model": "cfm:block/gen/inflatable_castle_three_d5e8d6903453",
       "y": 90
     },
     "color=brown,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_a465eb0c36ba",
+      "model": "cfm:block/gen/inflatable_castle_three_d5e8d6903453",
       "y": 180
     },
     "color=brown,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_a465eb0c36ba",
+      "model": "cfm:block/gen/inflatable_castle_three_d5e8d6903453",
       "y": 270
     },
     "color=brown,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_bc7b64bab3e9"
+      "model": "cfm:block/gen/inflatable_castle_all_5e8dd6c61c9e"
     },
     "color=green,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=green,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_875ff315d108",
+      "model": "cfm:block/gen/inflatable_castle_end_0ebaf0f3ba01",
       "y": 180
     },
     "color=green,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_875ff315d108",
+      "model": "cfm:block/gen/inflatable_castle_end_0ebaf0f3ba01",
       "y": 270
     },
     "color=green,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_875ff315d108",
+      "model": "cfm:block/gen/inflatable_castle_end_0ebaf0f3ba01",
       "y": 0
     },
     "color=green,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_875ff315d108",
+      "model": "cfm:block/gen/inflatable_castle_end_0ebaf0f3ba01",
       "y": 90
     },
     "color=green,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_3c9219dd892f",
+      "model": "cfm:block/gen/inflatable_castle_middle_f7e76e5e0ae5",
       "y": 0
     },
     "color=green,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_3c9219dd892f",
+      "model": "cfm:block/gen/inflatable_castle_middle_f7e76e5e0ae5",
       "y": 90
     },
     "color=green,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_11275d79fec6",
+      "model": "cfm:block/gen/inflatable_castle_corner_ec3b9e3c82b3",
       "y": 0
     },
     "color=green,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_11275d79fec6",
+      "model": "cfm:block/gen/inflatable_castle_corner_ec3b9e3c82b3",
       "y": 90
     },
     "color=green,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_11275d79fec6",
+      "model": "cfm:block/gen/inflatable_castle_corner_ec3b9e3c82b3",
       "y": 270
     },
     "color=green,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_11275d79fec6",
+      "model": "cfm:block/gen/inflatable_castle_corner_ec3b9e3c82b3",
       "y": 180
     },
     "color=green,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_771aa44be1b7",
+      "model": "cfm:block/gen/inflatable_castle_three_d6094a7aac59",
       "y": 0
     },
     "color=green,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_771aa44be1b7",
+      "model": "cfm:block/gen/inflatable_castle_three_d6094a7aac59",
       "y": 90
     },
     "color=green,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_771aa44be1b7",
+      "model": "cfm:block/gen/inflatable_castle_three_d6094a7aac59",
       "y": 180
     },
     "color=green,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_771aa44be1b7",
+      "model": "cfm:block/gen/inflatable_castle_three_d6094a7aac59",
       "y": 270
     },
     "color=green,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_de7286672d95"
+      "model": "cfm:block/gen/inflatable_castle_all_444dc645bd12"
     },
     "color=red,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=red,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_c34c509248d5",
+      "model": "cfm:block/gen/inflatable_castle_end_afb42df2516d",
       "y": 180
     },
     "color=red,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_c34c509248d5",
+      "model": "cfm:block/gen/inflatable_castle_end_afb42df2516d",
       "y": 270
     },
     "color=red,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_c34c509248d5",
+      "model": "cfm:block/gen/inflatable_castle_end_afb42df2516d",
       "y": 0
     },
     "color=red,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_c34c509248d5",
+      "model": "cfm:block/gen/inflatable_castle_end_afb42df2516d",
       "y": 90
     },
     "color=red,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_f624f61ffdc5",
+      "model": "cfm:block/gen/inflatable_castle_middle_4d38aa0bd147",
       "y": 0
     },
     "color=red,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_f624f61ffdc5",
+      "model": "cfm:block/gen/inflatable_castle_middle_4d38aa0bd147",
       "y": 90
     },
     "color=red,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_461f776ee0c1",
+      "model": "cfm:block/gen/inflatable_castle_corner_e119f2210c3c",
       "y": 0
     },
     "color=red,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_461f776ee0c1",
+      "model": "cfm:block/gen/inflatable_castle_corner_e119f2210c3c",
       "y": 90
     },
     "color=red,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_461f776ee0c1",
+      "model": "cfm:block/gen/inflatable_castle_corner_e119f2210c3c",
       "y": 270
     },
     "color=red,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_461f776ee0c1",
+      "model": "cfm:block/gen/inflatable_castle_corner_e119f2210c3c",
       "y": 180
     },
     "color=red,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_7604e33a7fb6",
+      "model": "cfm:block/gen/inflatable_castle_three_6e9d89888ca7",
       "y": 0
     },
     "color=red,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_7604e33a7fb6",
+      "model": "cfm:block/gen/inflatable_castle_three_6e9d89888ca7",
       "y": 90
     },
     "color=red,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_7604e33a7fb6",
+      "model": "cfm:block/gen/inflatable_castle_three_6e9d89888ca7",
       "y": 180
     },
     "color=red,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_7604e33a7fb6",
+      "model": "cfm:block/gen/inflatable_castle_three_6e9d89888ca7",
       "y": 270
     },
     "color=red,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_2ed5f65ac31a"
+      "model": "cfm:block/gen/inflatable_castle_all_40041ebe831a"
     },
     "color=black,type=none": {
       "model": "cfm:block/gen/inflatable_castle_8311803c8123"
     },
     "color=black,type=north": {
-      "model": "cfm:block/gen/inflatable_castle_end_8e3e91a6e57e",
+      "model": "cfm:block/gen/inflatable_castle_end_5e9f3cd6e49b",
       "y": 180
     },
     "color=black,type=east": {
-      "model": "cfm:block/gen/inflatable_castle_end_8e3e91a6e57e",
+      "model": "cfm:block/gen/inflatable_castle_end_5e9f3cd6e49b",
       "y": 270
     },
     "color=black,type=south": {
-      "model": "cfm:block/gen/inflatable_castle_end_8e3e91a6e57e",
+      "model": "cfm:block/gen/inflatable_castle_end_5e9f3cd6e49b",
       "y": 0
     },
     "color=black,type=west": {
-      "model": "cfm:block/gen/inflatable_castle_end_8e3e91a6e57e",
+      "model": "cfm:block/gen/inflatable_castle_end_5e9f3cd6e49b",
       "y": 90
     },
     "color=black,type=horizontal_east_west": {
-      "model": "cfm:block/gen/inflatable_castle_middle_0cc6e478e933",
+      "model": "cfm:block/gen/inflatable_castle_middle_2046a4457d18",
       "y": 0
     },
     "color=black,type=horizontal_north_south": {
-      "model": "cfm:block/gen/inflatable_castle_middle_0cc6e478e933",
+      "model": "cfm:block/gen/inflatable_castle_middle_2046a4457d18",
       "y": 90
     },
     "color=black,type=corner_east_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_3ca834761a30",
+      "model": "cfm:block/gen/inflatable_castle_corner_5494cf4e8bbe",
       "y": 0
     },
     "color=black,type=corner_west_south": {
-      "model": "cfm:block/gen/inflatable_castle_corner_3ca834761a30",
+      "model": "cfm:block/gen/inflatable_castle_corner_5494cf4e8bbe",
       "y": 90
     },
     "color=black,type=corner_north_east": {
-      "model": "cfm:block/gen/inflatable_castle_corner_3ca834761a30",
+      "model": "cfm:block/gen/inflatable_castle_corner_5494cf4e8bbe",
       "y": 270
     },
     "color=black,type=corner_north_west": {
-      "model": "cfm:block/gen/inflatable_castle_corner_3ca834761a30",
+      "model": "cfm:block/gen/inflatable_castle_corner_5494cf4e8bbe",
       "y": 180
     },
     "color=black,type=three_north": {
-      "model": "cfm:block/gen/inflatable_castle_three_7f05a5a24a1c",
+      "model": "cfm:block/gen/inflatable_castle_three_e79b741ecb4e",
       "y": 0
     },
     "color=black,type=three_east": {
-      "model": "cfm:block/gen/inflatable_castle_three_7f05a5a24a1c",
+      "model": "cfm:block/gen/inflatable_castle_three_e79b741ecb4e",
       "y": 90
     },
     "color=black,type=three_south": {
-      "model": "cfm:block/gen/inflatable_castle_three_7f05a5a24a1c",
+      "model": "cfm:block/gen/inflatable_castle_three_e79b741ecb4e",
       "y": 180
     },
     "color=black,type=three_west": {
-      "model": "cfm:block/gen/inflatable_castle_three_7f05a5a24a1c",
+      "model": "cfm:block/gen/inflatable_castle_three_e79b741ecb4e",
       "y": 270
     },
     "color=black,type=center": {
-      "model": "cfm:block/gen/inflatable_castle_all_b702f3e12ad2"
+      "model": "cfm:block/gen/inflatable_castle_all_a4bec8012ad5"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "0": "minecraft:block/hardened_clay_stained_red",
+    "0": "minecraft:block/red_terracotta",
     "1": "minecraft:block/iron_block"
   },
   "display": {

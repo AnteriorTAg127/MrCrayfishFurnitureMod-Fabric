@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_ad5259475f58",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_3e4d019ba227",
         "y": 0
       },
       "when": {
@@ -24,7 +24,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_ad5259475f58",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_3e4d019ba227",
         "y": 90
       },
       "when": {
@@ -46,7 +46,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_ad5259475f58",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_3e4d019ba227",
         "y": 180
       },
       "when": {
@@ -68,7 +68,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_ad5259475f58",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_3e4d019ba227",
         "y": 270
       },
       "when": {
@@ -90,7 +90,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_alt_55f7d9458e2b",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_alt_c8d1cd63a9c1",
         "y": 0
       },
       "when": {
@@ -112,7 +112,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_alt_55f7d9458e2b",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_alt_c8d1cd63a9c1",
         "y": 90
       },
       "when": {
@@ -134,7 +134,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_alt_55f7d9458e2b",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_alt_c8d1cd63a9c1",
         "y": 180
       },
       "when": {
@@ -156,7 +156,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_alt_55f7d9458e2b",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_closed_alt_c8d1cd63a9c1",
         "y": 270
       },
       "when": {
@@ -178,7 +178,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_40b09f5c4297",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_454592a378e2",
         "y": 0
       },
       "when": {
@@ -200,7 +200,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_40b09f5c4297",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_454592a378e2",
         "y": 90
       },
       "when": {
@@ -222,7 +222,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_40b09f5c4297",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_454592a378e2",
         "y": 180
       },
       "when": {
@@ -244,7 +244,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_40b09f5c4297",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_454592a378e2",
         "y": 270
       },
       "when": {
@@ -266,7 +266,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_alt_2ae1c0ace79c",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_alt_57cc77996d89",
         "y": 0
       },
       "when": {
@@ -288,7 +288,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_alt_2ae1c0ace79c",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_alt_57cc77996d89",
         "y": 90
       },
       "when": {
@@ -310,7 +310,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_alt_2ae1c0ace79c",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_alt_57cc77996d89",
         "y": 180
       },
       "when": {
@@ -332,7 +332,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_alt_2ae1c0ace79c",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_closed_alt_57cc77996d89",
         "y": 270
       },
       "when": {
@@ -354,7 +354,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_opened_57629b2f4f2c",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_opened_c2495a30db80",
         "y": 0
       },
       "when": {
@@ -373,7 +373,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_opened_57629b2f4f2c",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_opened_c2495a30db80",
         "y": 90
       },
       "when": {
@@ -392,7 +392,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_opened_57629b2f4f2c",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_opened_c2495a30db80",
         "y": 180
       },
       "when": {
@@ -411,7 +411,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_left_opened_57629b2f4f2c",
+        "model": "cfm:block/gen/oak_upgraded_gate_left_opened_c2495a30db80",
         "y": 270
       },
       "when": {
@@ -430,7 +430,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_opened_016b35999efc",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_opened_702a8eb32f5d",
         "y": 0
       },
       "when": {
@@ -449,7 +449,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_opened_016b35999efc",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_opened_702a8eb32f5d",
         "y": 90
       },
       "when": {
@@ -468,7 +468,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_opened_016b35999efc",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_opened_702a8eb32f5d",
         "y": 180
       },
       "when": {
@@ -487,7 +487,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_right_opened_016b35999efc",
+        "model": "cfm:block/gen/oak_upgraded_gate_right_opened_702a8eb32f5d",
         "y": 270
       },
       "when": {
@@ -506,7 +506,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_pole_c4485c37b212",
+        "model": "cfm:block/gen/oak_upgraded_gate_pole_f73deb8c8919",
         "y": 0
       },
       "when": {
@@ -525,7 +525,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_pole_c4485c37b212",
+        "model": "cfm:block/gen/oak_upgraded_gate_pole_f73deb8c8919",
         "y": 90
       },
       "when": {
@@ -544,7 +544,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_pole_c4485c37b212",
+        "model": "cfm:block/gen/oak_upgraded_gate_pole_f73deb8c8919",
         "y": 180
       },
       "when": {
@@ -563,7 +563,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_pole_c4485c37b212",
+        "model": "cfm:block/gen/oak_upgraded_gate_pole_f73deb8c8919",
         "y": 270
       },
       "when": {
@@ -582,7 +582,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_pole_c4485c37b212",
+        "model": "cfm:block/gen/oak_upgraded_gate_pole_f73deb8c8919",
         "y": 180
       },
       "when": {
@@ -601,7 +601,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_pole_c4485c37b212",
+        "model": "cfm:block/gen/oak_upgraded_gate_pole_f73deb8c8919",
         "y": 270
       },
       "when": {
@@ -620,7 +620,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_pole_c4485c37b212",
+        "model": "cfm:block/gen/oak_upgraded_gate_pole_f73deb8c8919",
         "y": 0
       },
       "when": {
@@ -639,7 +639,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/oak_upgraded_gate_pole_c4485c37b212",
+        "model": "cfm:block/gen/oak_upgraded_gate_pole_f73deb8c8919",
         "y": 90
       },
       "when": {

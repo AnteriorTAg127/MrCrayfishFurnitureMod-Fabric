@@ -28,12 +28,14 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Storage blocks (47 cabinets, fridges, freezers, ovens, crates …) backed by one generic block entity and container menu | done |
 | Sound effects (28 `sounds.json` events, ogg files, subtitles) | done |
 | Runtime self test (states, shapes, items, loot tables, recipes, containers) | done |
-| Block-specific simulation (oven cooking, toaster timer, dishwasher cycles, TV, computer) | pending |
+| Recipe-driven appliance simulation (oven, grill, microwave, dishwasher, washing machine, blender, TV, computer, stereo) | pending |
 | Custom block entity renderers for items held by furniture | pending |
 | Tool and food items (hammer rotates furniture, knife is a sword, meals carry food components, drinks consume into a cup) | done |
 | Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
 | Toaster (inserts bread slices, toasts for 200 ticks, pops out toast, comparator output) | done |
 | Trampoline bounce, fire pit ignition, electric fence damage | done |
+| 1.12 → modern vanilla texture flattening (101 renamed texture names) | done |
+| In-game integration test data pack (`tools/itest`) | done |
 
 ## How the conversion works
 
@@ -45,12 +47,16 @@ python3 tools/convert_assets.py        # blockstates, models, textures, shapes, 
 python3 tools/convert_recipes_lang.py  # recipes and lang files
 python3 tools/convert_sounds.py        # sounds.json, ogg files and subtitles
 python3 tools/convert_tags.py          # mineable/needs_stone_tool block tags
-python3 tools/validate_assets.py       # consistency checks (coverage, models, textures)
+python3 tools/validate_assets.py       # consistency checks (coverage, models, textures, loot, recipes)
 ```
 
-`tools/convert_assets.py` reads the upstream `blockstates/*.json` (including Forge's
+Each generator wipes the files it owns before writing, so a re-run never leaves stale variants behind.
+`tools/validate_assets.py` additionally resolves every cfm and vanilla texture reference and every recipe
+item/tag against the Minecraft client jar that Loom downloads, which is what keeps the generated pack
+self-consistent. `tools/convert_assets.py` reads the upstream `blockstates/*.json` (including Forge's
 `forge_marker`/per-property variant style and `multipart` fences), flattens every model parent chain,
-resolves texture variables, bakes one standalone model per variant and writes a compact
+resolves texture variables (including the 1.13 flattening of the 1.12 vanilla texture names), bakes one
+standalone model per variant and writes a compact
 `data/cfm/furniture.json` describing each block's state properties and its per-state collision boxes.
 `FurnitureBlock` then builds its `StateDefinition` from that data at registration time, so the Java state
 space always matches the JSON asset state space.
@@ -77,7 +83,11 @@ directory (`org.gradle.java.home` and `GRADLE_USER_HOME`), which keeps the host 
   `minecraft:logs` tag (the tool requirement is dropped).
 * Blocks whose 1.12 models relied on Forge-only `submodel` entries (e.g. `castle_netting`) fall back to a
   simple cube model.
-* Functional behaviour of block entities, GUIs and rendering is not implemented yet.
+* Storage blocks, the toaster, sitting, toggles, dyeing and the trampoline/fire pit/electric fence
+  effects are implemented. The remaining appliance GUIs (oven, grill, microwave, dishwasher, washing
+  machine, blender, TV, computer, stereo) and the client side rendering of items held by furniture are
+  still missing; 1.12 fed those GUIs from recipe files generated at runtime, so their defaults were
+  empty anyway.
 
 ## Credits
 

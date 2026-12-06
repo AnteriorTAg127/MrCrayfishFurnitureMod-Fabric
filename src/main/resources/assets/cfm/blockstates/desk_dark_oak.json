@@ -1,99 +1,99 @@
 {
   "variants": {
     "facing=north,type=none": {
-      "model": "cfm:block/gen/desk_none_074bbecea411",
+      "model": "cfm:block/gen/desk_none_65d40eee5c2f",
       "y": 0
     },
     "facing=north,type=left": {
-      "model": "cfm:block/gen/desk_left_47f5148f4191",
+      "model": "cfm:block/gen/desk_left_8e510843fd5d",
       "y": 0
     },
     "facing=north,type=right": {
-      "model": "cfm:block/gen/desk_right_b83bf1f4cf97",
+      "model": "cfm:block/gen/desk_right_17199c0b694c",
       "y": 0
     },
     "facing=north,type=both": {
-      "model": "cfm:block/gen/desk_both_09931d084f61",
+      "model": "cfm:block/gen/desk_both_9f50a4328b08",
       "y": 0
     },
     "facing=north,type=corner_left": {
-      "model": "cfm:block/gen/desk_left_corner_e9f567383898",
+      "model": "cfm:block/gen/desk_left_corner_d0646c6ea42b",
       "y": 0
     },
     "facing=north,type=corner_right": {
-      "model": "cfm:block/gen/desk_right_corner_5a2c5e8686a8",
+      "model": "cfm:block/gen/desk_right_corner_dbf7e9a794b3",
       "y": 0
     },
     "facing=east,type=none": {
-      "model": "cfm:block/gen/desk_none_074bbecea411",
+      "model": "cfm:block/gen/desk_none_65d40eee5c2f",
       "y": 90
     },
     "facing=east,type=left": {
-      "model": "cfm:block/gen/desk_left_47f5148f4191",
+      "model": "cfm:block/gen/desk_left_8e510843fd5d",
       "y": 90
     },
     "facing=east,type=right": {
-      "model": "cfm:block/gen/desk_right_b83bf1f4cf97",
+      "model": "cfm:block/gen/desk_right_17199c0b694c",
       "y": 90
     },
     "facing=east,type=both": {
-      "model": "cfm:block/gen/desk_both_09931d084f61",
+      "model": "cfm:block/gen/desk_both_9f50a4328b08",
       "y": 90
     },
     "facing=east,type=corner_left": {
-      "model": "cfm:block/gen/desk_left_corner_e9f567383898",
+      "model": "cfm:block/gen/desk_left_corner_d0646c6ea42b",
       "y": 90
     },
     "facing=east,type=corner_right": {
-      "model": "cfm:block/gen/desk_right_corner_5a2c5e8686a8",
+      "model": "cfm:block/gen/desk_right_corner_dbf7e9a794b3",
       "y": 90
     },
     "facing=south,type=none": {
-      "model": "cfm:block/gen/desk_none_074bbecea411",
+      "model": "cfm:block/gen/desk_none_65d40eee5c2f",
       "y": 180
     },
     "facing=south,type=left": {
-      "model": "cfm:block/gen/desk_left_47f5148f4191",
+      "model": "cfm:block/gen/desk_left_8e510843fd5d",
       "y": 180
     },
     "facing=south,type=right": {
-      "model": "cfm:block/gen/desk_right_b83bf1f4cf97",
+      "model": "cfm:block/gen/desk_right_17199c0b694c",
       "y": 180
     },
     "facing=south,type=both": {
-      "model": "cfm:block/gen/desk_both_09931d084f61",
+      "model": "cfm:block/gen/desk_both_9f50a4328b08",
       "y": 180
     },
     "facing=south,type=corner_left": {
-      "model": "cfm:block/gen/desk_left_corner_e9f567383898",
+      "model": "cfm:block/gen/desk_left_corner_d0646c6ea42b",
       "y": 180
     },
     "facing=south,type=corner_right": {
-      "model": "cfm:block/gen/desk_right_corner_5a2c5e8686a8",
+      "model": "cfm:block/gen/desk_right_corner_dbf7e9a794b3",
       "y": 180
     },
     "facing=west,type=none": {
-      "model": "cfm:block/gen/desk_none_074bbecea411",
+      "model": "cfm:block/gen/desk_none_65d40eee5c2f",
       "y": 270
     },
     "facing=west,type=left": {
-      "model": "cfm:block/gen/desk_left_47f5148f4191",
+      "model": "cfm:block/gen/desk_left_8e510843fd5d",
       "y": 270
     },
     "facing=west,type=right": {
-      "model": "cfm:block/gen/desk_right_b83bf1f4cf97",
+      "model": "cfm:block/gen/desk_right_17199c0b694c",
       "y": 270
     },
     "facing=west,type=both": {
-      "model": "cfm:block/gen/desk_both_09931d084f61",
+      "model": "cfm:block/gen/desk_both_9f50a4328b08",
       "y": 270
     },
     "facing=west,type=corner_left": {
-      "model": "cfm:block/gen/desk_left_corner_e9f567383898",
+      "model": "cfm:block/gen/desk_left_corner_d0646c6ea42b",
       "y": 270
     },
     "facing=west,type=corner_right": {
-      "model": "cfm:block/gen/desk_right_corner_5a2c5e8686a8",
+      "model": "cfm:block/gen/desk_right_corner_dbf7e9a794b3",
       "y": 270
     }
   }

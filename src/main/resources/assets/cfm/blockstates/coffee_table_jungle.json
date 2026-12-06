@@ -1,74 +1,74 @@
 {
   "variants": {
     "east=false,north=false,south=false,west=false": {
-      "model": "cfm:block/gen/coffee_table_all_b78542f4251c",
+      "model": "cfm:block/gen/coffee_table_all_83b76fab9b92",
       "uvlock": true
     },
     "east=false,north=true,south=false,west=false": {
-      "model": "cfm:block/gen/coffee_table_two_leg_68b3582984ad",
+      "model": "cfm:block/gen/coffee_table_two_leg_0711edf5e27c",
       "uvlock": true
     },
     "east=true,north=false,south=false,west=false": {
-      "model": "cfm:block/gen/coffee_table_two_leg_68b3582984ad",
+      "model": "cfm:block/gen/coffee_table_two_leg_0711edf5e27c",
       "y": 90,
       "uvlock": true
     },
     "east=false,north=false,south=true,west=false": {
-      "model": "cfm:block/gen/coffee_table_two_leg_68b3582984ad",
+      "model": "cfm:block/gen/coffee_table_two_leg_0711edf5e27c",
       "y": 180,
       "uvlock": true
     },
     "east=false,north=false,south=false,west=true": {
-      "model": "cfm:block/gen/coffee_table_two_leg_68b3582984ad",
+      "model": "cfm:block/gen/coffee_table_two_leg_0711edf5e27c",
       "y": 270,
       "uvlock": true
     },
     "east=true,north=true,south=false,west=false": {
-      "model": "cfm:block/gen/coffee_table_one_leg_d38ec977f638",
+      "model": "cfm:block/gen/coffee_table_one_leg_a77c834ea406",
       "y": 90,
       "uvlock": true
     },
     "east=false,north=true,south=true,west=false": {
-      "model": "cfm:block/gen/coffee_table_none_28a3946918e6",
+      "model": "cfm:block/gen/coffee_table_none_5d9f12935a5e",
       "uvlock": true
     },
     "east=false,north=true,south=false,west=true": {
-      "model": "cfm:block/gen/coffee_table_one_leg_d38ec977f638",
+      "model": "cfm:block/gen/coffee_table_one_leg_a77c834ea406",
       "uvlock": true
     },
     "east=true,north=false,south=false,west=true": {
-      "model": "cfm:block/gen/coffee_table_one_leg_d38ec977f638",
+      "model": "cfm:block/gen/coffee_table_one_leg_a77c834ea406",
       "y": 90,
       "uvlock": true
     },
     "east=true,north=false,south=true,west=false": {
-      "model": "cfm:block/gen/coffee_table_one_leg_d38ec977f638",
+      "model": "cfm:block/gen/coffee_table_one_leg_a77c834ea406",
       "y": 180,
       "uvlock": true
     },
     "east=false,north=false,south=true,west=true": {
-      "model": "cfm:block/gen/coffee_table_one_leg_d38ec977f638",
+      "model": "cfm:block/gen/coffee_table_one_leg_a77c834ea406",
       "y": 270,
       "uvlock": true
     },
     "east=true,north=true,south=true,west=true": {
-      "model": "cfm:block/gen/coffee_table_none_28a3946918e6",
+      "model": "cfm:block/gen/coffee_table_none_5d9f12935a5e",
       "uvlock": true
     },
     "east=true,north=true,south=true,west=false": {
-      "model": "cfm:block/gen/coffee_table_none_28a3946918e6",
+      "model": "cfm:block/gen/coffee_table_none_5d9f12935a5e",
       "uvlock": true
     },
     "east=true,north=true,south=false,west=true": {
-      "model": "cfm:block/gen/coffee_table_none_28a3946918e6",
+      "model": "cfm:block/gen/coffee_table_none_5d9f12935a5e",
       "uvlock": true
     },
     "east=false,north=true,south=true,west=true": {
-      "model": "cfm:block/gen/coffee_table_none_28a3946918e6",
+      "model": "cfm:block/gen/coffee_table_none_5d9f12935a5e",
       "uvlock": true
     },
     "east=true,north=false,south=true,west=true": {
-      "model": "cfm:block/gen/coffee_table_none_28a3946918e6",
+      "model": "cfm:block/gen/coffee_table_none_5d9f12935a5e",
       "uvlock": true
     }
   }

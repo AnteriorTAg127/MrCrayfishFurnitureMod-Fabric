@@ -1,10 +1,10 @@
 {
   "variants": {
     "type=top": {
-      "model": "cfm:block/gen/chimney_top_445b813d3f55"
+      "model": "cfm:block/gen/chimney_top_9a6325213e28"
     },
     "type=bottom": {
-      "model": "cfm:block/gen/chimney_bottom_ac1aa0977033"
+      "model": "cfm:block/gen/chimney_bottom_11bfbf6bbe41"
     }
   }
 }

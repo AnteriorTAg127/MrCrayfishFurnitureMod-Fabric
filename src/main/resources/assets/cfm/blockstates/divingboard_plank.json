@@ -1,18 +1,18 @@
 {
   "variants": {
     "facing=north": {
-      "model": "cfm:block/gen/divingboard_plank_0e6e9fe1c6bb",
+      "model": "cfm:block/gen/divingboard_plank_b8b61c225868",
       "y": 180
     },
     "facing=south": {
-      "model": "cfm:block/gen/divingboard_plank_0e6e9fe1c6bb"
+      "model": "cfm:block/gen/divingboard_plank_b8b61c225868"
     },
     "facing=east": {
-      "model": "cfm:block/gen/divingboard_plank_0e6e9fe1c6bb",
+      "model": "cfm:block/gen/divingboard_plank_b8b61c225868",
       "y": 90
     },
     "facing=west": {
-      "model": "cfm:block/gen/divingboard_plank_0e6e9fe1c6bb",
+      "model": "cfm:block/gen/divingboard_plank_b8b61c225868",
       "y": 270
     }
   }

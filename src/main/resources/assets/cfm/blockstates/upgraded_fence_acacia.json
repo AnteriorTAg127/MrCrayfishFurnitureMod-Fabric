@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "cfm:block/gen/acacia_fence_upgraded_post_19e918b7fd91"
+        "model": "cfm:block/gen/acacia_fence_upgraded_post_fe1c9e0cd138"
       },
       "when": {
         "post": true
@@ -10,7 +10,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/acacia_fence_upgraded_post_top_8f46702a9fe0"
+        "model": "cfm:block/gen/acacia_fence_upgraded_post_top_593373022138"
       },
       "when": {
         "post_top": true
@@ -18,7 +18,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/acacia_fence_upgraded_side_afa821059c37",
+        "model": "cfm:block/gen/acacia_fence_upgraded_side_892d8530cafe",
         "y": 90
       },
       "when": {
@@ -27,7 +27,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/acacia_fence_upgraded_side_afa821059c37",
+        "model": "cfm:block/gen/acacia_fence_upgraded_side_892d8530cafe",
         "y": 180
       },
       "when": {
@@ -36,7 +36,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/acacia_fence_upgraded_side_afa821059c37",
+        "model": "cfm:block/gen/acacia_fence_upgraded_side_892d8530cafe",
         "y": 270
       },
       "when": {
@@ -45,7 +45,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/acacia_fence_upgraded_side_afa821059c37",
+        "model": "cfm:block/gen/acacia_fence_upgraded_side_892d8530cafe",
         "y": 0
       },
       "when": {

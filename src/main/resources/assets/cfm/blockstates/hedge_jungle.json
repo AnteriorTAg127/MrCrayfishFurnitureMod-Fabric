@@ -1,76 +1,76 @@
 {
   "variants": {
     "east=false,north=false,south=false,west=false": {
-      "model": "cfm:block/gen/hedge_none_jungle_985045995808",
+      "model": "cfm:block/gen/hedge_none_jungle_449378a0513a",
       "uvlock": true
     },
     "east=false,north=true,south=false,west=false": {
-      "model": "cfm:block/gen/hedge_one_jungle_2add21629159",
+      "model": "cfm:block/gen/hedge_one_jungle_1526c3faa515",
       "uvlock": true
     },
     "east=true,north=false,south=false,west=false": {
-      "model": "cfm:block/gen/hedge_one_jungle_2add21629159",
+      "model": "cfm:block/gen/hedge_one_jungle_1526c3faa515",
       "y": 90,
       "uvlock": true
     },
     "east=false,north=false,south=true,west=false": {
-      "model": "cfm:block/gen/hedge_one_jungle_2add21629159",
+      "model": "cfm:block/gen/hedge_one_jungle_1526c3faa515",
       "y": 180,
       "uvlock": true
     },
     "east=false,north=false,south=false,west=true": {
-      "model": "cfm:block/gen/hedge_one_jungle_2add21629159",
+      "model": "cfm:block/gen/hedge_one_jungle_1526c3faa515",
       "y": 270,
       "uvlock": true
     },
     "east=true,north=true,south=false,west=false": {
-      "model": "cfm:block/gen/hedge_two_jungle_80ba197e4c75",
+      "model": "cfm:block/gen/hedge_two_jungle_cbb1b7549b4b",
       "uvlock": true
     },
     "east=false,north=true,south=true,west=false": {
-      "model": "cfm:block/gen/hedge_two_alt_jungle_e2723c2942e5",
+      "model": "cfm:block/gen/hedge_two_alt_jungle_1ce207e7d3dd",
       "uvlock": true
     },
     "east=false,north=true,south=false,west=true": {
-      "model": "cfm:block/gen/hedge_two_jungle_80ba197e4c75",
+      "model": "cfm:block/gen/hedge_two_jungle_cbb1b7549b4b",
       "y": 270,
       "uvlock": true
     },
     "east=true,north=false,south=false,west=true": {
-      "model": "cfm:block/gen/hedge_two_alt_jungle_e2723c2942e5",
+      "model": "cfm:block/gen/hedge_two_alt_jungle_1ce207e7d3dd",
       "y": 90,
       "uvlock": true
     },
     "east=true,north=false,south=true,west=false": {
-      "model": "cfm:block/gen/hedge_two_jungle_80ba197e4c75",
+      "model": "cfm:block/gen/hedge_two_jungle_cbb1b7549b4b",
       "y": 90,
       "uvlock": true
     },
     "east=false,north=false,south=true,west=true": {
-      "model": "cfm:block/gen/hedge_two_jungle_80ba197e4c75",
+      "model": "cfm:block/gen/hedge_two_jungle_cbb1b7549b4b",
       "y": 180,
       "uvlock": true
     },
     "east=true,north=true,south=true,west=true": {
-      "model": "cfm:block/gen/hedge_all_jungle_80d64d8fe40a",
+      "model": "cfm:block/gen/hedge_all_jungle_9f2e4e5b8074",
       "uvlock": true
     },
     "east=true,north=true,south=true,west=false": {
-      "model": "cfm:block/gen/hedge_three_jungle_c3cd122df966",
+      "model": "cfm:block/gen/hedge_three_jungle_b6a448890470",
       "uvlock": true
     },
     "east=true,north=true,south=false,west=true": {
-      "model": "cfm:block/gen/hedge_three_jungle_c3cd122df966",
+      "model": "cfm:block/gen/hedge_three_jungle_b6a448890470",
       "y": 270,
       "uvlock": true
     },
     "east=false,north=true,south=true,west=true": {
-      "model": "cfm:block/gen/hedge_three_jungle_c3cd122df966",
+      "model": "cfm:block/gen/hedge_three_jungle_b6a448890470",
       "y": 180,
       "uvlock": true
     },
     "east=true,north=false,south=true,west=true": {
-      "model": "cfm:block/gen/hedge_three_jungle_c3cd122df966",
+      "model": "cfm:block/gen/hedge_three_jungle_b6a448890470",
       "y": 90,
       "uvlock": true
     }

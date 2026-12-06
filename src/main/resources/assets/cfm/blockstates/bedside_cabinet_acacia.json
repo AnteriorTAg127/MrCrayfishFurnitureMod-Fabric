@@ -1,18 +1,18 @@
 {
   "variants": {
     "facing=north": {
-      "model": "cfm:block/gen/bedside_cabinet_b9c39c888ace",
+      "model": "cfm:block/gen/bedside_cabinet_06eab78592c1",
       "y": 270
     },
     "facing=south": {
-      "model": "cfm:block/gen/bedside_cabinet_b9c39c888ace",
+      "model": "cfm:block/gen/bedside_cabinet_06eab78592c1",
       "y": 90
     },
     "facing=east": {
-      "model": "cfm:block/gen/bedside_cabinet_b9c39c888ace"
+      "model": "cfm:block/gen/bedside_cabinet_06eab78592c1"
     },
     "facing=west": {
-      "model": "cfm:block/gen/bedside_cabinet_b9c39c888ace",
+      "model": "cfm:block/gen/bedside_cabinet_06eab78592c1",
       "y": 180
     }
   }

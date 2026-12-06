@@ -1,35 +1,35 @@
 {
   "variants": {
     "facing=north,top=false": {
-      "model": "cfm:block/gen/modern_sliding_door_bottom_4dbf3d54f75b",
+      "model": "cfm:block/gen/modern_sliding_door_bottom_02d5fd93d10d",
       "y": 0
     },
     "facing=east,top=false": {
-      "model": "cfm:block/gen/modern_sliding_door_bottom_4dbf3d54f75b",
+      "model": "cfm:block/gen/modern_sliding_door_bottom_02d5fd93d10d",
       "y": 90
     },
     "facing=south,top=false": {
-      "model": "cfm:block/gen/modern_sliding_door_bottom_4dbf3d54f75b",
+      "model": "cfm:block/gen/modern_sliding_door_bottom_02d5fd93d10d",
       "y": 180
     },
     "facing=west,top=false": {
-      "model": "cfm:block/gen/modern_sliding_door_bottom_4dbf3d54f75b",
+      "model": "cfm:block/gen/modern_sliding_door_bottom_02d5fd93d10d",
       "y": 270
     },
     "facing=north,top=true": {
-      "model": "cfm:block/gen/modern_sliding_door_top_71d4354e7675",
+      "model": "cfm:block/gen/modern_sliding_door_top_b09e18732193",
       "y": 0
     },
     "facing=east,top=true": {
-      "model": "cfm:block/gen/modern_sliding_door_top_71d4354e7675",
+      "model": "cfm:block/gen/modern_sliding_door_top_b09e18732193",
       "y": 90
     },
     "facing=south,top=true": {
-      "model": "cfm:block/gen/modern_sliding_door_top_71d4354e7675",
+      "model": "cfm:block/gen/modern_sliding_door_top_b09e18732193",
       "y": 180
     },
     "facing=west,top=true": {
-      "model": "cfm:block/gen/modern_sliding_door_top_71d4354e7675",
+      "model": "cfm:block/gen/modern_sliding_door_top_b09e18732193",
       "y": 270
     }
   }

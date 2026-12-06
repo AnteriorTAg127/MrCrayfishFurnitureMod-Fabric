@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "cfm:block/gen/nether_brick_fence_upgraded_post_7090b6e7ed2b"
+        "model": "cfm:block/gen/nether_brick_fence_upgraded_post_00cc6e7740bb"
       },
       "when": {
         "post": true
@@ -10,7 +10,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/nether_brick_fence_upgraded_post_top_ad81a62887c7"
+        "model": "cfm:block/gen/nether_brick_fence_upgraded_post_top_39c99406ec64"
       },
       "when": {
         "post_top": true
@@ -18,7 +18,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/nether_brick_fence_upgraded_side_55cb332cb824",
+        "model": "cfm:block/gen/nether_brick_fence_upgraded_side_f79552811b21",
         "y": 90
       },
       "when": {
@@ -27,7 +27,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/nether_brick_fence_upgraded_side_55cb332cb824",
+        "model": "cfm:block/gen/nether_brick_fence_upgraded_side_f79552811b21",
         "y": 180
       },
       "when": {
@@ -36,7 +36,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/nether_brick_fence_upgraded_side_55cb332cb824",
+        "model": "cfm:block/gen/nether_brick_fence_upgraded_side_f79552811b21",
         "y": 270
       },
       "when": {
@@ -45,7 +45,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/nether_brick_fence_upgraded_side_55cb332cb824",
+        "model": "cfm:block/gen/nether_brick_fence_upgraded_side_f79552811b21",
         "y": 0
       },
       "when": {

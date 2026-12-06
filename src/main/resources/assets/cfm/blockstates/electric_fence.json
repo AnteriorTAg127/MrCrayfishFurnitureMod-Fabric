@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "cfm:block/gen/electric_fence_post_739a5bb505ce"
+        "model": "cfm:block/gen/electric_fence_post_caf740923021"
       },
       "when": {
         "post": true
@@ -10,7 +10,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/electric_fence_side_dcbc3801369a",
+        "model": "cfm:block/gen/electric_fence_side_d38d2af3b4c8",
         "y": 90
       },
       "when": {
@@ -19,7 +19,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/electric_fence_side_dcbc3801369a",
+        "model": "cfm:block/gen/electric_fence_side_d38d2af3b4c8",
         "y": 180
       },
       "when": {
@@ -28,7 +28,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/electric_fence_side_dcbc3801369a",
+        "model": "cfm:block/gen/electric_fence_side_d38d2af3b4c8",
         "y": 270
       },
       "when": {
@@ -37,7 +37,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/electric_fence_side_dcbc3801369a",
+        "model": "cfm:block/gen/electric_fence_side_d38d2af3b4c8",
         "y": 0
       },
       "when": {

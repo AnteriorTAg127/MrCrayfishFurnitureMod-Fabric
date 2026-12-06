@@ -1,18 +1,18 @@
 {
   "variants": {
     "facing=north": {
-      "model": "cfm:block/gen/washing_machine_pre_f6d55db2f3ef",
+      "model": "cfm:block/gen/washing_machine_pre_e0bcd1a36cfb",
       "y": 270
     },
     "facing=south": {
-      "model": "cfm:block/gen/washing_machine_pre_f6d55db2f3ef",
+      "model": "cfm:block/gen/washing_machine_pre_e0bcd1a36cfb",
       "y": 90
     },
     "facing=east": {
-      "model": "cfm:block/gen/washing_machine_pre_f6d55db2f3ef"
+      "model": "cfm:block/gen/washing_machine_pre_e0bcd1a36cfb"
     },
     "facing=west": {
-      "model": "cfm:block/gen/washing_machine_pre_f6d55db2f3ef",
+      "model": "cfm:block/gen/washing_machine_pre_e0bcd1a36cfb",
       "y": 180
     }
   }

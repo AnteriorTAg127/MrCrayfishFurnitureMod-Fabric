@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Convert MrCrayfish's Furniture Mod 1.12.2 assets to 26.2 (1.21.11) data-driven format."""
-import json, os, glob, hashlib, shutil, itertools, math, sys, collections
+import json
+import shutil, os, glob, hashlib, shutil, itertools, math, sys, collections
 
 ROOT = "/home/baifeng/dsh/java"
 SRC = os.path.join(ROOT, "upstream-1.12.2/src/main/resources/assets/cfm")
@@ -110,6 +111,63 @@ def resolve_var(var, var_map, depth=0):
             return conv_texture(v)
     return None
 
+
+COLORS = ["white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
+          "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"]
+COLOR_RENAMES = {"silver": "light_gray"}
+WOOD_RENAMES = {"big_oak": "dark_oak"}
+
+VANILLA_TEXTURE_RENAMES = {
+    "block/anvil_base": "block/anvil",
+    "block/brick": "block/bricks",
+    "block/concrete_powder_gray": "block/gray_concrete_powder",
+    "block/fire_layer_0": "block/fire_0",
+    "block/hardened_clay": "block/terracotta",
+    "block/itemframe_background": "block/item_frame",
+    "block/nether_brick": "block/nether_bricks",
+    "block/stone_andesite": "block/andesite",
+    "block/stone_andesite_smooth": "block/polished_andesite",
+    "block/stone_diorite": "block/diorite",
+    "block/stone_diorite_smooth": "block/polished_diorite",
+    "block/stone_granite": "block/granite",
+    "block/stone_granite_smooth": "block/polished_granite",
+    "block/stone_slab_top": "block/smooth_stone",
+}
+for _color in COLORS:
+    VANILLA_TEXTURE_RENAMES["block/concrete_" + _color] = "block/" + _color + "_concrete"
+    VANILLA_TEXTURE_RENAMES["block/hardened_clay_stained_" + _color] = "block/" + _color + "_terracotta"
+    VANILLA_TEXTURE_RENAMES["block/wool_colored_" + _color] = "block/" + _color + "_wool"
+    VANILLA_TEXTURE_RENAMES["block/shulker_top_" + _color] = "block/" + _color + "_shulker_box"
+for _old, _new in COLOR_RENAMES.items():
+    VANILLA_TEXTURE_RENAMES["block/concrete_" + _old] = "block/" + _new + "_concrete"
+    VANILLA_TEXTURE_RENAMES["block/hardened_clay_stained_" + _old] = "block/" + _new + "_terracotta"
+    VANILLA_TEXTURE_RENAMES["block/wool_colored_" + _old] = "block/" + _new + "_wool"
+    VANILLA_TEXTURE_RENAMES["block/shulker_top_" + _old] = "block/" + _new + "_shulker_box"
+    VANILLA_TEXTURE_RENAMES["block/glass_" + _old] = "block/" + _new + "_stained_glass"
+for _color in COLORS:
+    VANILLA_TEXTURE_RENAMES["block/glass_" + _color] = "block/" + _color + "_stained_glass"
+for _old_wood, _new_wood in WOOD_RENAMES.items():
+    VANILLA_TEXTURE_RENAMES["block/log_" + _old_wood] = "block/" + _new_wood + "_log"
+    VANILLA_TEXTURE_RENAMES["block/leaves_" + _old_wood] = "block/" + _new_wood + "_leaves"
+    VANILLA_TEXTURE_RENAMES["block/planks_" + _old_wood] = "block/" + _new_wood + "_planks"
+for _wood in ["oak", "spruce", "birch", "jungle", "acacia"]:
+    VANILLA_TEXTURE_RENAMES["block/log_" + _wood] = "block/" + _wood + "_log"
+    VANILLA_TEXTURE_RENAMES["block/leaves_" + _wood] = "block/" + _wood + "_leaves"
+    VANILLA_TEXTURE_RENAMES["block/planks_" + _wood] = "block/" + _wood + "_planks"
+
+
+def rename_vanilla_texture(ref):
+    """Maps a 1.12 flattened texture name onto its 1.13+ name."""
+    if not isinstance(ref, str):
+        return ref
+    namespace, _, path = ref.partition(":")
+    if path and namespace != "minecraft":
+        return ref
+    if not path:
+        path = namespace
+    return "minecraft:" + VANILLA_TEXTURE_RENAMES.get(path, path)
+
+
 def fix_texture_ref(ref):
     """Substitutes cfm texture references that do not exist in the converted resource pack."""
     if not isinstance(ref, str):
@@ -120,7 +178,7 @@ def fix_texture_ref(ref):
     if not path:
         namespace, path = "minecraft", namespace
     if namespace != "cfm":
-        return ref
+        return rename_vanilla_texture(ref)
     if os.path.exists(os.path.join(OUT_ASSETS, "textures", path + ".png")):
         return ref
     head, _, tail = path.partition("/")
@@ -465,7 +523,22 @@ def convert_blockstate(name):
     return result
 
 # ---------------------------------------------------------------- main
+def clean_generated_directories():
+    """Removes output files from earlier runs so stale variants cannot leak into the mod."""
+    for relative in ("blockstates", "models/item", "models/block/gen", "items", "../data/cfm/loot_table/blocks"):
+        directory = os.path.normpath(os.path.join(OUT_ASSETS, relative))
+        if not os.path.isdir(directory):
+            continue
+        for name in os.listdir(directory):
+            path = os.path.join(directory, name)
+            if os.path.isdir(path):
+                shutil.rmtree(path)
+            else:
+                os.remove(path)
+
+
 def main():
+    clean_generated_directories()
     os.makedirs(os.path.join(OUT_ASSETS, "blockstates"), exist_ok=True)
     os.makedirs(os.path.join(OUT_ASSETS, "models/block/gen"), exist_ok=True)
     os.makedirs(os.path.join(OUT_ASSETS, "models/item"), exist_ok=True)

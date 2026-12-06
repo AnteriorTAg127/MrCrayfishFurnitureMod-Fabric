@@ -1,35 +1,35 @@
 {
   "variants": {
     "down=true,facing=north": {
-      "model": "cfm:block/gen/range_hood_vent_7d02d45ebd35",
+      "model": "cfm:block/gen/range_hood_vent_9325cb18897d",
       "y": 270
     },
     "down=false,facing=north": {
-      "model": "cfm:block/gen/range_hood_pre_0eba95a1ba9e",
+      "model": "cfm:block/gen/range_hood_pre_48c26a9c2cee",
       "y": 270
     },
     "down=true,facing=east": {
-      "model": "cfm:block/gen/range_hood_vent_7d02d45ebd35",
+      "model": "cfm:block/gen/range_hood_vent_9325cb18897d",
       "y": 0
     },
     "down=false,facing=east": {
-      "model": "cfm:block/gen/range_hood_pre_0eba95a1ba9e",
+      "model": "cfm:block/gen/range_hood_pre_48c26a9c2cee",
       "y": 0
     },
     "down=true,facing=south": {
-      "model": "cfm:block/gen/range_hood_vent_7d02d45ebd35",
+      "model": "cfm:block/gen/range_hood_vent_9325cb18897d",
       "y": 90
     },
     "down=false,facing=south": {
-      "model": "cfm:block/gen/range_hood_pre_0eba95a1ba9e",
+      "model": "cfm:block/gen/range_hood_pre_48c26a9c2cee",
       "y": 90
     },
     "down=true,facing=west": {
-      "model": "cfm:block/gen/range_hood_vent_7d02d45ebd35",
+      "model": "cfm:block/gen/range_hood_vent_9325cb18897d",
       "y": 180
     },
     "down=false,facing=west": {
-      "model": "cfm:block/gen/range_hood_pre_0eba95a1ba9e",
+      "model": "cfm:block/gen/range_hood_pre_48c26a9c2cee",
       "y": 180
     }
   }

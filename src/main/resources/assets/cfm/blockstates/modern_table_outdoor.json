@@ -1,73 +1,73 @@
 {
   "variants": {
     "back=false,forward=true,left=false,right=true": {
-      "model": "cfm:block/gen/modern_outdoor_table_two_alt_d4b2c02c0288",
+      "model": "cfm:block/gen/modern_outdoor_table_two_alt_aefe7e637278",
       "y": 90,
       "uvlock": true
     },
     "back=false,forward=true,left=true,right=false": {
-      "model": "cfm:block/gen/modern_outdoor_table_two_alt_d4b2c02c0288",
+      "model": "cfm:block/gen/modern_outdoor_table_two_alt_aefe7e637278",
       "y": 0,
       "uvlock": true
     },
     "back=true,forward=false,left=false,right=true": {
-      "model": "cfm:block/gen/modern_outdoor_table_two_alt_d4b2c02c0288",
+      "model": "cfm:block/gen/modern_outdoor_table_two_alt_aefe7e637278",
       "y": 180,
       "uvlock": true
     },
     "back=true,forward=false,left=true,right=false": {
-      "model": "cfm:block/gen/modern_outdoor_table_two_alt_d4b2c02c0288",
+      "model": "cfm:block/gen/modern_outdoor_table_two_alt_aefe7e637278",
       "y": 270,
       "uvlock": true
     },
     "back=false,forward=true,left=false,right=false": {
-      "model": "cfm:block/gen/modern_outdoor_table_one_4f31a757f84b",
+      "model": "cfm:block/gen/modern_outdoor_table_one_efb8254b4213",
       "uvlock": true
     },
     "back=false,forward=false,left=false,right=true": {
-      "model": "cfm:block/gen/modern_outdoor_table_one_4f31a757f84b",
+      "model": "cfm:block/gen/modern_outdoor_table_one_efb8254b4213",
       "y": 90,
       "uvlock": true
     },
     "back=false,forward=false,left=true,right=false": {
-      "model": "cfm:block/gen/modern_outdoor_table_one_4f31a757f84b",
+      "model": "cfm:block/gen/modern_outdoor_table_one_efb8254b4213",
       "y": 270,
       "uvlock": true
     },
     "back=true,forward=false,left=false,right=false": {
-      "model": "cfm:block/gen/modern_outdoor_table_one_4f31a757f84b",
+      "model": "cfm:block/gen/modern_outdoor_table_one_efb8254b4213",
       "y": 180,
       "uvlock": true
     },
     "back=false,forward=false,left=false,right=false": {
-      "model": "cfm:block/gen/modern_outdoor_table_single_927152806de6",
+      "model": "cfm:block/gen/modern_outdoor_table_single_d2ee9842610e",
       "uvlock": true
     },
     "back=true,forward=true,left=false,right=false": {
-      "model": "cfm:block/gen/modern_outdoor_table_two_1c2fc38c6f95",
+      "model": "cfm:block/gen/modern_outdoor_table_two_392f882bf2cd",
       "y": 90,
       "uvlock": true
     },
     "back=true,forward=true,left=true,right=false": {
-      "model": "cfm:block/gen/modern_outdoor_table_three_ceff97ce9091",
+      "model": "cfm:block/gen/modern_outdoor_table_three_fb159b848192",
       "y": 270,
       "uvlock": true
     },
     "back=true,forward=true,left=false,right=true": {
-      "model": "cfm:block/gen/modern_outdoor_table_three_ceff97ce9091",
+      "model": "cfm:block/gen/modern_outdoor_table_three_fb159b848192",
       "y": 90,
       "uvlock": true
     },
     "back=false,forward=false,left=true,right=true": {
-      "model": "cfm:block/gen/modern_outdoor_table_two_1c2fc38c6f95",
+      "model": "cfm:block/gen/modern_outdoor_table_two_392f882bf2cd",
       "uvlock": true
     },
     "back=false,forward=true,left=true,right=true": {
-      "model": "cfm:block/gen/modern_outdoor_table_three_ceff97ce9091",
+      "model": "cfm:block/gen/modern_outdoor_table_three_fb159b848192",
       "uvlock": true
     },
     "back=true,forward=false,left=true,right=true": {
-      "model": "cfm:block/gen/modern_outdoor_table_three_ceff97ce9091",
+      "model": "cfm:block/gen/modern_outdoor_table_three_fb159b848192",
       "y": 180,
       "uvlock": true
     },

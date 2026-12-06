@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_closed_5748ced45d6f",
+        "model": "cfm:block/gen/white_thin_gate_left_closed_5029806d3905",
         "y": 0
       },
       "when": {
@@ -24,7 +24,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_closed_5748ced45d6f",
+        "model": "cfm:block/gen/white_thin_gate_left_closed_5029806d3905",
         "y": 90
       },
       "when": {
@@ -46,7 +46,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_closed_5748ced45d6f",
+        "model": "cfm:block/gen/white_thin_gate_left_closed_5029806d3905",
         "y": 180
       },
       "when": {
@@ -68,7 +68,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_closed_5748ced45d6f",
+        "model": "cfm:block/gen/white_thin_gate_left_closed_5029806d3905",
         "y": 270
       },
       "when": {
@@ -90,7 +90,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_closed_alt_0dee22ec751e",
+        "model": "cfm:block/gen/white_thin_gate_left_closed_alt_4f252e0509fb",
         "y": 0
       },
       "when": {
@@ -112,7 +112,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_closed_alt_0dee22ec751e",
+        "model": "cfm:block/gen/white_thin_gate_left_closed_alt_4f252e0509fb",
         "y": 90
       },
       "when": {
@@ -134,7 +134,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_closed_alt_0dee22ec751e",
+        "model": "cfm:block/gen/white_thin_gate_left_closed_alt_4f252e0509fb",
         "y": 180
       },
       "when": {
@@ -156,7 +156,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_closed_alt_0dee22ec751e",
+        "model": "cfm:block/gen/white_thin_gate_left_closed_alt_4f252e0509fb",
         "y": 270
       },
       "when": {
@@ -178,7 +178,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_closed_287c747d6e42",
+        "model": "cfm:block/gen/white_thin_gate_right_closed_d68b72aa4d1e",
         "y": 0
       },
       "when": {
@@ -200,7 +200,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_closed_287c747d6e42",
+        "model": "cfm:block/gen/white_thin_gate_right_closed_d68b72aa4d1e",
         "y": 90
       },
       "when": {
@@ -222,7 +222,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_closed_287c747d6e42",
+        "model": "cfm:block/gen/white_thin_gate_right_closed_d68b72aa4d1e",
         "y": 180
       },
       "when": {
@@ -244,7 +244,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_closed_287c747d6e42",
+        "model": "cfm:block/gen/white_thin_gate_right_closed_d68b72aa4d1e",
         "y": 270
       },
       "when": {
@@ -266,7 +266,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_closed_alt_62facd4fb5aa",
+        "model": "cfm:block/gen/white_thin_gate_right_closed_alt_86de96547621",
         "y": 0
       },
       "when": {
@@ -288,7 +288,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_closed_alt_62facd4fb5aa",
+        "model": "cfm:block/gen/white_thin_gate_right_closed_alt_86de96547621",
         "y": 90
       },
       "when": {
@@ -310,7 +310,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_closed_alt_62facd4fb5aa",
+        "model": "cfm:block/gen/white_thin_gate_right_closed_alt_86de96547621",
         "y": 180
       },
       "when": {
@@ -332,7 +332,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_closed_alt_62facd4fb5aa",
+        "model": "cfm:block/gen/white_thin_gate_right_closed_alt_86de96547621",
         "y": 270
       },
       "when": {
@@ -354,7 +354,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_opened_d764d66283f0",
+        "model": "cfm:block/gen/white_thin_gate_left_opened_a93b17ce5b50",
         "y": 0
       },
       "when": {
@@ -373,7 +373,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_opened_d764d66283f0",
+        "model": "cfm:block/gen/white_thin_gate_left_opened_a93b17ce5b50",
         "y": 90
       },
       "when": {
@@ -392,7 +392,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_opened_d764d66283f0",
+        "model": "cfm:block/gen/white_thin_gate_left_opened_a93b17ce5b50",
         "y": 180
       },
       "when": {
@@ -411,7 +411,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_left_opened_d764d66283f0",
+        "model": "cfm:block/gen/white_thin_gate_left_opened_a93b17ce5b50",
         "y": 270
       },
       "when": {
@@ -430,7 +430,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_opened_56c40317bfa0",
+        "model": "cfm:block/gen/white_thin_gate_right_opened_706d0e71b9dd",
         "y": 0
       },
       "when": {
@@ -449,7 +449,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_opened_56c40317bfa0",
+        "model": "cfm:block/gen/white_thin_gate_right_opened_706d0e71b9dd",
         "y": 90
       },
       "when": {
@@ -468,7 +468,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_opened_56c40317bfa0",
+        "model": "cfm:block/gen/white_thin_gate_right_opened_706d0e71b9dd",
         "y": 180
       },
       "when": {
@@ -487,7 +487,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_right_opened_56c40317bfa0",
+        "model": "cfm:block/gen/white_thin_gate_right_opened_706d0e71b9dd",
         "y": 270
       },
       "when": {
@@ -506,7 +506,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_pole_29043f106aa5",
+        "model": "cfm:block/gen/white_thin_gate_pole_4c2ed1a8739d",
         "y": 0
       },
       "when": {
@@ -525,7 +525,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_pole_29043f106aa5",
+        "model": "cfm:block/gen/white_thin_gate_pole_4c2ed1a8739d",
         "y": 90
       },
       "when": {
@@ -544,7 +544,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_pole_29043f106aa5",
+        "model": "cfm:block/gen/white_thin_gate_pole_4c2ed1a8739d",
         "y": 180
       },
       "when": {
@@ -563,7 +563,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_pole_29043f106aa5",
+        "model": "cfm:block/gen/white_thin_gate_pole_4c2ed1a8739d",
         "y": 270
       },
       "when": {
@@ -582,7 +582,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_pole_29043f106aa5",
+        "model": "cfm:block/gen/white_thin_gate_pole_4c2ed1a8739d",
         "y": 180
       },
       "when": {
@@ -601,7 +601,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_pole_29043f106aa5",
+        "model": "cfm:block/gen/white_thin_gate_pole_4c2ed1a8739d",
         "y": 270
       },
       "when": {
@@ -620,7 +620,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_pole_29043f106aa5",
+        "model": "cfm:block/gen/white_thin_gate_pole_4c2ed1a8739d",
         "y": 0
       },
       "when": {
@@ -639,7 +639,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_thin_gate_pole_29043f106aa5",
+        "model": "cfm:block/gen/white_thin_gate_pole_4c2ed1a8739d",
         "y": 90
       },
       "when": {

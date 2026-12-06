@@ -1,18 +1,18 @@
 {
   "variants": {
     "facing=north": {
-      "model": "cfm:block/gen/computer_b9298a74c4a9",
+      "model": "cfm:block/gen/computer_601b11ee0135",
       "y": 270
     },
     "facing=south": {
-      "model": "cfm:block/gen/computer_b9298a74c4a9",
+      "model": "cfm:block/gen/computer_601b11ee0135",
       "y": 90
     },
     "facing=east": {
-      "model": "cfm:block/gen/computer_b9298a74c4a9"
+      "model": "cfm:block/gen/computer_601b11ee0135"
     },
     "facing=west": {
-      "model": "cfm:block/gen/computer_b9298a74c4a9",
+      "model": "cfm:block/gen/computer_601b11ee0135",
       "y": 180
     }
   }

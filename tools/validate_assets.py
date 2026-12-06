@@ -48,6 +48,24 @@ def vanilla_ids(jar):
     return items, blocks, tags
 
 
+_VANILLA_TEXTURES = []
+
+
+def vanilla_textures():
+    """Returns the texture paths shipped in the vanilla client jar, when it is available."""
+    if _VANILLA_TEXTURES:
+        return _VANILLA_TEXTURES[0]
+    jar = find_minecraft_jar()
+    textures = None
+    if jar:
+        prefix = "assets/minecraft/textures/"
+        with zipfile.ZipFile(jar) as archive:
+            textures = set(name[len(prefix):-4] for name in archive.namelist()
+                           if name.startswith(prefix) and name.endswith(".png"))
+    _VANILLA_TEXTURES.append(textures)
+    return textures
+
+
 def rel(path, root):
     return os.path.relpath(path, root).replace(os.sep, "/")
 
@@ -59,8 +77,14 @@ def texture_exists(ref):
     if not path:
         namespace, path = "minecraft", namespace
     if namespace != "cfm":
+        textures = vanilla_textures()
         checked_textures.add(ref)
-        return True  # vanilla textures are not available locally
+        if textures is None:
+            return True  # vanilla textures cannot be inspected without the client jar
+        if path not in textures:
+            problems.append("missing vanilla texture " + ref)
+            return False
+        return True
     full = os.path.join(TEXTURES, path + ".png")
     checked_textures.add(ref)
     if not os.path.exists(full):

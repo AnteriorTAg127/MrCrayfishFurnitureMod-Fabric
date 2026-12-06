@@ -1,14 +1,14 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "0": "minecraft:block/anvil_base",
-    "1": "minecraft:block/concrete_silver",
-    "2": "minecraft:block/concrete_red",
-    "3": "minecraft:block/concrete_gray",
-    "4": "minecraft:block/concrete_lime",
-    "5": "minecraft:block/concrete_yellow",
-    "6": "minecraft:block/concrete_cyan",
-    "7": "minecraft:block/concrete_black"
+    "0": "minecraft:block/anvil",
+    "1": "minecraft:block/light_gray_concrete",
+    "2": "minecraft:block/red_concrete",
+    "3": "minecraft:block/gray_concrete",
+    "4": "minecraft:block/lime_concrete",
+    "5": "minecraft:block/yellow_concrete",
+    "6": "minecraft:block/cyan_concrete",
+    "7": "minecraft:block/black_concrete"
   },
   "display": {
     "gui": {

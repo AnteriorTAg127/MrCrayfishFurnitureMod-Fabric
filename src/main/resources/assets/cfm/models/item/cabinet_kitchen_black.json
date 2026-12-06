@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "1": "minecraft:block/hardened_clay_stained_black"
+    "1": "minecraft:block/black_terracotta"
   }
 }

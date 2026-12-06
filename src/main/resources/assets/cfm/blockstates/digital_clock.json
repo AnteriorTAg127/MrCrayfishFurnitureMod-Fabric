@@ -1,259 +1,259 @@
 {
   "variants": {
     "color=white,facing=north": {
-      "model": "cfm:block/gen/digital_clock_684d52a5f4c4",
+      "model": "cfm:block/gen/digital_clock_74b545838dc6",
       "y": 0
     },
     "color=orange,facing=north": {
-      "model": "cfm:block/gen/digital_clock_257fb4a6cdb7",
+      "model": "cfm:block/gen/digital_clock_6306941c643a",
       "y": 0
     },
     "color=magenta,facing=north": {
-      "model": "cfm:block/gen/digital_clock_3fa6cf47fd0d",
+      "model": "cfm:block/gen/digital_clock_3f9c9d00bc9f",
       "y": 0
     },
     "color=light_blue,facing=north": {
-      "model": "cfm:block/gen/digital_clock_8d94a0655eae",
+      "model": "cfm:block/gen/digital_clock_5ed2925ee95b",
       "y": 0
     },
     "color=yellow,facing=north": {
-      "model": "cfm:block/gen/digital_clock_f646e45e49d5",
+      "model": "cfm:block/gen/digital_clock_9ab7a6f716ec",
       "y": 0
     },
     "color=lime,facing=north": {
-      "model": "cfm:block/gen/digital_clock_edd652fa1ad5",
+      "model": "cfm:block/gen/digital_clock_6151b4e251b6",
       "y": 0
     },
     "color=pink,facing=north": {
-      "model": "cfm:block/gen/digital_clock_1ee0c91a0238",
+      "model": "cfm:block/gen/digital_clock_876b5e5de9f7",
       "y": 0
     },
     "color=gray,facing=north": {
-      "model": "cfm:block/gen/digital_clock_4f89fd41d13f",
+      "model": "cfm:block/gen/digital_clock_ba3b912134fc",
       "y": 0
     },
     "color=silver,facing=north": {
-      "model": "cfm:block/gen/digital_clock_2ca334a966f9",
+      "model": "cfm:block/gen/digital_clock_a0933dca9c9e",
       "y": 0
     },
     "color=cyan,facing=north": {
-      "model": "cfm:block/gen/digital_clock_7fceaa89f110",
+      "model": "cfm:block/gen/digital_clock_d2998b2285a9",
       "y": 0
     },
     "color=purple,facing=north": {
-      "model": "cfm:block/gen/digital_clock_80985285ab37",
+      "model": "cfm:block/gen/digital_clock_0f81f3023951",
       "y": 0
     },
     "color=blue,facing=north": {
-      "model": "cfm:block/gen/digital_clock_b2edb5f7b608",
+      "model": "cfm:block/gen/digital_clock_52415494364a",
       "y": 0
     },
     "color=brown,facing=north": {
-      "model": "cfm:block/gen/digital_clock_6c39c80ad986",
+      "model": "cfm:block/gen/digital_clock_50b117acfbd5",
       "y": 0
     },
     "color=green,facing=north": {
-      "model": "cfm:block/gen/digital_clock_2c866a72f570",
+      "model": "cfm:block/gen/digital_clock_07b0d8a45588",
       "y": 0
     },
     "color=red,facing=north": {
-      "model": "cfm:block/gen/digital_clock_372f1bc9aa4a",
+      "model": "cfm:block/gen/digital_clock_3e877e870180",
       "y": 0
     },
     "color=black,facing=north": {
-      "model": "cfm:block/gen/digital_clock_c835f43744eb",
+      "model": "cfm:block/gen/digital_clock_500b15ac48b9",
       "y": 0
     },
     "color=white,facing=east": {
-      "model": "cfm:block/gen/digital_clock_684d52a5f4c4",
+      "model": "cfm:block/gen/digital_clock_74b545838dc6",
       "y": 90
     },
     "color=orange,facing=east": {
-      "model": "cfm:block/gen/digital_clock_257fb4a6cdb7",
+      "model": "cfm:block/gen/digital_clock_6306941c643a",
       "y": 90
     },
     "color=magenta,facing=east": {
-      "model": "cfm:block/gen/digital_clock_3fa6cf47fd0d",
+      "model": "cfm:block/gen/digital_clock_3f9c9d00bc9f",
       "y": 90
     },
     "color=light_blue,facing=east": {
-      "model": "cfm:block/gen/digital_clock_8d94a0655eae",
+      "model": "cfm:block/gen/digital_clock_5ed2925ee95b",
       "y": 90
     },
     "color=yellow,facing=east": {
-      "model": "cfm:block/gen/digital_clock_f646e45e49d5",
+      "model": "cfm:block/gen/digital_clock_9ab7a6f716ec",
       "y": 90
     },
     "color=lime,facing=east": {
-      "model": "cfm:block/gen/digital_clock_edd652fa1ad5",
+      "model": "cfm:block/gen/digital_clock_6151b4e251b6",
       "y": 90
     },
     "color=pink,facing=east": {
-      "model": "cfm:block/gen/digital_clock_1ee0c91a0238",
+      "model": "cfm:block/gen/digital_clock_876b5e5de9f7",
       "y": 90
     },
     "color=gray,facing=east": {
-      "model": "cfm:block/gen/digital_clock_4f89fd41d13f",
+      "model": "cfm:block/gen/digital_clock_ba3b912134fc",
       "y": 90
     },
     "color=silver,facing=east": {
-      "model": "cfm:block/gen/digital_clock_2ca334a966f9",
+      "model": "cfm:block/gen/digital_clock_a0933dca9c9e",
       "y": 90
     },
     "color=cyan,facing=east": {
-      "model": "cfm:block/gen/digital_clock_7fceaa89f110",
+      "model": "cfm:block/gen/digital_clock_d2998b2285a9",
       "y": 90
     },
     "color=purple,facing=east": {
-      "model": "cfm:block/gen/digital_clock_80985285ab37",
+      "model": "cfm:block/gen/digital_clock_0f81f3023951",
       "y": 90
     },
     "color=blue,facing=east": {
-      "model": "cfm:block/gen/digital_clock_b2edb5f7b608",
+      "model": "cfm:block/gen/digital_clock_52415494364a",
       "y": 90
     },
     "color=brown,facing=east": {
-      "model": "cfm:block/gen/digital_clock_6c39c80ad986",
+      "model": "cfm:block/gen/digital_clock_50b117acfbd5",
       "y": 90
     },
     "color=green,facing=east": {
-      "model": "cfm:block/gen/digital_clock_2c866a72f570",
+      "model": "cfm:block/gen/digital_clock_07b0d8a45588",
       "y": 90
     },
     "color=red,facing=east": {
-      "model": "cfm:block/gen/digital_clock_372f1bc9aa4a",
+      "model": "cfm:block/gen/digital_clock_3e877e870180",
       "y": 90
     },
     "color=black,facing=east": {
-      "model": "cfm:block/gen/digital_clock_c835f43744eb",
+      "model": "cfm:block/gen/digital_clock_500b15ac48b9",
       "y": 90
     },
     "color=white,facing=south": {
-      "model": "cfm:block/gen/digital_clock_684d52a5f4c4",
+      "model": "cfm:block/gen/digital_clock_74b545838dc6",
       "y": 180
     },
     "color=orange,facing=south": {
-      "model": "cfm:block/gen/digital_clock_257fb4a6cdb7",
+      "model": "cfm:block/gen/digital_clock_6306941c643a",
       "y": 180
     },
     "color=magenta,facing=south": {
-      "model": "cfm:block/gen/digital_clock_3fa6cf47fd0d",
+      "model": "cfm:block/gen/digital_clock_3f9c9d00bc9f",
       "y": 180
     },
     "color=light_blue,facing=south": {
-      "model": "cfm:block/gen/digital_clock_8d94a0655eae",
+      "model": "cfm:block/gen/digital_clock_5ed2925ee95b",
       "y": 180
     },
     "color=yellow,facing=south": {
-      "model": "cfm:block/gen/digital_clock_f646e45e49d5",
+      "model": "cfm:block/gen/digital_clock_9ab7a6f716ec",
       "y": 180
     },
     "color=lime,facing=south": {
-      "model": "cfm:block/gen/digital_clock_edd652fa1ad5",
+      "model": "cfm:block/gen/digital_clock_6151b4e251b6",
       "y": 180
     },
     "color=pink,facing=south": {
-      "model": "cfm:block/gen/digital_clock_1ee0c91a0238",
+      "model": "cfm:block/gen/digital_clock_876b5e5de9f7",
       "y": 180
     },
     "color=gray,facing=south": {
-      "model": "cfm:block/gen/digital_clock_4f89fd41d13f",
+      "model": "cfm:block/gen/digital_clock_ba3b912134fc",
       "y": 180
     },
     "color=silver,facing=south": {
-      "model": "cfm:block/gen/digital_clock_2ca334a966f9",
+      "model": "cfm:block/gen/digital_clock_a0933dca9c9e",
       "y": 180
     },
     "color=cyan,facing=south": {
-      "model": "cfm:block/gen/digital_clock_7fceaa89f110",
+      "model": "cfm:block/gen/digital_clock_d2998b2285a9",
       "y": 180
     },
     "color=purple,facing=south": {
-      "model": "cfm:block/gen/digital_clock_80985285ab37",
+      "model": "cfm:block/gen/digital_clock_0f81f3023951",
       "y": 180
     },
     "color=blue,facing=south": {
-      "model": "cfm:block/gen/digital_clock_b2edb5f7b608",
+      "model": "cfm:block/gen/digital_clock_52415494364a",
       "y": 180
     },
     "color=brown,facing=south": {
-      "model": "cfm:block/gen/digital_clock_6c39c80ad986",
+      "model": "cfm:block/gen/digital_clock_50b117acfbd5",
       "y": 180
     },
     "color=green,facing=south": {
-      "model": "cfm:block/gen/digital_clock_2c866a72f570",
+      "model": "cfm:block/gen/digital_clock_07b0d8a45588",
       "y": 180
     },
     "color=red,facing=south": {
-      "model": "cfm:block/gen/digital_clock_372f1bc9aa4a",
+      "model": "cfm:block/gen/digital_clock_3e877e870180",
       "y": 180
     },
     "color=black,facing=south": {
-      "model": "cfm:block/gen/digital_clock_c835f43744eb",
+      "model": "cfm:block/gen/digital_clock_500b15ac48b9",
       "y": 180
     },
     "color=white,facing=west": {
-      "model": "cfm:block/gen/digital_clock_684d52a5f4c4",
+      "model": "cfm:block/gen/digital_clock_74b545838dc6",
       "y": 270
     },
     "color=orange,facing=west": {
-      "model": "cfm:block/gen/digital_clock_257fb4a6cdb7",
+      "model": "cfm:block/gen/digital_clock_6306941c643a",
       "y": 270
     },
     "color=magenta,facing=west": {
-      "model": "cfm:block/gen/digital_clock_3fa6cf47fd0d",
+      "model": "cfm:block/gen/digital_clock_3f9c9d00bc9f",
       "y": 270
     },
     "color=light_blue,facing=west": {
-      "model": "cfm:block/gen/digital_clock_8d94a0655eae",
+      "model": "cfm:block/gen/digital_clock_5ed2925ee95b",
       "y": 270
     },
     "color=yellow,facing=west": {
-      "model": "cfm:block/gen/digital_clock_f646e45e49d5",
+      "model": "cfm:block/gen/digital_clock_9ab7a6f716ec",
       "y": 270
     },
     "color=lime,facing=west": {
-      "model": "cfm:block/gen/digital_clock_edd652fa1ad5",
+      "model": "cfm:block/gen/digital_clock_6151b4e251b6",
       "y": 270
     },
     "color=pink,facing=west": {
-      "model": "cfm:block/gen/digital_clock_1ee0c91a0238",
+      "model": "cfm:block/gen/digital_clock_876b5e5de9f7",
       "y": 270
     },
     "color=gray,facing=west": {
-      "model": "cfm:block/gen/digital_clock_4f89fd41d13f",
+      "model": "cfm:block/gen/digital_clock_ba3b912134fc",
       "y": 270
     },
     "color=silver,facing=west": {
-      "model": "cfm:block/gen/digital_clock_2ca334a966f9",
+      "model": "cfm:block/gen/digital_clock_a0933dca9c9e",
       "y": 270
     },
     "color=cyan,facing=west": {
-      "model": "cfm:block/gen/digital_clock_7fceaa89f110",
+      "model": "cfm:block/gen/digital_clock_d2998b2285a9",
       "y": 270
     },
     "color=purple,facing=west": {
-      "model": "cfm:block/gen/digital_clock_80985285ab37",
+      "model": "cfm:block/gen/digital_clock_0f81f3023951",
       "y": 270
     },
     "color=blue,facing=west": {
-      "model": "cfm:block/gen/digital_clock_b2edb5f7b608",
+      "model": "cfm:block/gen/digital_clock_52415494364a",
       "y": 270
     },
     "color=brown,facing=west": {
-      "model": "cfm:block/gen/digital_clock_6c39c80ad986",
+      "model": "cfm:block/gen/digital_clock_50b117acfbd5",
       "y": 270
     },
     "color=green,facing=west": {
-      "model": "cfm:block/gen/digital_clock_2c866a72f570",
+      "model": "cfm:block/gen/digital_clock_07b0d8a45588",
       "y": 270
     },
     "color=red,facing=west": {
-      "model": "cfm:block/gen/digital_clock_372f1bc9aa4a",
+      "model": "cfm:block/gen/digital_clock_3e877e870180",
       "y": 270
     },
     "color=black,facing=west": {
-      "model": "cfm:block/gen/digital_clock_c835f43744eb",
+      "model": "cfm:block/gen/digital_clock_500b15ac48b9",
       "y": 270
     }
   }

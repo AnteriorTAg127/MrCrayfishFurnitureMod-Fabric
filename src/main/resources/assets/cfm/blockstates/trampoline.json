@@ -1,56 +1,56 @@
 {
   "variants": {
     "back=false,forward=true,left=false,right=true": {
-      "model": "cfm:block/gen/trampoline_two_1_43ea7bdb0c1d"
+      "model": "cfm:block/gen/trampoline_two_1_4460ef767e19"
     },
     "back=false,forward=true,left=true,right=false": {
-      "model": "cfm:block/gen/trampoline_two_2_49f0a032639a",
+      "model": "cfm:block/gen/trampoline_two_2_768fdd6ff9af",
       "y": 180
     },
     "back=true,forward=false,left=false,right=true": {
-      "model": "cfm:block/gen/trampoline_two_2_49f0a032639a"
+      "model": "cfm:block/gen/trampoline_two_2_768fdd6ff9af"
     },
     "back=true,forward=false,left=true,right=false": {
-      "model": "cfm:block/gen/trampoline_two_1_43ea7bdb0c1d",
+      "model": "cfm:block/gen/trampoline_two_1_4460ef767e19",
       "y": 180
     },
     "back=false,forward=true,left=false,right=false": {
-      "model": "cfm:block/gen/trampoline_one_1_351a2d802d2e"
+      "model": "cfm:block/gen/trampoline_one_1_f8c8fcea1e6c"
     },
     "back=false,forward=false,left=false,right=true": {
-      "model": "cfm:block/gen/trampoline_one_2_b62af86ad88f"
+      "model": "cfm:block/gen/trampoline_one_2_4016aaa08e00"
     },
     "back=false,forward=false,left=true,right=false": {
-      "model": "cfm:block/gen/trampoline_one_2_b62af86ad88f",
+      "model": "cfm:block/gen/trampoline_one_2_4016aaa08e00",
       "y": 180
     },
     "back=true,forward=false,left=false,right=false": {
-      "model": "cfm:block/gen/trampoline_one_1_351a2d802d2e",
+      "model": "cfm:block/gen/trampoline_one_1_f8c8fcea1e6c",
       "y": 180
     },
     "back=false,forward=false,left=false,right=false": {
-      "model": "cfm:block/gen/trampoline_af19b80ae54f"
+      "model": "cfm:block/gen/trampoline_b5127d536639"
     },
     "back=true,forward=true,left=false,right=false": {
-      "model": "cfm:block/gen/trampoline_two_3_d40f6b4fcf10"
+      "model": "cfm:block/gen/trampoline_two_3_357f24b295d5"
     },
     "back=true,forward=true,left=true,right=false": {
-      "model": "cfm:block/gen/trampoline_three_1_49cd4a19f8d3",
+      "model": "cfm:block/gen/trampoline_three_1_9d42d5c31731",
       "y": 180
     },
     "back=true,forward=true,left=false,right=true": {
-      "model": "cfm:block/gen/trampoline_three_1_49cd4a19f8d3"
+      "model": "cfm:block/gen/trampoline_three_1_9d42d5c31731"
     },
     "back=false,forward=false,left=true,right=true": {
-      "model": "cfm:block/gen/trampoline_two_4_6d214e230999",
+      "model": "cfm:block/gen/trampoline_two_4_60cc1c3505ef",
       "y": 90
     },
     "back=false,forward=true,left=true,right=true": {
-      "model": "cfm:block/gen/trampoline_three_2_3cbe097004b8",
+      "model": "cfm:block/gen/trampoline_three_2_8be8177f6034",
       "y": 270
     },
     "back=true,forward=false,left=true,right=true": {
-      "model": "cfm:block/gen/trampoline_three_2_3cbe097004b8",
+      "model": "cfm:block/gen/trampoline_three_2_8be8177f6034",
       "y": 90
     },
     "back=true,forward=true,left=true,right=true": {

@@ -1,76 +1,76 @@
 {
   "variants": {
     "east=false,north=false,south=false,west=false": {
-      "model": "cfm:block/gen/hedge_none_oak_059e0bd8722f",
+      "model": "cfm:block/gen/hedge_none_oak_d9bf7407a664",
       "uvlock": true
     },
     "east=false,north=true,south=false,west=false": {
-      "model": "cfm:block/gen/hedge_one_oak_57312b4f584b",
+      "model": "cfm:block/gen/hedge_one_oak_7a3e59db38c1",
       "uvlock": true
     },
     "east=true,north=false,south=false,west=false": {
-      "model": "cfm:block/gen/hedge_one_oak_57312b4f584b",
+      "model": "cfm:block/gen/hedge_one_oak_7a3e59db38c1",
       "y": 90,
       "uvlock": true
     },
     "east=false,north=false,south=true,west=false": {
-      "model": "cfm:block/gen/hedge_one_oak_57312b4f584b",
+      "model": "cfm:block/gen/hedge_one_oak_7a3e59db38c1",
       "y": 180,
       "uvlock": true
     },
     "east=false,north=false,south=false,west=true": {
-      "model": "cfm:block/gen/hedge_one_oak_57312b4f584b",
+      "model": "cfm:block/gen/hedge_one_oak_7a3e59db38c1",
       "y": 270,
       "uvlock": true
     },
     "east=true,north=true,south=false,west=false": {
-      "model": "cfm:block/gen/hedge_two_oak_ce948fcf2fc9",
+      "model": "cfm:block/gen/hedge_two_oak_ab5c766473de",
       "uvlock": true
     },
     "east=false,north=true,south=true,west=false": {
-      "model": "cfm:block/gen/hedge_two_alt_oak_bb1af22c8d21",
+      "model": "cfm:block/gen/hedge_two_alt_oak_941ac375a138",
       "uvlock": true
     },
     "east=false,north=true,south=false,west=true": {
-      "model": "cfm:block/gen/hedge_two_oak_ce948fcf2fc9",
+      "model": "cfm:block/gen/hedge_two_oak_ab5c766473de",
       "y": 270,
       "uvlock": true
     },
     "east=true,north=false,south=false,west=true": {
-      "model": "cfm:block/gen/hedge_two_alt_oak_bb1af22c8d21",
+      "model": "cfm:block/gen/hedge_two_alt_oak_941ac375a138",
       "y": 90,
       "uvlock": true
     },
     "east=true,north=false,south=true,west=false": {
-      "model": "cfm:block/gen/hedge_two_oak_ce948fcf2fc9",
+      "model": "cfm:block/gen/hedge_two_oak_ab5c766473de",
       "y": 90,
       "uvlock": true
     },
     "east=false,north=false,south=true,west=true": {
-      "model": "cfm:block/gen/hedge_two_oak_ce948fcf2fc9",
+      "model": "cfm:block/gen/hedge_two_oak_ab5c766473de",
       "y": 180,
       "uvlock": true
     },
     "east=true,north=true,south=true,west=true": {
-      "model": "cfm:block/gen/hedge_all_oak_a0c8da3c36ab",
+      "model": "cfm:block/gen/hedge_all_oak_f01c3102b883",
       "uvlock": true
     },
     "east=true,north=true,south=true,west=false": {
-      "model": "cfm:block/gen/hedge_three_oak_0b4069946a51",
+      "model": "cfm:block/gen/hedge_three_oak_f998d52b1a5f",
       "uvlock": true
     },
     "east=true,north=true,south=false,west=true": {
-      "model": "cfm:block/gen/hedge_three_oak_0b4069946a51",
+      "model": "cfm:block/gen/hedge_three_oak_f998d52b1a5f",
       "y": 270,
       "uvlock": true
     },
     "east=false,north=true,south=true,west=true": {
-      "model": "cfm:block/gen/hedge_three_oak_0b4069946a51",
+      "model": "cfm:block/gen/hedge_three_oak_f998d52b1a5f",
       "y": 180,
       "uvlock": true
     },
     "east=true,north=false,south=true,west=true": {
-      "model": "cfm:block/gen/hedge_three_oak_0b4069946a51",
+      "model": "cfm:block/gen/hedge_three_oak_f998d52b1a5f",
       "y": 90,
       "uvlock": true
     }

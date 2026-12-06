@@ -1,243 +1,243 @@
 {
   "variants": {
     "colour=0,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_7fb521c340c6",
+      "model": "cfm:block/gen/curtains_closed_696f538aead9",
       "y": 270
     },
     "colour=1,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_24f402e387b3",
+      "model": "cfm:block/gen/curtains_closed_821fbb700852",
       "y": 270
     },
     "colour=2,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_274afaa976d3",
+      "model": "cfm:block/gen/curtains_closed_ee4401380c7c",
       "y": 270
     },
     "colour=3,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_b2dc64429c9d",
+      "model": "cfm:block/gen/curtains_closed_d5efee9eb627",
       "y": 270
     },
     "colour=4,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_68b186127101",
+      "model": "cfm:block/gen/curtains_closed_aa29dd7c91ef",
       "y": 270
     },
     "colour=5,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_1cd5add00d32",
+      "model": "cfm:block/gen/curtains_closed_8aa2c225fe34",
       "y": 270
     },
     "colour=6,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_b6fbf7c5cc40",
+      "model": "cfm:block/gen/curtains_closed_c4cc97d85641",
       "y": 270
     },
     "colour=7,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_f47ec8304235",
+      "model": "cfm:block/gen/curtains_closed_fa23a12a32f7",
       "y": 270
     },
     "colour=8,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_9a9abd772fd7",
+      "model": "cfm:block/gen/curtains_closed_6a9226096fca",
       "y": 270
     },
     "colour=9,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_483ff2de551f",
+      "model": "cfm:block/gen/curtains_closed_0acde6b38f3d",
       "y": 270
     },
     "colour=10,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_2ccb0a169fca",
+      "model": "cfm:block/gen/curtains_closed_e816842aabfb",
       "y": 270
     },
     "colour=11,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_ec6431c2769f",
+      "model": "cfm:block/gen/curtains_closed_761f7d5b5871",
       "y": 270
     },
     "colour=12,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_d9a8b65a71dc",
+      "model": "cfm:block/gen/curtains_closed_a73d27be97cc",
       "y": 270
     },
     "colour=13,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_1f56478e9303",
+      "model": "cfm:block/gen/curtains_closed_5c2c33d8b852",
       "y": 270
     },
     "colour=14,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_ea84b3e4d027",
+      "model": "cfm:block/gen/curtains_closed_063f0f40418e",
       "y": 270
     },
     "colour=15,facing=north": {
-      "model": "cfm:block/gen/curtains_closed_b74603ba591b",
+      "model": "cfm:block/gen/curtains_closed_d983036579b0",
       "y": 270
     },
     "colour=0,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_7fb521c340c6"
+      "model": "cfm:block/gen/curtains_closed_696f538aead9"
     },
     "colour=1,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_24f402e387b3"
+      "model": "cfm:block/gen/curtains_closed_821fbb700852"
     },
     "colour=2,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_274afaa976d3"
+      "model": "cfm:block/gen/curtains_closed_ee4401380c7c"
     },
     "colour=3,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_b2dc64429c9d"
+      "model": "cfm:block/gen/curtains_closed_d5efee9eb627"
     },
     "colour=4,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_68b186127101"
+      "model": "cfm:block/gen/curtains_closed_aa29dd7c91ef"
     },
     "colour=5,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_1cd5add00d32"
+      "model": "cfm:block/gen/curtains_closed_8aa2c225fe34"
     },
     "colour=6,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_b6fbf7c5cc40"
+      "model": "cfm:block/gen/curtains_closed_c4cc97d85641"
     },
     "colour=7,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_f47ec8304235"
+      "model": "cfm:block/gen/curtains_closed_fa23a12a32f7"
     },
     "colour=8,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_9a9abd772fd7"
+      "model": "cfm:block/gen/curtains_closed_6a9226096fca"
     },
     "colour=9,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_483ff2de551f"
+      "model": "cfm:block/gen/curtains_closed_0acde6b38f3d"
     },
     "colour=10,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_2ccb0a169fca"
+      "model": "cfm:block/gen/curtains_closed_e816842aabfb"
     },
     "colour=11,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_ec6431c2769f"
+      "model": "cfm:block/gen/curtains_closed_761f7d5b5871"
     },
     "colour=12,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_d9a8b65a71dc"
+      "model": "cfm:block/gen/curtains_closed_a73d27be97cc"
     },
     "colour=13,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_1f56478e9303"
+      "model": "cfm:block/gen/curtains_closed_5c2c33d8b852"
     },
     "colour=14,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_ea84b3e4d027"
+      "model": "cfm:block/gen/curtains_closed_063f0f40418e"
     },
     "colour=15,facing=east": {
-      "model": "cfm:block/gen/curtains_closed_b74603ba591b"
+      "model": "cfm:block/gen/curtains_closed_d983036579b0"
     },
     "colour=0,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_7fb521c340c6",
+      "model": "cfm:block/gen/curtains_closed_696f538aead9",
       "y": 90
     },
     "colour=1,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_24f402e387b3",
+      "model": "cfm:block/gen/curtains_closed_821fbb700852",
       "y": 90
     },
     "colour=2,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_274afaa976d3",
+      "model": "cfm:block/gen/curtains_closed_ee4401380c7c",
       "y": 90
     },
     "colour=3,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_b2dc64429c9d",
+      "model": "cfm:block/gen/curtains_closed_d5efee9eb627",
       "y": 90
     },
     "colour=4,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_68b186127101",
+      "model": "cfm:block/gen/curtains_closed_aa29dd7c91ef",
       "y": 90
     },
     "colour=5,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_1cd5add00d32",
+      "model": "cfm:block/gen/curtains_closed_8aa2c225fe34",
       "y": 90
     },
     "colour=6,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_b6fbf7c5cc40",
+      "model": "cfm:block/gen/curtains_closed_c4cc97d85641",
       "y": 90
     },
     "colour=7,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_f47ec8304235",
+      "model": "cfm:block/gen/curtains_closed_fa23a12a32f7",
       "y": 90
     },
     "colour=8,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_9a9abd772fd7",
+      "model": "cfm:block/gen/curtains_closed_6a9226096fca",
       "y": 90
     },
     "colour=9,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_483ff2de551f",
+      "model": "cfm:block/gen/curtains_closed_0acde6b38f3d",
       "y": 90
     },
     "colour=10,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_2ccb0a169fca",
+      "model": "cfm:block/gen/curtains_closed_e816842aabfb",
       "y": 90
     },
     "colour=11,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_ec6431c2769f",
+      "model": "cfm:block/gen/curtains_closed_761f7d5b5871",
       "y": 90
     },
     "colour=12,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_d9a8b65a71dc",
+      "model": "cfm:block/gen/curtains_closed_a73d27be97cc",
       "y": 90
     },
     "colour=13,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_1f56478e9303",
+      "model": "cfm:block/gen/curtains_closed_5c2c33d8b852",
       "y": 90
     },
     "colour=14,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_ea84b3e4d027",
+      "model": "cfm:block/gen/curtains_closed_063f0f40418e",
       "y": 90
     },
     "colour=15,facing=south": {
-      "model": "cfm:block/gen/curtains_closed_b74603ba591b",
+      "model": "cfm:block/gen/curtains_closed_d983036579b0",
       "y": 90
     },
     "colour=0,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_7fb521c340c6",
+      "model": "cfm:block/gen/curtains_closed_696f538aead9",
       "y": 180
     },
     "colour=1,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_24f402e387b3",
+      "model": "cfm:block/gen/curtains_closed_821fbb700852",
       "y": 180
     },
     "colour=2,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_274afaa976d3",
+      "model": "cfm:block/gen/curtains_closed_ee4401380c7c",
       "y": 180
     },
     "colour=3,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_b2dc64429c9d",
+      "model": "cfm:block/gen/curtains_closed_d5efee9eb627",
       "y": 180
     },
     "colour=4,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_68b186127101",
+      "model": "cfm:block/gen/curtains_closed_aa29dd7c91ef",
       "y": 180
     },
     "colour=5,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_1cd5add00d32",
+      "model": "cfm:block/gen/curtains_closed_8aa2c225fe34",
       "y": 180
     },
     "colour=6,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_b6fbf7c5cc40",
+      "model": "cfm:block/gen/curtains_closed_c4cc97d85641",
       "y": 180
     },
     "colour=7,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_f47ec8304235",
+      "model": "cfm:block/gen/curtains_closed_fa23a12a32f7",
       "y": 180
     },
     "colour=8,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_9a9abd772fd7",
+      "model": "cfm:block/gen/curtains_closed_6a9226096fca",
       "y": 180
     },
     "colour=9,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_483ff2de551f",
+      "model": "cfm:block/gen/curtains_closed_0acde6b38f3d",
       "y": 180
     },
     "colour=10,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_2ccb0a169fca",
+      "model": "cfm:block/gen/curtains_closed_e816842aabfb",
       "y": 180
     },
     "colour=11,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_ec6431c2769f",
+      "model": "cfm:block/gen/curtains_closed_761f7d5b5871",
       "y": 180
     },
     "colour=12,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_d9a8b65a71dc",
+      "model": "cfm:block/gen/curtains_closed_a73d27be97cc",
       "y": 180
     },
     "colour=13,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_1f56478e9303",
+      "model": "cfm:block/gen/curtains_closed_5c2c33d8b852",
       "y": 180
     },
     "colour=14,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_ea84b3e4d027",
+      "model": "cfm:block/gen/curtains_closed_063f0f40418e",
       "y": 180
     },
     "colour=15,facing=west": {
-      "model": "cfm:block/gen/curtains_closed_b74603ba591b",
+      "model": "cfm:block/gen/curtains_closed_d983036579b0",
       "y": 180
     }
   }

@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "cfm:block/gen/white_fence_post_1eabb6106f63"
+        "model": "cfm:block/gen/white_fence_post_4a57e412b401"
       },
       "when": {
         "post": true
@@ -10,7 +10,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_fence_side_7f8495643aee",
+        "model": "cfm:block/gen/white_fence_side_32de1c56d5c9",
         "y": 90
       },
       "when": {
@@ -19,7 +19,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_fence_side_7f8495643aee",
+        "model": "cfm:block/gen/white_fence_side_32de1c56d5c9",
         "y": 180
       },
       "when": {
@@ -28,7 +28,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_fence_side_7f8495643aee",
+        "model": "cfm:block/gen/white_fence_side_32de1c56d5c9",
         "y": 270
       },
       "when": {
@@ -37,7 +37,7 @@
     },
     {
       "apply": {
-        "model": "cfm:block/gen/white_fence_side_7f8495643aee",
+        "model": "cfm:block/gen/white_fence_side_32de1c56d5c9",
         "y": 0
       },
       "when": {
