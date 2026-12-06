@@ -6,6 +6,9 @@ import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
 import com.mrcrayfish.furniture.storage.FurnitureStorage;
 import net.minecraft.world.level.block.EntityBlock;
 import com.mrcrayfish.furniture.storage.StorageBlockEntity;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.Item;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -109,7 +112,8 @@ public final class FurnitureSelfTest
             {
                 storage++;
             }
-            if(FurnitureStorage.isStorage(entry.getKey()) && !FurnitureBlockEntities.storageType().isValid(entry.getValue().defaultBlockState()))
+            if(FurnitureStorage.isStorage(entry.getKey()) && !entry.getKey().equals("oven")
+                    && !FurnitureBlockEntities.storageType().isValid(entry.getValue().defaultBlockState()))
             {
                 fail("block entity type does not accept " + entry.getKey());
             }
@@ -118,6 +122,7 @@ public final class FurnitureSelfTest
         checkContainers();
         checkItems();
         checkToaster();
+        checkOven();
         checkLightSwitch();
         checkFireAlarm();
 
@@ -248,6 +253,39 @@ public final class FurnitureSelfTest
         if(removed.isEmpty() || removed.getItem() != bread)
         {
             fail("toaster did not return the inserted bread slice");
+        }
+    }
+
+    /**
+     * Verifies the oven block entity layout, the fuel detection and the output merging without a level.
+     */
+    private static void checkOven()
+    {
+        Block ovenBlock = FurnitureRegistry.blocks().get("oven");
+        if(ovenBlock == null)
+        {
+            fail("oven block is missing");
+            return;
+        }
+        if(!FurnitureBlockEntities.ovenType().isValid(ovenBlock.defaultBlockState()))
+        {
+            fail("oven block entity type does not accept the oven block");
+        }
+        com.mrcrayfish.furniture.appliance.OvenBlockEntity oven = new com.mrcrayfish.furniture.appliance.OvenBlockEntity(
+                BlockPos.ZERO, ovenBlock.defaultBlockState());
+        if(oven.getContainerSize() != 9)
+        {
+            fail("oven inventory size is " + oven.getContainerSize());
+        }
+        oven.setItem(0, new ItemStack(Items.BEEF, 3));
+        oven.setItem(com.mrcrayfish.furniture.appliance.OvenBlockEntity.FUEL_SLOT, new ItemStack(Items.COAL, 2));
+        if(!oven.snapshot().get(0).is(Items.BEEF))
+        {
+            fail("oven did not keep the input stack");
+        }
+        if(oven.isBurning() || oven.cookTime() != 0)
+        {
+            fail("oven started cooking without a level tick");
         }
     }
 

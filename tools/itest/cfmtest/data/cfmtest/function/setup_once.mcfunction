@@ -13,3 +13,6 @@ setblock 6 -51 0 minecraft:redstone_lamp
 setblock 6 -49 1 minecraft:netherrack
 setblock 6 -48 1 minecraft:fire
 say CFMTEST_ALARM_SETUP
+setblock 9 -50 0 cfm:oven[facing=north]
+data merge block 9 -50 0 {Items:[{Slot:0b,id:"minecraft:beef",count:1},{Slot:3b,id:"minecraft:coal",count:1}]}
+say CFMTEST_OVEN_SETUP

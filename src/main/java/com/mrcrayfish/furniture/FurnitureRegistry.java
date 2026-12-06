@@ -64,6 +64,10 @@ public final class FurnitureRegistry
             {
                 block = FurnitureBlock.construct(definition, properties, com.mrcrayfish.furniture.appliance.FireAlarmBlock::new);
             }
+            else if(id.equals("oven"))
+            {
+                block = com.mrcrayfish.furniture.appliance.OvenBlock.create(definition, properties);
+            }
             else if(FurnitureStorage.isStorage(id))
             {
                 block = StorageFurnitureBlock.create(definition, properties, FurnitureStorage.rows(id));
@@ -114,6 +118,10 @@ public final class FurnitureRegistry
                 .toList());
         FurnitureBlockEntities.registerLightSwitch(BLOCKS.entrySet().stream()
                 .filter(entry -> entry.getKey().equals("light_switch_off") || entry.getKey().equals("light_switch_on"))
+                .map(Map.Entry::getValue)
+                .toList());
+        FurnitureBlockEntities.registerOven(BLOCKS.entrySet().stream()
+                .filter(entry -> entry.getValue() instanceof com.mrcrayfish.furniture.appliance.OvenBlock)
                 .map(Map.Entry::getValue)
                 .toList());
         FurnitureBlockEntities.register(BLOCKS.entrySet().stream()
