@@ -31,13 +31,17 @@ public final class FurnitureSelfTest
 {
     private static int failures;
 
+    private static MinecraftServer server;
+
     public static void register()
     {
         ServerLifecycleEvents.SERVER_STARTED.register(FurnitureSelfTest::onServerStarted);
     }
 
-    private static void onServerStarted(MinecraftServer server)
+    private static void onServerStarted(MinecraftServer runningServer)
     {
+        server = runningServer;
+        MinecraftServer server = runningServer;
         failures = 0;
         int states = 0;
         int emptyShapes = 0;
@@ -324,6 +328,66 @@ public final class FurnitureSelfTest
         if(entity.lights().size() != 1)
         {
             fail("light switch stored " + entity.lights().size() + " lights instead of 1");
+        }
+        checkLightSwitchToggle();
+    }
+
+    /**
+     * Places a switch and a lamp in the world and verifies that switching flips both blocks, which
+     * is the behaviour a player triggers by using the switch.
+     */
+    private static void checkLightSwitchToggle()
+    {
+        if(server == null)
+        {
+            fail("no server available for the light switch check");
+            return;
+        }
+        net.minecraft.server.level.ServerLevel level = server.overworld();
+        Block switchOff = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "light_switch_off"));
+        Block switchOn = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "light_switch_on"));
+        Block lampOff = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "lamp_off"));
+        Block lampOn = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "lamp_on"));
+        if(switchOff == null || switchOn == null || lampOff == null || lampOn == null)
+        {
+            fail("light switch or lamp blocks are missing");
+            return;
+        }
+        BlockPos switchPos = new BlockPos(0, 120, 0);
+        BlockPos lampPos = new BlockPos(2, 120, 0);
+        try
+        {
+            level.setBlockAndUpdate(switchPos, switchOff.defaultBlockState());
+            level.setBlockAndUpdate(lampPos, lampOff.defaultBlockState());
+            if(!(level.getBlockEntity(switchPos) instanceof com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity switchEntity))
+            {
+                fail("light switch block entity was not created in the world");
+                return;
+            }
+            switchEntity.addLight(lampPos);
+            switchEntity.setPowered(level, true);
+            if(!level.getBlockState(lampPos).is(lampOn))
+            {
+                fail("the light switch did not turn the lamp on");
+            }
+            if(!level.getBlockState(switchPos).is(switchOn))
+            {
+                fail("the light switch did not turn itself on");
+            }
+            switchEntity.setPowered(level, false);
+            if(!level.getBlockState(lampPos).is(lampOff))
+            {
+                fail("the light switch did not turn the lamp off");
+            }
+            if(!level.getBlockState(switchPos).is(switchOff))
+            {
+                fail("the light switch did not turn itself off");
+            }
+        }
+        finally
+        {
+            level.setBlockAndUpdate(switchPos, net.minecraft.world.level.block.Blocks.AIR.defaultBlockState());
+            level.setBlockAndUpdate(lampPos, net.minecraft.world.level.block.Blocks.AIR.defaultBlockState());
         }
     }
 

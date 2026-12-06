@@ -17,4 +17,7 @@ execute if data block 12 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_beef"}]} ru
 execute unless data block 12 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_beef"}]} run say CFMTEST_FAIL_MICROWAVE
 execute if data block 15 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_porkchop"}]} run say CFMTEST_PASS_GRILL
 execute unless data block 15 -50 0 {Items:[{Slot:4b,id:"minecraft:cooked_porkchop"}]} run say CFMTEST_FAIL_GRILL
+
+execute unless data block 6 -50 2 Lights[0] run say CFMTEST_FAIL_LIGHT_SWITCH
+execute if data block 6 -50 2 Lights[0] run say CFMTEST_PASS_LIGHT_SWITCH
 say CFMTEST_DONE

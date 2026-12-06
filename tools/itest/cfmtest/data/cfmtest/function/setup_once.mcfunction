@@ -21,3 +21,6 @@ data merge block 12 -50 0 {Items:[{Slot:0b,id:"minecraft:beef",count:1}]}
 setblock 15 -50 0 cfm:grill[facing=north]
 data merge block 15 -50 0 {Items:[{Slot:0b,id:"minecraft:porkchop",count:1},{Slot:3b,id:"minecraft:coal",count:1}]}
 say CFMTEST_COOKER_SETUP
+setblock 6 -50 2 cfm:light_switch_off[facing=north]
+data merge block 6 -50 2 {Lights:[L;1374389546958L]}
+say CFMTEST_LIGHT_SWITCH_SETUP
