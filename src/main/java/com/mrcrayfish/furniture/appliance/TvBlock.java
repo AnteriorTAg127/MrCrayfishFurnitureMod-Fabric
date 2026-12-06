@@ -1,10 +1,14 @@
 package com.mrcrayfish.furniture.appliance;
 
 import com.mrcrayfish.furniture.block.InteractiveFurnitureBlock;
+import com.mrcrayfish.furniture.menu.TvMenu;
 import com.mrcrayfish.furniture.data.FurnitureData;
 import com.mrcrayfish.furniture.panel.Panels;
+import net.fabricmc.fabric.api.menu.v1.ExtendedMenuProvider;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
@@ -44,7 +48,7 @@ public class TvBlock extends InteractiveFurnitureBlock implements EntityBlock
         }
         if(player.isSecondaryUseActive())
         {
-            Panels.openTv(serverPlayer, tvChannel(level, pos));
+            openMenu(serverPlayer, pos);
         }
         else
         {
@@ -53,6 +57,31 @@ public class TvBlock extends InteractiveFurnitureBlock implements EntityBlock
             serverPlayer.sendSystemMessage(net.minecraft.network.chat.Component.translatable("gui.cfm.tv.channel", Panels.TV_CHANNELS.get(channel)), true);
         }
         return InteractionResult.SUCCESS;
+    }
+
+    /** Opens the television screen. */
+    public static void openMenu(ServerPlayer player, BlockPos pos)
+    {
+        player.openMenu(new ExtendedMenuProvider<BlockPos>()
+        {
+            @Override
+            public BlockPos getScreenOpeningData(ServerPlayer serverPlayer)
+            {
+                return pos;
+            }
+
+            @Override
+            public net.minecraft.network.chat.Component getDisplayName()
+            {
+                return net.minecraft.network.chat.Component.translatable("gui.cfm.tv.title");
+            }
+
+            @Override
+            public AbstractContainerMenu createMenu(int containerId, Inventory inventory, Player menuPlayer)
+            {
+                return new TvMenu(containerId, inventory, pos);
+            }
+        });
     }
 
     public static int tvChannel(Level level, BlockPos pos)

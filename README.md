@@ -30,14 +30,15 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Runtime self test (states, shapes, items, loot tables, recipes, containers) | done |
 | Washing machine and dishwasher (soapy water bucket, five thousand tick wash, cycle sound, comparator) | done |
 | Appliance simulation (blender, television, computer, stereo) | done |
-| Custom block entity renderers for items held by furniture | pending — 26.2 renders through `BlockEntityRenderState` plus `SubmitNodeCollector`; without a display in this environment there is no way to check the result, so it is left for a client verified pass |
+| Custom block entity renderers (toaster bread slices, oven/grill/microwave food, plate and cup contents) | done — `ToasterRenderer`, `OvenRenderer` and `DisplayRenderer` use the 26.2 `BlockEntityRenderState` + `ItemModelResolver` + `SubmitNodeCollector` pipeline; a display-less environment can only verify that they compile and register |
+| Custom menus and screens (blender, stereo, television, MineBay computer) | done — four `ExtendedMenuType`s opened through `ExtendedMenuProvider<BlockPos>`, with `BlenderScreen`, `StereoScreen`, `TvScreen` and `ComputerScreen` registered through the access-widened `MenuScreens` |
 | Tool and food items (hammer rotates furniture, knife is a sword, meals carry food components, drinks consume into a cup) | done |
 | Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
 | Toaster (inserts bread slices, toasts for 200 ticks, pops out toast, comparator output) | done |
 | Blender (four ingredients, 200 tick blend, drink count/colour/heal from recipes, cup filling, comparator) | done |
-| Computer + MineBay shop panel (local `data/cfm/minebay.json` catalogue paid with coin items) | done |
-| Television (channel cycling plus a channel panel, channel saved in the block entity) | done |
-| Stereo (plays any jukebox song item, ejects with a click, comparator follows the song) | done |
+| Computer + MineBay shop screen (local `data/cfm/minebay.json` catalogue paid with coin items, balance synced through menu data slots) | done |
+| Television (channel cycling plus a channel screen with six buttons, channel saved in the block entity) | done |
+| Stereo (plays any jukebox song item, jump-in screen shows the record and stops it, comparator follows the song) | done |
 | Mail boxes (six boxes, one row container GUI for storing letters) | done |
 | Oven (three input slots, fuel slot, four output slots, cooks vanilla smelting recipes in 100 ticks) | done |
 | Grill (same cooker with a 140 tick cooking time) and microwave (40 ticks, no fuel needed) | done |

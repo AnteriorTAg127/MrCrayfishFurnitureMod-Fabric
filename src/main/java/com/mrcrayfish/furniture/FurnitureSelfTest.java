@@ -32,7 +32,7 @@ public final class FurnitureSelfTest
     private static final java.util.Set<String> WASH_IDS = java.util.Set.of("dishwasher", "washing_machine");
 
     private static final java.util.Set<String> TECHNICAL_IDS = java.util.Set.of("toaster", "tv", "blender",
-            "stereo", "light_switch_off", "light_switch_on");
+            "stereo", "light_switch_off", "light_switch_on", "plate", "cup");
 
     private static int failures;
 
@@ -138,6 +138,7 @@ public final class FurnitureSelfTest
         checkFireAlarm();
         checkBlender();
         checkMineBay();
+        checkScreens();
 
         int seats = 0;
         for(String id : FurnitureRegistry.blocks().keySet())
@@ -228,6 +229,46 @@ public final class FurnitureSelfTest
         if(drink == null || new net.minecraft.world.item.ItemStack(drink).get(net.minecraft.core.component.DataComponents.CONSUMABLE) == null)
         {
             fail("item_drink is not consumable");
+        }
+    }
+
+    /**
+     * Verifies the custom menu types are registered and that plates and cups carry the display
+     * block entity the renderer needs.
+     */
+    private static void checkScreens()
+    {
+        for(String name : new String[]{"blender", "stereo", "tv", "computer"})
+        {
+            Identifier id = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, name);
+            if(BuiltInRegistries.MENU.getValue(id) == null)
+            {
+                fail("menu type " + name + " is not registered");
+            }
+        }
+        for(String name : new String[]{"plate", "cup"})
+        {
+            Block block = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, name));
+            if(block == null)
+            {
+                fail("display block " + name + " is missing");
+                continue;
+            }
+            if(!(block instanceof com.mrcrayfish.furniture.appliance.ItemDisplayBlock))
+            {
+                fail(name + " is not backed by the display block entity");
+            }
+            if(!FurnitureBlockEntities.displayType().isValid(block.defaultBlockState()))
+            {
+                fail("display block entity type does not accept " + name);
+            }
+        }
+        if(com.mrcrayfish.furniture.menu.FurnitureMenus.BLENDER == null
+                || com.mrcrayfish.furniture.menu.FurnitureMenus.STEREO == null
+                || com.mrcrayfish.furniture.menu.FurnitureMenus.TV == null
+                || com.mrcrayfish.furniture.menu.FurnitureMenus.COMPUTER == null)
+        {
+            fail("custom menu types were not created");
         }
     }
 

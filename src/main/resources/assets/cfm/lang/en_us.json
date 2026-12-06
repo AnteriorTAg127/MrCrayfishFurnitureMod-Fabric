@@ -542,5 +542,17 @@
   "item.cfm.tv_remote": "TV Remote",
   "item.cfm.upgraded_fence": "Upgraded Fence",
   "item.cfm.upgraded_gate": "Upgraded Gate",
-  "itemGroup.cfm.furniture": "MrCrayfish's Furniture Mod"
+  "itemGroup.cfm.furniture": "MrCrayfish's Furniture Mod",
+  "gui.cfm.blender.title": "Blender",
+  "gui.cfm.blender.blend": "Blend",
+  "gui.cfm.blender.drinks": "Drinks: %s",
+  "gui.cfm.stereo.title": "Stereo",
+  "gui.cfm.stereo.stop": "Stop",
+  "gui.cfm.stereo.empty": "No record",
+  "gui.cfm.stereo.now_playing": "Now playing: %s",
+  "gui.cfm.stereo.playing": "Playing",
+  "gui.cfm.stereo.stopped": "Stopped",
+  "gui.cfm.computer.title": "MineBay",
+  "gui.cfm.computer.balance": "Coins: %s",
+  "gui.cfm.computer.empty": "No listings available"
 }

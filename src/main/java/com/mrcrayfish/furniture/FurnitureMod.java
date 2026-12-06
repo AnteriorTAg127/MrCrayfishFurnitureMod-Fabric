@@ -23,7 +23,7 @@ public class FurnitureMod implements ModInitializer
     public void onInitialize()
     {
         FurnitureEntities.init();
-        com.mrcrayfish.furniture.net.FurniturePayloads.register();
+        com.mrcrayfish.furniture.menu.FurnitureMenus.register();
         com.mrcrayfish.furniture.appliance.BlenderRecipes.load();
         data = FurnitureData.load("/data/cfm/furniture.json");
         LOGGER.info("Loaded {} furniture blocks and {} items", data.blocks().size(), data.items().size());

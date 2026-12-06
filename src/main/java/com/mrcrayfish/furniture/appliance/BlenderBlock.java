@@ -2,8 +2,10 @@ package com.mrcrayfish.furniture.appliance;
 
 import com.mrcrayfish.furniture.sound.FurnitureSounds;
 import com.mrcrayfish.furniture.block.InteractiveFurnitureBlock;
+import com.mrcrayfish.furniture.menu.BlenderMenu;
 import com.mrcrayfish.furniture.data.FurnitureData;
 import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
+import net.fabricmc.fabric.api.menu.v1.ExtendedMenuProvider;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -12,6 +14,9 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -121,9 +126,9 @@ public class BlenderBlock extends InteractiveFurnitureBlock implements EntityBlo
         }
         if(player.isSecondaryUseActive())
         {
-            if(!level.isClientSide() && blender.startBlending())
+            if(player instanceof ServerPlayer serverPlayer)
             {
-                level.playSound(null, pos, FurnitureSounds.get("blender"), SoundSource.BLOCKS, 0.6F, 0.9F);
+                openMenu(serverPlayer, pos);
             }
             return InteractionResult.SUCCESS;
         }
@@ -140,6 +145,31 @@ public class BlenderBlock extends InteractiveFurnitureBlock implements EntityBlo
             }
         }
         return InteractionResult.SUCCESS;
+    }
+
+    /** Opens the blending screen; the block entity is found again from the menu's position. */
+    public static void openMenu(ServerPlayer player, BlockPos pos)
+    {
+        player.openMenu(new ExtendedMenuProvider<BlockPos>()
+        {
+            @Override
+            public BlockPos getScreenOpeningData(ServerPlayer serverPlayer)
+            {
+                return pos;
+            }
+
+            @Override
+            public Component getDisplayName()
+            {
+                return Component.translatable("gui.cfm.blender.title");
+            }
+
+            @Override
+            public AbstractContainerMenu createMenu(int containerId, Inventory inventory, Player menuPlayer)
+            {
+                return new BlenderMenu(containerId, inventory, pos);
+            }
+        });
     }
 
     /** Builds the finished drink: name, colour hint, lore and the recipe's healing value. */

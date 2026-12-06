@@ -25,6 +25,7 @@ public final class FurnitureBlockEntities
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.StereoBlockEntity> stereo;
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.BlenderBlockEntity> blender;
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.TvBlockEntity> tv;
+    private static BlockEntityType<com.mrcrayfish.furniture.appliance.ItemDisplayBlockEntity> display;
 
     public static void register(Iterable<Block> storageBlocks)
     {
@@ -47,6 +48,17 @@ public final class FurnitureBlockEntities
                 ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
                 new BlockEntityType<>((pos, state) -> new com.mrcrayfish.furniture.appliance.WashBlockEntity(washType(), pos, state,
                         state.getBlock() instanceof com.mrcrayfish.furniture.appliance.WashBlock washBlock ? washBlock.slots() : 7), validBlocks));
+    }
+
+    /** Registers the single slot display block entity used by plates and cups. */
+    public static void registerDisplay(Iterable<Block> displayBlocks)
+    {
+        Set<Block> validBlocks = new LinkedHashSet<>();
+        displayBlocks.forEach(validBlocks::add);
+        Identifier id = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "display");
+        display = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+                ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
+                new BlockEntityType<>(com.mrcrayfish.furniture.appliance.ItemDisplayBlockEntity::new, validBlocks));
     }
 
     public static void registerToaster(Iterable<Block> toasterBlocks)
@@ -184,4 +196,13 @@ public final class FurnitureBlockEntities
     }
 
     private FurnitureBlockEntities() {}
+
+    public static BlockEntityType<com.mrcrayfish.furniture.appliance.ItemDisplayBlockEntity> displayType()
+    {
+        if(display == null)
+        {
+            throw new IllegalStateException("The furniture block entities have not been registered yet");
+        }
+        return display;
+    }
 }

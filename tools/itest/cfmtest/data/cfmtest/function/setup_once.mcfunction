@@ -1,4 +1,6 @@
 say CFMTEST_LOAD_RAN
+fill -3 -51 -3 18 -51 4 minecraft:stone
+say CFMTEST_FLOOR
 forceload add 0 0
 setblock 0 -50 0 cfm:toaster[facing=north]
 data merge block 0 -50 0 {Items:[{Slot:0b,id:"cfm:item_bread_slice",count:1}],Toasting:1b,ToastTime:0}

@@ -1,17 +1,23 @@
 package com.mrcrayfish.furniture.appliance;
 
 import com.mrcrayfish.furniture.block.InteractiveFurnitureBlock;
+import com.mrcrayfish.furniture.menu.StereoMenu;
 import com.mrcrayfish.furniture.data.FurnitureData;
 import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
+import net.fabricmc.fabric.api.menu.v1.ExtendedMenuProvider;
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
@@ -82,11 +88,37 @@ public class StereoBlock extends InteractiveFurnitureBlock implements EntityBloc
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit)
     {
-        if(level.getBlockEntity(pos) instanceof StereoBlockEntity stereo && !stereo.record().isEmpty())
+        if(player instanceof ServerPlayer serverPlayer)
         {
-            return level.isClientSide() ? InteractionResult.SUCCESS : InteractionResult.SUCCESS_SERVER;
+            openMenu(serverPlayer, pos);
+            return InteractionResult.SUCCESS;
         }
-        return InteractionResult.PASS;
+        return InteractionResult.SUCCESS;
+    }
+
+    /** Opens the stereo screen. */
+    public static void openMenu(ServerPlayer player, BlockPos pos)
+    {
+        player.openMenu(new ExtendedMenuProvider<BlockPos>()
+        {
+            @Override
+            public BlockPos getScreenOpeningData(ServerPlayer serverPlayer)
+            {
+                return pos;
+            }
+
+            @Override
+            public Component getDisplayName()
+            {
+                return Component.translatable("gui.cfm.stereo.title");
+            }
+
+            @Override
+            public AbstractContainerMenu createMenu(int containerId, Inventory inventory, Player menuPlayer)
+            {
+                return new StereoMenu(containerId, inventory, pos);
+            }
+        });
     }
 
     private InteractionResult eject(Level level, BlockPos pos, Player player, InteractionHand hand, StereoBlockEntity stereo)

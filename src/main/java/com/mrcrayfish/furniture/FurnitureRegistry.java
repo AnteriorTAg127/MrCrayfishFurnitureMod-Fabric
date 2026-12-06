@@ -48,6 +48,7 @@ public final class FurnitureRegistry
         List<Block> stereoBlocks = new ArrayList<>();
         List<Block> blenderBlocks = new ArrayList<>();
         List<Block> tvBlocks = new ArrayList<>();
+        List<Block> displayBlocks = new ArrayList<>();
         for(Map.Entry<String, FurnitureData.BlockDefinition> entry : data.blocks().entrySet())
         {
             String id = entry.getKey();
@@ -91,6 +92,11 @@ public final class FurnitureRegistry
             {
                 block = com.mrcrayfish.furniture.appliance.BlenderBlock.create(definition, properties);
                 blenderBlocks.add(block);
+            }
+            else if(id.equals("plate") || id.equals("cup"))
+            {
+                block = com.mrcrayfish.furniture.appliance.ItemDisplayBlock.create(definition, properties);
+                displayBlocks.add(block);
             }
             else if(id.equals("stereo"))
             {
@@ -145,6 +151,7 @@ public final class FurnitureRegistry
         FurnitureBlockEntities.registerStereo(stereoBlocks);
         FurnitureBlockEntities.registerBlender(blenderBlocks);
         FurnitureBlockEntities.registerTv(tvBlocks);
+        FurnitureBlockEntities.registerDisplay(displayBlocks);
         FurnitureBlockEntities.registerToaster(BLOCKS.entrySet().stream()
                 .filter(entry -> entry.getValue() instanceof com.mrcrayfish.furniture.appliance.ToasterBlock)
                 .map(Map.Entry::getValue)

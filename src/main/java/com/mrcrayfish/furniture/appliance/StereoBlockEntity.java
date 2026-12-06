@@ -4,6 +4,7 @@ import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Holder;
+import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.JukeboxSong;
 import net.minecraft.world.item.JukeboxSongPlayer;
@@ -99,6 +100,35 @@ public class StereoBlockEntity extends BlockEntity
             this.level.updateNeighborsAt(this.getBlockPos(), this.getBlockState().getBlock());
         }
     }
+
+    /** Data slots shown by the stereo screen: playing state and whether a record is in the slot. */
+    public ContainerData menuData()
+    {
+        return DATA;
+    }
+
+    private final ContainerData DATA = new ContainerData()
+    {
+        @Override
+        public int get(int index)
+        {
+            return switch(index)
+            {
+                case 0 -> StereoBlockEntity.this.isPlaying() ? 1 : 0;
+                case 1 -> StereoBlockEntity.this.record.isEmpty() ? 0 : 1;
+                default -> 0;
+            };
+        }
+
+        @Override
+        public void set(int index, int value) {}
+
+        @Override
+        public int getCount()
+        {
+            return 2;
+        }
+    };
 
     @Override
     protected void saveAdditional(ValueOutput output)

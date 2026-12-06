@@ -106,3 +106,23 @@ the stereo) only show text and buttons, so the port avoids menus entirely:
 `Panels` (main source set) owns the text, `FurniturePayloads` the two payloads and their receivers.
 The catalogue lives in `data/cfm/minebay.json` and the blender recipes in `data/cfm/blender.json`, so a
 data pack can replace them without touching code.
+
+## Custom menus and block entity renderers
+
+`MenuType` still has a private constructor in 26.2 and `MenuScreens.register` is private upstream,
+but Fabric ships `fabric-menu-api-v1` and a transitive access widener for `MenuScreens`, so the port
+uses:
+
+* `ExtendedMenuType<T, D>` with `D = BlockPos` and `BlockPos.STREAM_CODEC` for the four appliance
+  menus (`cfm:blender`, `cfm:stereo`, `cfm:tv`, `cfm:computer`);
+* an `ExtendedMenuProvider<BlockPos>` created per click that hands the position to
+  `ServerPlayer#openMenu`, so both sides build the same menu for the same block entity;
+* `ContainerData` implementations on the block entities (`progressData()`, `menuData()`) for the
+  synced values, and `AbstractContainerMenu#clickMenuButton` for the buttons;
+* `AbstractContainerScreen` subclasses that draw their panel in `extractBackground` and their text
+  in `extractLabels` — `renderBg`/`renderLabels` no longer exist.
+
+Block entity renderers follow `CampfireRenderer`: `createRenderState()`, `extractRenderState(...)`
+filling `ItemStackRenderState`s through `ItemModelResolver#updateForTopItem`, and `submit(...)`
+with `ItemStackRenderState#submit`. The toaster, the oven family and the new plate/cup display
+block entity (`cfm:display`) are registered in the client initializer.

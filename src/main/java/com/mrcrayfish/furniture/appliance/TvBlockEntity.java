@@ -4,6 +4,7 @@ import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 
@@ -28,6 +29,33 @@ public class TvBlockEntity extends BlockEntity
         this.channel = ((channel % size) + size) % size;
         this.setChanged();
     }
+
+    /** Data slot shown by the television screen: the tuned channel. */
+    public ContainerData menuData()
+    {
+        return DATA;
+    }
+
+    private final ContainerData DATA = new ContainerData()
+    {
+        @Override
+        public int get(int index)
+        {
+            return TvBlockEntity.this.channel;
+        }
+
+        @Override
+        public void set(int index, int value)
+        {
+            TvBlockEntity.this.channel = value;
+        }
+
+        @Override
+        public int getCount()
+        {
+            return 1;
+        }
+    };
 
     @Override
     protected void saveAdditional(ValueOutput output)

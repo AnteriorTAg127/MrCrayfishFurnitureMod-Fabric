@@ -5,6 +5,9 @@ import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.Container;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -19,7 +22,7 @@ import java.util.List;
  * Blender block entity: four ingredient slots, a 200 tick blend, then up to six drinks.
  * Mirrors TileEntityBlender from 1.12 (progress, drinkCount, colour, name, heal).
  */
-public class BlenderBlockEntity extends BlockEntity
+public class BlenderBlockEntity extends BlockEntity implements Container
 {
     public static final int INGREDIENTS = 4;
     public static final int BLEND_TIME = 200;
@@ -188,6 +191,115 @@ public class BlenderBlockEntity extends BlockEntity
         }
         this.setChanged();
         return true;
+    }
+
+    /** Data slots shown by the blender screen: progress, finished drinks and whether it is running. */
+    public ContainerData progressData()
+    {
+        return DATA;
+    }
+
+    private final ContainerData DATA = new ContainerData()
+    {
+        @Override
+        public int get(int index)
+        {
+            return switch(index)
+            {
+                case 0 -> BlenderBlockEntity.this.progress;
+                case 1 -> BlenderBlockEntity.this.drinkCount;
+                case 2 -> BlenderBlockEntity.this.blending ? 1 : 0;
+                default -> 0;
+            };
+        }
+
+        @Override
+        public void set(int index, int value) {}
+
+        @Override
+        public int getCount()
+        {
+            return 3;
+        }
+    };
+
+    @Override
+    public int getContainerSize()
+    {
+        return INGREDIENTS;
+    }
+
+    @Override
+    public boolean isEmpty()
+    {
+        for(ItemStack stack : this.items)
+        {
+            if(!stack.isEmpty())
+            {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    @Override
+    public ItemStack getItem(int slot)
+    {
+        return this.items.get(slot);
+    }
+
+    @Override
+    public ItemStack removeItem(int slot, int amount)
+    {
+        ItemStack stack = this.items.get(slot);
+        if(stack.isEmpty() || amount <= 0)
+        {
+            return ItemStack.EMPTY;
+        }
+        ItemStack split = stack.split(amount);
+        this.setChanged();
+        return split;
+    }
+
+    @Override
+    public ItemStack removeItemNoUpdate(int slot)
+    {
+        ItemStack stack = this.items.get(slot);
+        this.items.set(slot, ItemStack.EMPTY);
+        return stack;
+    }
+
+    @Override
+    public void setItem(int slot, ItemStack stack)
+    {
+        this.items.set(slot, stack);
+        if(stack.getCount() > this.getMaxStackSize())
+        {
+            stack.setCount(this.getMaxStackSize());
+        }
+        this.setChanged();
+    }
+
+    @Override
+    public void clearContent()
+    {
+        for(int slot = 0; slot < this.items.size(); slot++)
+        {
+            this.items.set(slot, ItemStack.EMPTY);
+        }
+        this.setChanged();
+    }
+
+    @Override
+    public boolean stillValid(Player player)
+    {
+        return player.distanceToSqr(this.worldPosition.getX() + 0.5, this.worldPosition.getY() + 0.5, this.worldPosition.getZ() + 0.5) <= 64.0;
+    }
+
+    @Override
+    public int getMaxStackSize()
+    {
+        return 64;
     }
 
     @Override
