@@ -9,8 +9,10 @@
 		"Fabric port contributors"
 	],
 	"contact": {
-		"homepage": "https://github.com/MrCrayfish/MrCrayfishFurnitureMod",
-		"sources": "https://github.com/MrCrayfish/MrCrayfishFurnitureMod"
+		"homepage": "https://github.com/AnteriorTAg127/MrCrayfishFurnitureMod-Fabric",
+		"sources": "https://github.com/AnteriorTAg127/MrCrayfishFurnitureMod-Fabric",
+		"issues": "https://github.com/AnteriorTAg127/MrCrayfishFurnitureMod-Fabric/issues",
+		"upstream": "https://github.com/MrCrayfish/MrCrayfishFurnitureMod"
 	},
 	"license": "GPL-3.0-only",
 	"icon": "assets/cfm/icon.png",
@@ -28,5 +30,12 @@
 		"minecraft": "~26.2",
 		"java": ">=25",
 		"fabric-api": "*"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"Donate": "https://www.patreon.com/MrCrayfish"
+			}
+		}
 	}
 }
