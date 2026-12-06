@@ -27,6 +27,7 @@ public final class FurnitureStorage
         put("microwave", 1);
         put("dishwasher", 1);
         put("printer", 1);
+        put("mail_box", 1);
         put("bin", 1);
         put("washing_machine", 1);
         put("counter_drawer", 1);

@@ -38,6 +38,7 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Computer + MineBay shop panel (local `data/cfm/minebay.json` catalogue paid with coin items) | done |
 | Television (channel cycling plus a channel panel, channel saved in the block entity) | done |
 | Stereo (plays any jukebox song item, ejects with a click, comparator follows the song) | done |
+| Mail boxes (six boxes, one row container GUI for storing letters) | done |
 | Oven (three input slots, fuel slot, four output slots, cooks vanilla smelting recipes in 100 ticks) | done |
 | Grill (same cooker with a 140 tick cooking time) and microwave (40 ticks, no fuel needed) | done |
 | Trampoline bounce, fire pit ignition, electric fence damage | done |
