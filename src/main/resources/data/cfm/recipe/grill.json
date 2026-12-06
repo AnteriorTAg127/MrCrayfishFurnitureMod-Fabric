@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CMC",
+    "SCS",
+    "SMS"
+  ],
+  "key": {
+    "C": "minecraft:red_terracotta",
+    "S": "minecraft:stone",
+    "M": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "cfm:grill",
+    "count": 1
+  }
+}

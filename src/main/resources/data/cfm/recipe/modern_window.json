@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CGC",
+    "CCC"
+  ],
+  "key": {
+    "C": "minecraft:white_concrete",
+    "G": "minecraft:glass_pane"
+  },
+  "result": {
+    "id": "cfm:modern_window",
+    "count": 8
+  }
+}

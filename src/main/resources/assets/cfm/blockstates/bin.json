@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/bin_pre_b30ead0c41ad",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/bin_pre_b30ead0c41ad",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/bin_pre_b30ead0c41ad"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/bin_pre_b30ead0c41ad",
+      "y": 180
+    }
+  }
+}

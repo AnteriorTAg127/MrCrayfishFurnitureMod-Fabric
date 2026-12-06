@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:oak_fence_gate",
+    "minecraft:oak_log"
+  ],
+  "result": {
+    "id": "cfm:upgraded_gate_oak",
+    "count": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,powered=false": {
+      "model": "cfm:block/gen/door_bell_pre_da70e5cd2081",
+      "y": 270
+    },
+    "facing=south,powered=false": {
+      "model": "cfm:block/gen/door_bell_pre_da70e5cd2081",
+      "y": 90
+    },
+    "facing=east,powered=false": {
+      "model": "cfm:block/gen/door_bell_pre_da70e5cd2081"
+    },
+    "facing=west,powered=false": {
+      "model": "cfm:block/gen/door_bell_pre_da70e5cd2081",
+      "y": 180
+    },
+    "facing=north,powered=true": {
+      "model": "cfm:block/gen/door_bell_pressed_pre_fc6f78696223",
+      "y": 270
+    },
+    "facing=south,powered=true": {
+      "model": "cfm:block/gen/door_bell_pressed_pre_fc6f78696223",
+      "y": 90
+    },
+    "facing=east,powered=true": {
+      "model": "cfm:block/gen/door_bell_pressed_pre_fc6f78696223"
+    },
+    "facing=west,powered=true": {
+      "model": "cfm:block/gen/door_bell_pressed_pre_fc6f78696223",
+      "y": 180
+    }
+  }
+}

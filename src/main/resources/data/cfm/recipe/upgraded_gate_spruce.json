@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:spruce_fence_gate",
+    "minecraft:spruce_log"
+  ],
+  "result": {
+    "id": "cfm:upgraded_gate_spruce",
+    "count": 2
+  }
+}

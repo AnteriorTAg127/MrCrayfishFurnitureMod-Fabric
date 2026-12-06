@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BSB",
+    "I I",
+    "III"
+  ],
+  "key": {
+    "B": "minecraft:heavy_weighted_pressure_plate",
+    "S": "minecraft:stone",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cfm:bin",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "1": "minecraft:block/hardened_clay_stained_blue"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "L L",
+    "L L"
+  ],
+  "key": {
+    "C": "minecraft:white_concrete",
+    "L": "minecraft:light_gray_concrete",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "cfm:modern_table_outdoor",
+    "count": 1
+  }
+}

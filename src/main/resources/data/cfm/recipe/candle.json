@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "SSS",
+    " C "
+  ],
+  "key": {
+    "S": "minecraft:stone",
+    "C": "minecraft:cobblestone",
+    "W": "minecraft:white_terracotta"
+  },
+  "result": {
+    "id": "cfm:candle",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C  ",
+    "QQQ",
+    "C  "
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "C": "minecraft:cyan_terracotta"
+  },
+  "result": {
+    "id": "cfm:divingboard_base",
+    "count": 1
+  }
+}

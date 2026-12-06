@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:acacia_fence_gate",
+    "minecraft:acacia_log"
+  ],
+  "result": {
+    "id": "cfm:upgraded_gate_acacia",
+    "count": 2
+  }
+}

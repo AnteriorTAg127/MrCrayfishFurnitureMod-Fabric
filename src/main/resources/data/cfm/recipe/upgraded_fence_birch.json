@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FFF",
+    "FLF",
+    "FFF"
+  ],
+  "key": {
+    "F": "minecraft:birch_fence",
+    "L": "minecraft:birch_log"
+  },
+  "result": {
+    "id": "cfm:upgraded_fence_birch",
+    "count": 8
+  }
+}

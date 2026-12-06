@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "PPP"
+  ],
+  "key": {
+    "C": "minecraft:gray_concrete",
+    "G": "minecraft:glowstone",
+    "P": "minecraft:glass_pane"
+  },
+  "result": {
+    "id": "cfm:modern_light_off",
+    "count": 4
+  }
+}

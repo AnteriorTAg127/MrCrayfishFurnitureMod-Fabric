@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "back=false,forward=true,left=false,right=true": {
+      "model": "cfm:block/gen/modern_table_two_alt_4b2168a517fd",
+      "y": 90,
+      "uvlock": true
+    },
+    "back=false,forward=true,left=true,right=false": {
+      "model": "cfm:block/gen/modern_table_two_alt_4b2168a517fd",
+      "y": 0,
+      "uvlock": true
+    },
+    "back=true,forward=false,left=false,right=true": {
+      "model": "cfm:block/gen/modern_table_two_alt_4b2168a517fd",
+      "y": 180,
+      "uvlock": true
+    },
+    "back=true,forward=false,left=true,right=false": {
+      "model": "cfm:block/gen/modern_table_two_alt_4b2168a517fd",
+      "y": 270,
+      "uvlock": true
+    },
+    "back=false,forward=true,left=false,right=false": {
+      "model": "cfm:block/gen/modern_table_one_79d717e630f3",
+      "uvlock": true
+    },
+    "back=false,forward=false,left=false,right=true": {
+      "model": "cfm:block/gen/modern_table_one_79d717e630f3",
+      "y": 90,
+      "uvlock": true
+    },
+    "back=false,forward=false,left=true,right=false": {
+      "model": "cfm:block/gen/modern_table_one_79d717e630f3",
+      "y": 270,
+      "uvlock": true
+    },
+    "back=true,forward=false,left=false,right=false": {
+      "model": "cfm:block/gen/modern_table_one_79d717e630f3",
+      "y": 180,
+      "uvlock": true
+    },
+    "back=false,forward=false,left=false,right=false": {
+      "model": "cfm:block/gen/modern_table_single_c1c2f2ffae54",
+      "uvlock": true
+    },
+    "back=true,forward=true,left=false,right=false": {
+      "model": "cfm:block/gen/modern_table_two_6d2868c445b6",
+      "y": 90,
+      "uvlock": true
+    },
+    "back=true,forward=true,left=true,right=false": {
+      "model": "cfm:block/gen/modern_table_three_5df8098f8c71",
+      "y": 270,
+      "uvlock": true
+    },
+    "back=true,forward=true,left=false,right=true": {
+      "model": "cfm:block/gen/modern_table_three_5df8098f8c71",
+      "y": 90,
+      "uvlock": true
+    },
+    "back=false,forward=false,left=true,right=true": {
+      "model": "cfm:block/gen/modern_table_two_6d2868c445b6",
+      "uvlock": true
+    },
+    "back=false,forward=true,left=true,right=true": {
+      "model": "cfm:block/gen/modern_table_three_5df8098f8c71",
+      "uvlock": true
+    },
+    "back=true,forward=false,left=true,right=true": {
+      "model": "cfm:block/gen/modern_table_three_5df8098f8c71",
+      "y": 180,
+      "uvlock": true
+    },
+    "back=true,forward=true,left=true,right=true": {
+      "model": "cfm:block/gen/modern_table_four_9fa364f81cd8",
+      "uvlock": true
+    }
+  }
+}

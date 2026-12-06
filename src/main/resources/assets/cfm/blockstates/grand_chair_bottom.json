@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/grand_chair_bottom_994d0822d442"
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/grand_chair_bottom_994d0822d442",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/grand_chair_bottom_994d0822d442",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/grand_chair_bottom_994d0822d442",
+      "y": 270
+    }
+  }
+}

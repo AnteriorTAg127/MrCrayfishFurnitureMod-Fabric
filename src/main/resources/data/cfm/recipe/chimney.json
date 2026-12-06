@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:bricks",
+    "C": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "cfm:chimney",
+    "count": 1
+  }
+}

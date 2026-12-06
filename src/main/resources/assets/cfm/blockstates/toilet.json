@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/toilet_pre_799e2913f5b5",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/toilet_pre_799e2913f5b5",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/toilet_pre_799e2913f5b5"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/toilet_pre_799e2913f5b5",
+      "y": 180
+    }
+  }
+}

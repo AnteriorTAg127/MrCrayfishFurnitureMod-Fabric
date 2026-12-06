@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/mantel_piece_7920ce7ce2e9"
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/mantel_piece_7920ce7ce2e9",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/mantel_piece_7920ce7ce2e9",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/mantel_piece_7920ce7ce2e9",
+      "y": 270
+    }
+  }
+}

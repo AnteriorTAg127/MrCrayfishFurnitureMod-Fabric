@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/shower_top_pre_2639b67bcb02",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/shower_top_pre_2639b67bcb02",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/shower_top_pre_2639b67bcb02"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/shower_top_pre_2639b67bcb02",
+      "y": 180
+    }
+  }
+}

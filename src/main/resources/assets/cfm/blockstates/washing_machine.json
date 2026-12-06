@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/washing_machine_pre_f6d55db2f3ef",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/washing_machine_pre_f6d55db2f3ef",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/washing_machine_pre_f6d55db2f3ef"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/washing_machine_pre_f6d55db2f3ef",
+      "y": 180
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "* *"
+  ],
+  "key": {
+    "*": "minecraft:jungle_planks"
+  },
+  "result": {
+    "id": "cfm:coffee_table_jungle",
+    "count": 1
+  }
+}

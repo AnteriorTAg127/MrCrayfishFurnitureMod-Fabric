@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/shower_bottom_pre_e67cb994556f",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/shower_bottom_pre_e67cb994556f",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/shower_bottom_pre_e67cb994556f"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/shower_bottom_pre_e67cb994556f",
+      "y": 180
+    }
+  }
+}

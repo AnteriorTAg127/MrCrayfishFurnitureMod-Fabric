@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "*@*",
+    "***"
+  ],
+  "key": {
+    "@": "minecraft:chest",
+    "*": "minecraft:granite"
+  },
+  "result": {
+    "id": "cfm:cabinet_granite",
+    "count": 1
+  }
+}

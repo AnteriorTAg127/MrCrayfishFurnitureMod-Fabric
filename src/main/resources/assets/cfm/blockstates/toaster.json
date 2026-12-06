@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/toaster_pre_f088f5c1968d",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/toaster_pre_f088f5c1968d",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/toaster_pre_f088f5c1968d"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/toaster_pre_f088f5c1968d",
+      "y": 180
+    }
+  }
+}

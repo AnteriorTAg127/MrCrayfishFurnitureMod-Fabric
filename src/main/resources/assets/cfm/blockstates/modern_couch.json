@@ -1,0 +1,1028 @@
+{
+  "variants": {
+    "colour=0,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_af0c5323308b",
+      "y": 0
+    },
+    "colour=0,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_3b048a98c847",
+      "y": 0
+    },
+    "colour=0,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_29af6efef8fe",
+      "y": 0
+    },
+    "colour=0,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_79e00f6bcc8c",
+      "y": 0
+    },
+    "colour=0,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_af0c5323308b",
+      "y": 90
+    },
+    "colour=0,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_3b048a98c847",
+      "y": 90
+    },
+    "colour=0,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_29af6efef8fe",
+      "y": 90
+    },
+    "colour=0,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_79e00f6bcc8c",
+      "y": 90
+    },
+    "colour=0,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_af0c5323308b",
+      "y": 180
+    },
+    "colour=0,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_3b048a98c847",
+      "y": 180
+    },
+    "colour=0,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_29af6efef8fe",
+      "y": 180
+    },
+    "colour=0,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_79e00f6bcc8c",
+      "y": 180
+    },
+    "colour=0,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_af0c5323308b",
+      "y": 270
+    },
+    "colour=0,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_3b048a98c847",
+      "y": 270
+    },
+    "colour=0,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_29af6efef8fe",
+      "y": 270
+    },
+    "colour=0,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_79e00f6bcc8c",
+      "y": 270
+    },
+    "colour=1,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_e306905b3fca",
+      "y": 0
+    },
+    "colour=1,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_9d4ae7224c8f",
+      "y": 0
+    },
+    "colour=1,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_95321edd85c9",
+      "y": 0
+    },
+    "colour=1,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_a176b99c50e7",
+      "y": 0
+    },
+    "colour=1,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_e306905b3fca",
+      "y": 90
+    },
+    "colour=1,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_9d4ae7224c8f",
+      "y": 90
+    },
+    "colour=1,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_95321edd85c9",
+      "y": 90
+    },
+    "colour=1,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_a176b99c50e7",
+      "y": 90
+    },
+    "colour=1,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_e306905b3fca",
+      "y": 180
+    },
+    "colour=1,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_9d4ae7224c8f",
+      "y": 180
+    },
+    "colour=1,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_95321edd85c9",
+      "y": 180
+    },
+    "colour=1,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_a176b99c50e7",
+      "y": 180
+    },
+    "colour=1,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_e306905b3fca",
+      "y": 270
+    },
+    "colour=1,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_9d4ae7224c8f",
+      "y": 270
+    },
+    "colour=1,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_95321edd85c9",
+      "y": 270
+    },
+    "colour=1,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_a176b99c50e7",
+      "y": 270
+    },
+    "colour=2,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_10f22a8fe4d9",
+      "y": 0
+    },
+    "colour=2,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_dd37d5fb4a18",
+      "y": 0
+    },
+    "colour=2,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_19146da91e01",
+      "y": 0
+    },
+    "colour=2,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_dc05bb3cee85",
+      "y": 0
+    },
+    "colour=2,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_10f22a8fe4d9",
+      "y": 90
+    },
+    "colour=2,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_dd37d5fb4a18",
+      "y": 90
+    },
+    "colour=2,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_19146da91e01",
+      "y": 90
+    },
+    "colour=2,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_dc05bb3cee85",
+      "y": 90
+    },
+    "colour=2,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_10f22a8fe4d9",
+      "y": 180
+    },
+    "colour=2,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_dd37d5fb4a18",
+      "y": 180
+    },
+    "colour=2,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_19146da91e01",
+      "y": 180
+    },
+    "colour=2,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_dc05bb3cee85",
+      "y": 180
+    },
+    "colour=2,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_10f22a8fe4d9",
+      "y": 270
+    },
+    "colour=2,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_dd37d5fb4a18",
+      "y": 270
+    },
+    "colour=2,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_19146da91e01",
+      "y": 270
+    },
+    "colour=2,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_dc05bb3cee85",
+      "y": 270
+    },
+    "colour=3,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_9ab1ca4f4a8d",
+      "y": 0
+    },
+    "colour=3,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_f16f25e833fd",
+      "y": 0
+    },
+    "colour=3,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_d3f6843dac60",
+      "y": 0
+    },
+    "colour=3,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_8edf52624b48",
+      "y": 0
+    },
+    "colour=3,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_9ab1ca4f4a8d",
+      "y": 90
+    },
+    "colour=3,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_f16f25e833fd",
+      "y": 90
+    },
+    "colour=3,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_d3f6843dac60",
+      "y": 90
+    },
+    "colour=3,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_8edf52624b48",
+      "y": 90
+    },
+    "colour=3,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_9ab1ca4f4a8d",
+      "y": 180
+    },
+    "colour=3,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_f16f25e833fd",
+      "y": 180
+    },
+    "colour=3,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_d3f6843dac60",
+      "y": 180
+    },
+    "colour=3,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_8edf52624b48",
+      "y": 180
+    },
+    "colour=3,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_9ab1ca4f4a8d",
+      "y": 270
+    },
+    "colour=3,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_f16f25e833fd",
+      "y": 270
+    },
+    "colour=3,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_d3f6843dac60",
+      "y": 270
+    },
+    "colour=3,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_8edf52624b48",
+      "y": 270
+    },
+    "colour=4,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_2cec65de650a",
+      "y": 0
+    },
+    "colour=4,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_fa467507ff7a",
+      "y": 0
+    },
+    "colour=4,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2012af3ae168",
+      "y": 0
+    },
+    "colour=4,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_a2446bc53141",
+      "y": 0
+    },
+    "colour=4,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_2cec65de650a",
+      "y": 90
+    },
+    "colour=4,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_fa467507ff7a",
+      "y": 90
+    },
+    "colour=4,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2012af3ae168",
+      "y": 90
+    },
+    "colour=4,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_a2446bc53141",
+      "y": 90
+    },
+    "colour=4,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_2cec65de650a",
+      "y": 180
+    },
+    "colour=4,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_fa467507ff7a",
+      "y": 180
+    },
+    "colour=4,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2012af3ae168",
+      "y": 180
+    },
+    "colour=4,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_a2446bc53141",
+      "y": 180
+    },
+    "colour=4,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_2cec65de650a",
+      "y": 270
+    },
+    "colour=4,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_fa467507ff7a",
+      "y": 270
+    },
+    "colour=4,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2012af3ae168",
+      "y": 270
+    },
+    "colour=4,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_a2446bc53141",
+      "y": 270
+    },
+    "colour=5,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_0353308f5f84",
+      "y": 0
+    },
+    "colour=5,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_b0402f157c1c",
+      "y": 0
+    },
+    "colour=5,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_9ebc52051301",
+      "y": 0
+    },
+    "colour=5,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_5dc4be4f5628",
+      "y": 0
+    },
+    "colour=5,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_0353308f5f84",
+      "y": 90
+    },
+    "colour=5,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_b0402f157c1c",
+      "y": 90
+    },
+    "colour=5,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_9ebc52051301",
+      "y": 90
+    },
+    "colour=5,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_5dc4be4f5628",
+      "y": 90
+    },
+    "colour=5,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_0353308f5f84",
+      "y": 180
+    },
+    "colour=5,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_b0402f157c1c",
+      "y": 180
+    },
+    "colour=5,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_9ebc52051301",
+      "y": 180
+    },
+    "colour=5,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_5dc4be4f5628",
+      "y": 180
+    },
+    "colour=5,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_0353308f5f84",
+      "y": 270
+    },
+    "colour=5,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_b0402f157c1c",
+      "y": 270
+    },
+    "colour=5,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_9ebc52051301",
+      "y": 270
+    },
+    "colour=5,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_5dc4be4f5628",
+      "y": 270
+    },
+    "colour=6,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_e0a9736b367b",
+      "y": 0
+    },
+    "colour=6,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_e661bffdc877",
+      "y": 0
+    },
+    "colour=6,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_0dd548a22077",
+      "y": 0
+    },
+    "colour=6,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_150ec37b35c8",
+      "y": 0
+    },
+    "colour=6,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_e0a9736b367b",
+      "y": 90
+    },
+    "colour=6,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_e661bffdc877",
+      "y": 90
+    },
+    "colour=6,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_0dd548a22077",
+      "y": 90
+    },
+    "colour=6,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_150ec37b35c8",
+      "y": 90
+    },
+    "colour=6,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_e0a9736b367b",
+      "y": 180
+    },
+    "colour=6,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_e661bffdc877",
+      "y": 180
+    },
+    "colour=6,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_0dd548a22077",
+      "y": 180
+    },
+    "colour=6,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_150ec37b35c8",
+      "y": 180
+    },
+    "colour=6,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_e0a9736b367b",
+      "y": 270
+    },
+    "colour=6,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_e661bffdc877",
+      "y": 270
+    },
+    "colour=6,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_0dd548a22077",
+      "y": 270
+    },
+    "colour=6,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_150ec37b35c8",
+      "y": 270
+    },
+    "colour=7,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_20a7579eecb5",
+      "y": 0
+    },
+    "colour=7,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_234d3dc9d3f9",
+      "y": 0
+    },
+    "colour=7,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_3f51f729abc0",
+      "y": 0
+    },
+    "colour=7,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_3eebe10cfc2c",
+      "y": 0
+    },
+    "colour=7,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_20a7579eecb5",
+      "y": 90
+    },
+    "colour=7,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_234d3dc9d3f9",
+      "y": 90
+    },
+    "colour=7,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_3f51f729abc0",
+      "y": 90
+    },
+    "colour=7,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_3eebe10cfc2c",
+      "y": 90
+    },
+    "colour=7,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_20a7579eecb5",
+      "y": 180
+    },
+    "colour=7,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_234d3dc9d3f9",
+      "y": 180
+    },
+    "colour=7,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_3f51f729abc0",
+      "y": 180
+    },
+    "colour=7,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_3eebe10cfc2c",
+      "y": 180
+    },
+    "colour=7,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_20a7579eecb5",
+      "y": 270
+    },
+    "colour=7,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_234d3dc9d3f9",
+      "y": 270
+    },
+    "colour=7,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_3f51f729abc0",
+      "y": 270
+    },
+    "colour=7,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_3eebe10cfc2c",
+      "y": 270
+    },
+    "colour=8,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_339ab0f6e045",
+      "y": 0
+    },
+    "colour=8,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_c31d050d89fc",
+      "y": 0
+    },
+    "colour=8,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_9b251bf345d1",
+      "y": 0
+    },
+    "colour=8,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_278693b02e99",
+      "y": 0
+    },
+    "colour=8,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_339ab0f6e045",
+      "y": 90
+    },
+    "colour=8,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_c31d050d89fc",
+      "y": 90
+    },
+    "colour=8,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_9b251bf345d1",
+      "y": 90
+    },
+    "colour=8,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_278693b02e99",
+      "y": 90
+    },
+    "colour=8,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_339ab0f6e045",
+      "y": 180
+    },
+    "colour=8,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_c31d050d89fc",
+      "y": 180
+    },
+    "colour=8,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_9b251bf345d1",
+      "y": 180
+    },
+    "colour=8,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_278693b02e99",
+      "y": 180
+    },
+    "colour=8,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_339ab0f6e045",
+      "y": 270
+    },
+    "colour=8,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_c31d050d89fc",
+      "y": 270
+    },
+    "colour=8,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_9b251bf345d1",
+      "y": 270
+    },
+    "colour=8,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_278693b02e99",
+      "y": 270
+    },
+    "colour=9,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_7adb6f2e05b3",
+      "y": 0
+    },
+    "colour=9,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_c3f8afe8345d",
+      "y": 0
+    },
+    "colour=9,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2d6f060d7e84",
+      "y": 0
+    },
+    "colour=9,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_1403f7b93c7e",
+      "y": 0
+    },
+    "colour=9,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_7adb6f2e05b3",
+      "y": 90
+    },
+    "colour=9,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_c3f8afe8345d",
+      "y": 90
+    },
+    "colour=9,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2d6f060d7e84",
+      "y": 90
+    },
+    "colour=9,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_1403f7b93c7e",
+      "y": 90
+    },
+    "colour=9,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_7adb6f2e05b3",
+      "y": 180
+    },
+    "colour=9,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_c3f8afe8345d",
+      "y": 180
+    },
+    "colour=9,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2d6f060d7e84",
+      "y": 180
+    },
+    "colour=9,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_1403f7b93c7e",
+      "y": 180
+    },
+    "colour=9,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_7adb6f2e05b3",
+      "y": 270
+    },
+    "colour=9,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_c3f8afe8345d",
+      "y": 270
+    },
+    "colour=9,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2d6f060d7e84",
+      "y": 270
+    },
+    "colour=9,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_1403f7b93c7e",
+      "y": 270
+    },
+    "colour=10,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_fc643061282e",
+      "y": 0
+    },
+    "colour=10,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_ca31aa7c392d",
+      "y": 0
+    },
+    "colour=10,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_0a699102d25c",
+      "y": 0
+    },
+    "colour=10,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_61d9fc4a3021",
+      "y": 0
+    },
+    "colour=10,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_fc643061282e",
+      "y": 90
+    },
+    "colour=10,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_ca31aa7c392d",
+      "y": 90
+    },
+    "colour=10,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_0a699102d25c",
+      "y": 90
+    },
+    "colour=10,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_61d9fc4a3021",
+      "y": 90
+    },
+    "colour=10,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_fc643061282e",
+      "y": 180
+    },
+    "colour=10,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_ca31aa7c392d",
+      "y": 180
+    },
+    "colour=10,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_0a699102d25c",
+      "y": 180
+    },
+    "colour=10,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_61d9fc4a3021",
+      "y": 180
+    },
+    "colour=10,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_fc643061282e",
+      "y": 270
+    },
+    "colour=10,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_ca31aa7c392d",
+      "y": 270
+    },
+    "colour=10,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_0a699102d25c",
+      "y": 270
+    },
+    "colour=10,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_61d9fc4a3021",
+      "y": 270
+    },
+    "colour=11,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_bb6378e708e7",
+      "y": 0
+    },
+    "colour=11,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_010bdd0d8269",
+      "y": 0
+    },
+    "colour=11,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_b20fb686253a",
+      "y": 0
+    },
+    "colour=11,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_146c1c3d0600",
+      "y": 0
+    },
+    "colour=11,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_bb6378e708e7",
+      "y": 90
+    },
+    "colour=11,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_010bdd0d8269",
+      "y": 90
+    },
+    "colour=11,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_b20fb686253a",
+      "y": 90
+    },
+    "colour=11,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_146c1c3d0600",
+      "y": 90
+    },
+    "colour=11,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_bb6378e708e7",
+      "y": 180
+    },
+    "colour=11,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_010bdd0d8269",
+      "y": 180
+    },
+    "colour=11,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_b20fb686253a",
+      "y": 180
+    },
+    "colour=11,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_146c1c3d0600",
+      "y": 180
+    },
+    "colour=11,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_bb6378e708e7",
+      "y": 270
+    },
+    "colour=11,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_010bdd0d8269",
+      "y": 270
+    },
+    "colour=11,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_b20fb686253a",
+      "y": 270
+    },
+    "colour=11,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_146c1c3d0600",
+      "y": 270
+    },
+    "colour=12,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_42e1725a3262",
+      "y": 0
+    },
+    "colour=12,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_9623f58327ba",
+      "y": 0
+    },
+    "colour=12,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_ed59664998b6",
+      "y": 0
+    },
+    "colour=12,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_7e94c6749fa9",
+      "y": 0
+    },
+    "colour=12,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_42e1725a3262",
+      "y": 90
+    },
+    "colour=12,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_9623f58327ba",
+      "y": 90
+    },
+    "colour=12,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_ed59664998b6",
+      "y": 90
+    },
+    "colour=12,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_7e94c6749fa9",
+      "y": 90
+    },
+    "colour=12,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_42e1725a3262",
+      "y": 180
+    },
+    "colour=12,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_9623f58327ba",
+      "y": 180
+    },
+    "colour=12,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_ed59664998b6",
+      "y": 180
+    },
+    "colour=12,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_7e94c6749fa9",
+      "y": 180
+    },
+    "colour=12,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_42e1725a3262",
+      "y": 270
+    },
+    "colour=12,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_9623f58327ba",
+      "y": 270
+    },
+    "colour=12,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_ed59664998b6",
+      "y": 270
+    },
+    "colour=12,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_7e94c6749fa9",
+      "y": 270
+    },
+    "colour=13,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_6615353bfb27",
+      "y": 0
+    },
+    "colour=13,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_3596f23a6b4d",
+      "y": 0
+    },
+    "colour=13,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_96122b7e98e4",
+      "y": 0
+    },
+    "colour=13,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_8ab96cf529d8",
+      "y": 0
+    },
+    "colour=13,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_6615353bfb27",
+      "y": 90
+    },
+    "colour=13,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_3596f23a6b4d",
+      "y": 90
+    },
+    "colour=13,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_96122b7e98e4",
+      "y": 90
+    },
+    "colour=13,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_8ab96cf529d8",
+      "y": 90
+    },
+    "colour=13,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_6615353bfb27",
+      "y": 180
+    },
+    "colour=13,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_3596f23a6b4d",
+      "y": 180
+    },
+    "colour=13,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_96122b7e98e4",
+      "y": 180
+    },
+    "colour=13,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_8ab96cf529d8",
+      "y": 180
+    },
+    "colour=13,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_6615353bfb27",
+      "y": 270
+    },
+    "colour=13,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_3596f23a6b4d",
+      "y": 270
+    },
+    "colour=13,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_96122b7e98e4",
+      "y": 270
+    },
+    "colour=13,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_8ab96cf529d8",
+      "y": 270
+    },
+    "colour=14,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_c2c9ecef32e2",
+      "y": 0
+    },
+    "colour=14,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_f016033c8d04",
+      "y": 0
+    },
+    "colour=14,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_60ec7df5133a",
+      "y": 0
+    },
+    "colour=14,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_b25836c95ec4",
+      "y": 0
+    },
+    "colour=14,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_c2c9ecef32e2",
+      "y": 90
+    },
+    "colour=14,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_f016033c8d04",
+      "y": 90
+    },
+    "colour=14,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_60ec7df5133a",
+      "y": 90
+    },
+    "colour=14,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_b25836c95ec4",
+      "y": 90
+    },
+    "colour=14,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_c2c9ecef32e2",
+      "y": 180
+    },
+    "colour=14,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_f016033c8d04",
+      "y": 180
+    },
+    "colour=14,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_60ec7df5133a",
+      "y": 180
+    },
+    "colour=14,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_b25836c95ec4",
+      "y": 180
+    },
+    "colour=14,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_c2c9ecef32e2",
+      "y": 270
+    },
+    "colour=14,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_f016033c8d04",
+      "y": 270
+    },
+    "colour=14,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_60ec7df5133a",
+      "y": 270
+    },
+    "colour=14,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_b25836c95ec4",
+      "y": 270
+    },
+    "colour=15,facing=north,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_d5e4ac9ac491",
+      "y": 0
+    },
+    "colour=15,facing=north,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_964b1bca49ff",
+      "y": 0
+    },
+    "colour=15,facing=north,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2866963c51dc",
+      "y": 0
+    },
+    "colour=15,facing=north,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_483396b0633a",
+      "y": 0
+    },
+    "colour=15,facing=east,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_d5e4ac9ac491",
+      "y": 90
+    },
+    "colour=15,facing=east,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_964b1bca49ff",
+      "y": 90
+    },
+    "colour=15,facing=east,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2866963c51dc",
+      "y": 90
+    },
+    "colour=15,facing=east,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_483396b0633a",
+      "y": 90
+    },
+    "colour=15,facing=south,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_d5e4ac9ac491",
+      "y": 180
+    },
+    "colour=15,facing=south,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_964b1bca49ff",
+      "y": 180
+    },
+    "colour=15,facing=south,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2866963c51dc",
+      "y": 180
+    },
+    "colour=15,facing=south,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_483396b0633a",
+      "y": 180
+    },
+    "colour=15,facing=west,type=both": {
+      "model": "cfm:block/gen/modern_couch_none_d5e4ac9ac491",
+      "y": 270
+    },
+    "colour=15,facing=west,type=left": {
+      "model": "cfm:block/gen/modern_couch_left_964b1bca49ff",
+      "y": 270
+    },
+    "colour=15,facing=west,type=right": {
+      "model": "cfm:block/gen/modern_couch_right_2866963c51dc",
+      "y": 270
+    },
+    "colour=15,facing=west,type=none": {
+      "model": "cfm:block/gen/modern_couch_both_483396b0633a",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "variants": {
+    "colour=0,facing=north": {
+      "model": "cfm:block/gen/door_mat_589ed03e2e1c",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=1,facing=north": {
+      "model": "cfm:block/gen/door_mat_df28a85306e0",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=2,facing=north": {
+      "model": "cfm:block/gen/door_mat_1e7adc868d6c",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=3,facing=north": {
+      "model": "cfm:block/gen/door_mat_6fad562fa56a",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=4,facing=north": {
+      "model": "cfm:block/gen/door_mat_260de1c90c54",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=5,facing=north": {
+      "model": "cfm:block/gen/door_mat_00aa0b14915b",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=6,facing=north": {
+      "model": "cfm:block/gen/door_mat_847304b16b40",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=7,facing=north": {
+      "model": "cfm:block/gen/door_mat_b4e11e861625",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=8,facing=north": {
+      "model": "cfm:block/gen/door_mat_dd32a2d3cafc",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=9,facing=north": {
+      "model": "cfm:block/gen/door_mat_cd04baa88032",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=10,facing=north": {
+      "model": "cfm:block/gen/door_mat_74f38f41ca27",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=11,facing=north": {
+      "model": "cfm:block/gen/door_mat_8d0e6a611292",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=12,facing=north": {
+      "model": "cfm:block/gen/door_mat_dca6ddee675a",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=13,facing=north": {
+      "model": "cfm:block/gen/door_mat_516185452288",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=14,facing=north": {
+      "model": "cfm:block/gen/door_mat_943f9df7775c",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=15,facing=north": {
+      "model": "cfm:block/gen/door_mat_6b5539517738",
+      "y": 0,
+      "uvlock": true
+    },
+    "colour=0,facing=east": {
+      "model": "cfm:block/gen/door_mat_589ed03e2e1c",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=1,facing=east": {
+      "model": "cfm:block/gen/door_mat_df28a85306e0",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=2,facing=east": {
+      "model": "cfm:block/gen/door_mat_1e7adc868d6c",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=3,facing=east": {
+      "model": "cfm:block/gen/door_mat_6fad562fa56a",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=4,facing=east": {
+      "model": "cfm:block/gen/door_mat_260de1c90c54",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=5,facing=east": {
+      "model": "cfm:block/gen/door_mat_00aa0b14915b",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=6,facing=east": {
+      "model": "cfm:block/gen/door_mat_847304b16b40",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=7,facing=east": {
+      "model": "cfm:block/gen/door_mat_b4e11e861625",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=8,facing=east": {
+      "model": "cfm:block/gen/door_mat_dd32a2d3cafc",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=9,facing=east": {
+      "model": "cfm:block/gen/door_mat_cd04baa88032",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=10,facing=east": {
+      "model": "cfm:block/gen/door_mat_74f38f41ca27",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=11,facing=east": {
+      "model": "cfm:block/gen/door_mat_8d0e6a611292",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=12,facing=east": {
+      "model": "cfm:block/gen/door_mat_dca6ddee675a",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=13,facing=east": {
+      "model": "cfm:block/gen/door_mat_516185452288",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=14,facing=east": {
+      "model": "cfm:block/gen/door_mat_943f9df7775c",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=15,facing=east": {
+      "model": "cfm:block/gen/door_mat_6b5539517738",
+      "y": 90,
+      "uvlock": true
+    },
+    "colour=0,facing=south": {
+      "model": "cfm:block/gen/door_mat_589ed03e2e1c",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=1,facing=south": {
+      "model": "cfm:block/gen/door_mat_df28a85306e0",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=2,facing=south": {
+      "model": "cfm:block/gen/door_mat_1e7adc868d6c",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=3,facing=south": {
+      "model": "cfm:block/gen/door_mat_6fad562fa56a",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=4,facing=south": {
+      "model": "cfm:block/gen/door_mat_260de1c90c54",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=5,facing=south": {
+      "model": "cfm:block/gen/door_mat_00aa0b14915b",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=6,facing=south": {
+      "model": "cfm:block/gen/door_mat_847304b16b40",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=7,facing=south": {
+      "model": "cfm:block/gen/door_mat_b4e11e861625",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=8,facing=south": {
+      "model": "cfm:block/gen/door_mat_dd32a2d3cafc",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=9,facing=south": {
+      "model": "cfm:block/gen/door_mat_cd04baa88032",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=10,facing=south": {
+      "model": "cfm:block/gen/door_mat_74f38f41ca27",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=11,facing=south": {
+      "model": "cfm:block/gen/door_mat_8d0e6a611292",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=12,facing=south": {
+      "model": "cfm:block/gen/door_mat_dca6ddee675a",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=13,facing=south": {
+      "model": "cfm:block/gen/door_mat_516185452288",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=14,facing=south": {
+      "model": "cfm:block/gen/door_mat_943f9df7775c",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=15,facing=south": {
+      "model": "cfm:block/gen/door_mat_6b5539517738",
+      "y": 180,
+      "uvlock": true
+    },
+    "colour=0,facing=west": {
+      "model": "cfm:block/gen/door_mat_589ed03e2e1c",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=1,facing=west": {
+      "model": "cfm:block/gen/door_mat_df28a85306e0",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=2,facing=west": {
+      "model": "cfm:block/gen/door_mat_1e7adc868d6c",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=3,facing=west": {
+      "model": "cfm:block/gen/door_mat_6fad562fa56a",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=4,facing=west": {
+      "model": "cfm:block/gen/door_mat_260de1c90c54",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=5,facing=west": {
+      "model": "cfm:block/gen/door_mat_00aa0b14915b",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=6,facing=west": {
+      "model": "cfm:block/gen/door_mat_847304b16b40",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=7,facing=west": {
+      "model": "cfm:block/gen/door_mat_b4e11e861625",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=8,facing=west": {
+      "model": "cfm:block/gen/door_mat_dd32a2d3cafc",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=9,facing=west": {
+      "model": "cfm:block/gen/door_mat_cd04baa88032",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=10,facing=west": {
+      "model": "cfm:block/gen/door_mat_74f38f41ca27",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=11,facing=west": {
+      "model": "cfm:block/gen/door_mat_8d0e6a611292",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=12,facing=west": {
+      "model": "cfm:block/gen/door_mat_dca6ddee675a",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=13,facing=west": {
+      "model": "cfm:block/gen/door_mat_516185452288",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=14,facing=west": {
+      "model": "cfm:block/gen/door_mat_943f9df7775c",
+      "y": 270,
+      "uvlock": true
+    },
+    "colour=15,facing=west": {
+      "model": "cfm:block/gen/door_mat_6b5539517738",
+      "y": 270,
+      "uvlock": true
+    }
+  }
+}

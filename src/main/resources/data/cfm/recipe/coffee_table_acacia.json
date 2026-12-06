@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "* *"
+  ],
+  "key": {
+    "*": "minecraft:acacia_planks"
+  },
+  "result": {
+    "id": "cfm:coffee_table_acacia",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:oak_fence",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "cfm:white_fence",
+    "count": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  M",
+    " I ",
+    "I  "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "M": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "cfm:item_spatula",
+    "count": 1
+  }
+}

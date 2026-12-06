@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "PCP",
+    "P P"
+  ],
+  "key": {
+    "L": "minecraft:spruce_log",
+    "P": "minecraft:spruce_planks",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "cfm:desk_cabinet_spruce",
+    "count": 1
+  }
+}

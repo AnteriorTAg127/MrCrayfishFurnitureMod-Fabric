@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "*#*",
+    "*@*"
+  ],
+  "key": {
+    "@": "minecraft:furnace",
+    "#": "minecraft:chest",
+    "*": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "cfm:freezer",
+    "count": 1
+  }
+}

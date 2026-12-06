@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "L": "minecraft:jungle_log",
+    "P": "minecraft:jungle_planks"
+  },
+  "result": {
+    "id": "cfm:desk_jungle",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/dishwasher_745734c9be50",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/dishwasher_745734c9be50"
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/dishwasher_745734c9be50",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/dishwasher_745734c9be50",
+      "y": 180
+    }
+  }
+}

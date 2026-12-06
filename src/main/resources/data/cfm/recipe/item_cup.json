@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "G G",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane"
+  },
+  "result": {
+    "id": "cfm:item_cup",
+    "count": 1
+  }
+}

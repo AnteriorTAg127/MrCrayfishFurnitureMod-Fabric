@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DOD",
+    "O O",
+    "DOD"
+  ],
+  "key": {
+    "D": "minecraft:jungle_log",
+    "O": "minecraft:jungle_planks"
+  },
+  "result": {
+    "id": "cfm:crate_jungle",
+    "count": 1
+  }
+}

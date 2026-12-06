@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WMW",
+    "SWS",
+    "S S"
+  ],
+  "key": {
+    "S": "minecraft:stone",
+    "W": "minecraft:blue_wool",
+    "M": "minecraft:string"
+  },
+  "result": {
+    "id": "cfm:trampoline",
+    "count": 1
+  }
+}

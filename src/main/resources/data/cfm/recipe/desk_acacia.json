@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "L": "minecraft:acacia_log",
+    "P": "minecraft:acacia_planks"
+  },
+  "result": {
+    "id": "cfm:desk_acacia",
+    "count": 1
+  }
+}

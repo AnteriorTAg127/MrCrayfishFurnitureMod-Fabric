@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:cyan_wool",
+    "minecraft:rabbit_foot"
+  ],
+  "result": {
+    "id": "cfm:inflatable_castle",
+    "count": 16
+  }
+}

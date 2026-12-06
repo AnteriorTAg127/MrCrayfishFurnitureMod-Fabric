@@ -1,0 +1,74 @@
+{
+  "variants": {
+    "back=false,forward=true,left=false,right=true": {
+      "model": "cfm:block/gen/table_leg_corner_e1b865a830d9",
+      "y": 270,
+      "uvlock": true
+    },
+    "back=false,forward=true,left=true,right=false": {
+      "model": "cfm:block/gen/table_leg_corner_e1b865a830d9",
+      "y": 180,
+      "uvlock": true
+    },
+    "back=true,forward=false,left=false,right=true": {
+      "model": "cfm:block/gen/table_leg_corner_e1b865a830d9",
+      "uvlock": true
+    },
+    "back=true,forward=false,left=true,right=false": {
+      "model": "cfm:block/gen/table_leg_corner_e1b865a830d9",
+      "y": 90,
+      "uvlock": true
+    },
+    "back=false,forward=true,left=false,right=false": {
+      "model": "cfm:block/gen/table_leg_end_25586bb0892c",
+      "y": 270,
+      "uvlock": true
+    },
+    "back=false,forward=false,left=false,right=true": {
+      "model": "cfm:block/gen/table_leg_end_25586bb0892c",
+      "uvlock": true
+    },
+    "back=false,forward=false,left=true,right=false": {
+      "model": "cfm:block/gen/table_leg_end_25586bb0892c",
+      "y": 180,
+      "uvlock": true
+    },
+    "back=true,forward=false,left=false,right=false": {
+      "model": "cfm:block/gen/table_leg_end_25586bb0892c",
+      "y": 90,
+      "uvlock": true
+    },
+    "back=false,forward=false,left=false,right=false": {
+      "model": "cfm:block/gen/table_leg_center_e4c584df8208",
+      "uvlock": true
+    },
+    "back=true,forward=true,left=false,right=false": {
+      "model": "cfm:block/gen/table_leg_none_de91416ee074",
+      "uvlock": true
+    },
+    "back=true,forward=true,left=true,right=false": {
+      "model": "cfm:block/gen/table_leg_none_de91416ee074",
+      "uvlock": true
+    },
+    "back=true,forward=true,left=false,right=true": {
+      "model": "cfm:block/gen/table_leg_none_de91416ee074",
+      "uvlock": true
+    },
+    "back=false,forward=false,left=true,right=true": {
+      "model": "cfm:block/gen/table_leg_none_de91416ee074",
+      "uvlock": true
+    },
+    "back=false,forward=true,left=true,right=true": {
+      "model": "cfm:block/gen/table_leg_none_de91416ee074",
+      "uvlock": true
+    },
+    "back=true,forward=false,left=true,right=true": {
+      "model": "cfm:block/gen/table_leg_none_de91416ee074",
+      "uvlock": true
+    },
+    "back=true,forward=true,left=true,right=true": {
+      "model": "cfm:block/gen/table_leg_none_de91416ee074",
+      "uvlock": true
+    }
+  }
+}

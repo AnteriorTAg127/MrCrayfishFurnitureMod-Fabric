@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,left=true": {
+      "model": "cfm:block/gen/blinds_closed_stringless_c67bd22ff211",
+      "y": 270
+    },
+    "facing=north,left=false": {
+      "model": "cfm:block/gen/blinds_closed_47c5e5ed3250",
+      "y": 270
+    },
+    "facing=east,left=true": {
+      "model": "cfm:block/gen/blinds_closed_stringless_c67bd22ff211"
+    },
+    "facing=east,left=false": {
+      "model": "cfm:block/gen/blinds_closed_47c5e5ed3250"
+    },
+    "facing=south,left=true": {
+      "model": "cfm:block/gen/blinds_closed_stringless_c67bd22ff211",
+      "y": 90
+    },
+    "facing=south,left=false": {
+      "model": "cfm:block/gen/blinds_closed_47c5e5ed3250",
+      "y": 90
+    },
+    "facing=west,left=true": {
+      "model": "cfm:block/gen/blinds_closed_stringless_c67bd22ff211",
+      "y": 180
+    },
+    "facing=west,left=false": {
+      "model": "cfm:block/gen/blinds_closed_47c5e5ed3250",
+      "y": 180
+    }
+  }
+}

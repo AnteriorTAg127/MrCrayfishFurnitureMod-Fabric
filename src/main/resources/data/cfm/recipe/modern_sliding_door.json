@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "GG",
+    "CC"
+  ],
+  "key": {
+    "C": "minecraft:white_concrete",
+    "G": "minecraft:glass_pane"
+  },
+  "result": {
+    "id": "cfm:modern_sliding_door",
+    "count": 1
+  }
+}

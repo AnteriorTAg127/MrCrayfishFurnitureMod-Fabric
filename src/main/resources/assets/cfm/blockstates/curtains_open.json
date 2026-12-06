@@ -1,0 +1,2308 @@
+{
+  "variants": {
+    "colour=0,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_654af1fdf395",
+      "y": 270
+    },
+    "colour=0,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_37e1bb176780",
+      "y": 270
+    },
+    "colour=0,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_f77ebdd697e4",
+      "y": 270
+    },
+    "colour=0,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_5d7f6c885f8e",
+      "y": 270
+    },
+    "colour=0,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_7741fb9dfade",
+      "y": 270
+    },
+    "colour=0,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_c92ca98ff476",
+      "y": 270
+    },
+    "colour=0,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_873eb5e108eb",
+      "y": 270
+    },
+    "colour=0,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_0464cb81b70f",
+      "y": 270
+    },
+    "colour=0,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=1,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_f5f44500a883",
+      "y": 270
+    },
+    "colour=1,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_c5345ad91c8a",
+      "y": 270
+    },
+    "colour=1,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_d472f8e5af88",
+      "y": 270
+    },
+    "colour=1,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_d2bed208cb94",
+      "y": 270
+    },
+    "colour=1,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_bd8483083efc",
+      "y": 270
+    },
+    "colour=1,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_01a03b872b6a",
+      "y": 270
+    },
+    "colour=1,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_dc3ae3e36cba",
+      "y": 270
+    },
+    "colour=1,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_9ec57e3cdd28",
+      "y": 270
+    },
+    "colour=1,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=2,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_bc8c1c12a286",
+      "y": 270
+    },
+    "colour=2,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_ce326769ab98",
+      "y": 270
+    },
+    "colour=2,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_8b1101f4681c",
+      "y": 270
+    },
+    "colour=2,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_e11ab20ea53a",
+      "y": 270
+    },
+    "colour=2,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_f98a0ad2277a",
+      "y": 270
+    },
+    "colour=2,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_f481c9e646c6",
+      "y": 270
+    },
+    "colour=2,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_cf77963f2f66",
+      "y": 270
+    },
+    "colour=2,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_492a8025080d",
+      "y": 270
+    },
+    "colour=2,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=3,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_bfdf01b2e60d",
+      "y": 270
+    },
+    "colour=3,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_8eec56a6d06f",
+      "y": 270
+    },
+    "colour=3,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b3c6538ce0c8",
+      "y": 270
+    },
+    "colour=3,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_d6b182a06442",
+      "y": 270
+    },
+    "colour=3,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_0b5106217cf4",
+      "y": 270
+    },
+    "colour=3,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_44de98b07a1a",
+      "y": 270
+    },
+    "colour=3,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_d9b31b92ba1c",
+      "y": 270
+    },
+    "colour=3,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_0607e9da6074",
+      "y": 270
+    },
+    "colour=3,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=4,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_787dbd074205",
+      "y": 270
+    },
+    "colour=4,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_a6a0f5fcb89d",
+      "y": 270
+    },
+    "colour=4,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_59711955dfbb",
+      "y": 270
+    },
+    "colour=4,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_09e8b5a4422d",
+      "y": 270
+    },
+    "colour=4,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_cd781ed7e142",
+      "y": 270
+    },
+    "colour=4,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_b56ccefb5aeb",
+      "y": 270
+    },
+    "colour=4,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_54d757f5edfe",
+      "y": 270
+    },
+    "colour=4,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_1191ff001e09",
+      "y": 270
+    },
+    "colour=4,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=5,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_cd48cf427242",
+      "y": 270
+    },
+    "colour=5,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_c34a41c613a1",
+      "y": 270
+    },
+    "colour=5,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_a4d6b9d25d8e",
+      "y": 270
+    },
+    "colour=5,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_e872de0c8a6b",
+      "y": 270
+    },
+    "colour=5,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_64acbeb65a6e",
+      "y": 270
+    },
+    "colour=5,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_72d55a7c15b2",
+      "y": 270
+    },
+    "colour=5,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_e530100223fb",
+      "y": 270
+    },
+    "colour=5,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_f625db9eb21c",
+      "y": 270
+    },
+    "colour=5,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=6,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_e269076591c1",
+      "y": 270
+    },
+    "colour=6,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_d32b5145f0ce",
+      "y": 270
+    },
+    "colour=6,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_2ce5111b2161",
+      "y": 270
+    },
+    "colour=6,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_227cc5a7655e",
+      "y": 270
+    },
+    "colour=6,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_35736688aafd",
+      "y": 270
+    },
+    "colour=6,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_5432ecd7810d",
+      "y": 270
+    },
+    "colour=6,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_84cfd69eb4f5",
+      "y": 270
+    },
+    "colour=6,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_662f2aab0498",
+      "y": 270
+    },
+    "colour=6,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=7,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_bd8eb92eafe4",
+      "y": 270
+    },
+    "colour=7,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_d2b907d8c7f9",
+      "y": 270
+    },
+    "colour=7,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_43a4e4634423",
+      "y": 270
+    },
+    "colour=7,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_ee40c97e3e88",
+      "y": 270
+    },
+    "colour=7,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_9415d1e6d235",
+      "y": 270
+    },
+    "colour=7,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_d51ab258914a",
+      "y": 270
+    },
+    "colour=7,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_552939dad4a7",
+      "y": 270
+    },
+    "colour=7,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_d6c80c52330a",
+      "y": 270
+    },
+    "colour=7,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=8,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_f343d24c0e44",
+      "y": 270
+    },
+    "colour=8,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_15a8bbbd5eb2",
+      "y": 270
+    },
+    "colour=8,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b7ab7c566e52",
+      "y": 270
+    },
+    "colour=8,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_3d42015d4c54",
+      "y": 270
+    },
+    "colour=8,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_0234af5b4bed",
+      "y": 270
+    },
+    "colour=8,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_fd6fe1897979",
+      "y": 270
+    },
+    "colour=8,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_339d60f5fd28",
+      "y": 270
+    },
+    "colour=8,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_207b68d2a293",
+      "y": 270
+    },
+    "colour=8,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=9,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_ceb3c10f54db",
+      "y": 270
+    },
+    "colour=9,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_facacb680dd4",
+      "y": 270
+    },
+    "colour=9,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_3d752301f0cf",
+      "y": 270
+    },
+    "colour=9,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_73124524f730",
+      "y": 270
+    },
+    "colour=9,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_b0afb3f34b20",
+      "y": 270
+    },
+    "colour=9,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_a4f74f3c0794",
+      "y": 270
+    },
+    "colour=9,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_ef38e8b5535a",
+      "y": 270
+    },
+    "colour=9,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_3ebadb39e714",
+      "y": 270
+    },
+    "colour=9,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=10,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_1e695d8e72b8",
+      "y": 270
+    },
+    "colour=10,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_83e8fed695e5",
+      "y": 270
+    },
+    "colour=10,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b0582a0a66c4",
+      "y": 270
+    },
+    "colour=10,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_fb33db98a38c",
+      "y": 270
+    },
+    "colour=10,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_d8157af50aba",
+      "y": 270
+    },
+    "colour=10,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_eadd8face9f4",
+      "y": 270
+    },
+    "colour=10,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_b1694cd5b0a2",
+      "y": 270
+    },
+    "colour=10,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_e8b631bd9b4b",
+      "y": 270
+    },
+    "colour=10,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=11,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_ebd9c9be8c32",
+      "y": 270
+    },
+    "colour=11,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_633074079c5b",
+      "y": 270
+    },
+    "colour=11,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_8eb303cc39be",
+      "y": 270
+    },
+    "colour=11,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_a7cde46eb7b5",
+      "y": 270
+    },
+    "colour=11,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_a9f07cf3fb88",
+      "y": 270
+    },
+    "colour=11,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_103ba239eb85",
+      "y": 270
+    },
+    "colour=11,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_1cce1e5acfb5",
+      "y": 270
+    },
+    "colour=11,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_67b8833f63a4",
+      "y": 270
+    },
+    "colour=11,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=12,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_dd547dde0c92",
+      "y": 270
+    },
+    "colour=12,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_f1889fd31b6b",
+      "y": 270
+    },
+    "colour=12,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_4f296c9f2742",
+      "y": 270
+    },
+    "colour=12,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_edc92e269723",
+      "y": 270
+    },
+    "colour=12,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_3052e627b6c0",
+      "y": 270
+    },
+    "colour=12,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_e68b1dfe9bcf",
+      "y": 270
+    },
+    "colour=12,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_51a8da76c932",
+      "y": 270
+    },
+    "colour=12,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_33255c81a202",
+      "y": 270
+    },
+    "colour=12,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=13,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_013d1c2854fd",
+      "y": 270
+    },
+    "colour=13,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_ce8441b8e95d",
+      "y": 270
+    },
+    "colour=13,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_132be4fc3d55",
+      "y": 270
+    },
+    "colour=13,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_4fe21af0a0a2",
+      "y": 270
+    },
+    "colour=13,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_ff1c69eb2a47",
+      "y": 270
+    },
+    "colour=13,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_f86c1781205c",
+      "y": 270
+    },
+    "colour=13,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_c9a941b8c76a",
+      "y": 270
+    },
+    "colour=13,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_a4fe7979cf01",
+      "y": 270
+    },
+    "colour=13,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=14,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_2df30326128d",
+      "y": 270
+    },
+    "colour=14,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_a2d00041fa18",
+      "y": 270
+    },
+    "colour=14,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_a5bbf893c229",
+      "y": 270
+    },
+    "colour=14,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_a10f3a5c66c4",
+      "y": 270
+    },
+    "colour=14,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_748d7e3cd751",
+      "y": 270
+    },
+    "colour=14,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_bbad89126375",
+      "y": 270
+    },
+    "colour=14,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_ef4e9437db00",
+      "y": 270
+    },
+    "colour=14,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_2a24efea90a5",
+      "y": 270
+    },
+    "colour=14,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=15,facing=north,type=default": {
+      "model": "cfm:block/gen/curtains_open_9960fdaa1431",
+      "y": 270
+    },
+    "colour=15,facing=north,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_9d1359fc667d",
+      "y": 270
+    },
+    "colour=15,facing=north,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_83c2441fc306",
+      "y": 270
+    },
+    "colour=15,facing=north,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_dfd79c22eb24",
+      "y": 270
+    },
+    "colour=15,facing=north,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_63e20dea12d9",
+      "y": 270
+    },
+    "colour=15,facing=north,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_218858e141b7",
+      "y": 270
+    },
+    "colour=15,facing=north,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_e91cba142591",
+      "y": 270
+    },
+    "colour=15,facing=north,type=both": {
+      "model": "cfm:block/gen/curtains_both_af3fbec2c2b8",
+      "y": 270
+    },
+    "colour=15,facing=north,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 270
+    },
+    "colour=0,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_654af1fdf395",
+      "y": 0
+    },
+    "colour=0,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_37e1bb176780",
+      "y": 0
+    },
+    "colour=0,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_f77ebdd697e4",
+      "y": 0
+    },
+    "colour=0,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_5d7f6c885f8e",
+      "y": 0
+    },
+    "colour=0,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_7741fb9dfade",
+      "y": 0
+    },
+    "colour=0,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_c92ca98ff476",
+      "y": 0
+    },
+    "colour=0,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_873eb5e108eb",
+      "y": 0
+    },
+    "colour=0,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_0464cb81b70f",
+      "y": 0
+    },
+    "colour=0,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=1,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_f5f44500a883",
+      "y": 0
+    },
+    "colour=1,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_c5345ad91c8a",
+      "y": 0
+    },
+    "colour=1,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_d472f8e5af88",
+      "y": 0
+    },
+    "colour=1,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_d2bed208cb94",
+      "y": 0
+    },
+    "colour=1,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_bd8483083efc",
+      "y": 0
+    },
+    "colour=1,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_01a03b872b6a",
+      "y": 0
+    },
+    "colour=1,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_dc3ae3e36cba",
+      "y": 0
+    },
+    "colour=1,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_9ec57e3cdd28",
+      "y": 0
+    },
+    "colour=1,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=2,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_bc8c1c12a286",
+      "y": 0
+    },
+    "colour=2,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_ce326769ab98",
+      "y": 0
+    },
+    "colour=2,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_8b1101f4681c",
+      "y": 0
+    },
+    "colour=2,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_e11ab20ea53a",
+      "y": 0
+    },
+    "colour=2,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_f98a0ad2277a",
+      "y": 0
+    },
+    "colour=2,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_f481c9e646c6",
+      "y": 0
+    },
+    "colour=2,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_cf77963f2f66",
+      "y": 0
+    },
+    "colour=2,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_492a8025080d",
+      "y": 0
+    },
+    "colour=2,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=3,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_bfdf01b2e60d",
+      "y": 0
+    },
+    "colour=3,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_8eec56a6d06f",
+      "y": 0
+    },
+    "colour=3,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b3c6538ce0c8",
+      "y": 0
+    },
+    "colour=3,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_d6b182a06442",
+      "y": 0
+    },
+    "colour=3,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_0b5106217cf4",
+      "y": 0
+    },
+    "colour=3,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_44de98b07a1a",
+      "y": 0
+    },
+    "colour=3,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_d9b31b92ba1c",
+      "y": 0
+    },
+    "colour=3,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_0607e9da6074",
+      "y": 0
+    },
+    "colour=3,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=4,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_787dbd074205",
+      "y": 0
+    },
+    "colour=4,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_a6a0f5fcb89d",
+      "y": 0
+    },
+    "colour=4,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_59711955dfbb",
+      "y": 0
+    },
+    "colour=4,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_09e8b5a4422d",
+      "y": 0
+    },
+    "colour=4,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_cd781ed7e142",
+      "y": 0
+    },
+    "colour=4,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_b56ccefb5aeb",
+      "y": 0
+    },
+    "colour=4,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_54d757f5edfe",
+      "y": 0
+    },
+    "colour=4,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_1191ff001e09",
+      "y": 0
+    },
+    "colour=4,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=5,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_cd48cf427242",
+      "y": 0
+    },
+    "colour=5,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_c34a41c613a1",
+      "y": 0
+    },
+    "colour=5,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_a4d6b9d25d8e",
+      "y": 0
+    },
+    "colour=5,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_e872de0c8a6b",
+      "y": 0
+    },
+    "colour=5,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_64acbeb65a6e",
+      "y": 0
+    },
+    "colour=5,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_72d55a7c15b2",
+      "y": 0
+    },
+    "colour=5,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_e530100223fb",
+      "y": 0
+    },
+    "colour=5,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_f625db9eb21c",
+      "y": 0
+    },
+    "colour=5,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=6,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_e269076591c1",
+      "y": 0
+    },
+    "colour=6,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_d32b5145f0ce",
+      "y": 0
+    },
+    "colour=6,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_2ce5111b2161",
+      "y": 0
+    },
+    "colour=6,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_227cc5a7655e",
+      "y": 0
+    },
+    "colour=6,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_35736688aafd",
+      "y": 0
+    },
+    "colour=6,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_5432ecd7810d",
+      "y": 0
+    },
+    "colour=6,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_84cfd69eb4f5",
+      "y": 0
+    },
+    "colour=6,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_662f2aab0498",
+      "y": 0
+    },
+    "colour=6,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=7,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_bd8eb92eafe4",
+      "y": 0
+    },
+    "colour=7,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_d2b907d8c7f9",
+      "y": 0
+    },
+    "colour=7,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_43a4e4634423",
+      "y": 0
+    },
+    "colour=7,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_ee40c97e3e88",
+      "y": 0
+    },
+    "colour=7,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_9415d1e6d235",
+      "y": 0
+    },
+    "colour=7,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_d51ab258914a",
+      "y": 0
+    },
+    "colour=7,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_552939dad4a7",
+      "y": 0
+    },
+    "colour=7,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_d6c80c52330a",
+      "y": 0
+    },
+    "colour=7,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=8,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_f343d24c0e44",
+      "y": 0
+    },
+    "colour=8,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_15a8bbbd5eb2",
+      "y": 0
+    },
+    "colour=8,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b7ab7c566e52",
+      "y": 0
+    },
+    "colour=8,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_3d42015d4c54",
+      "y": 0
+    },
+    "colour=8,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_0234af5b4bed",
+      "y": 0
+    },
+    "colour=8,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_fd6fe1897979",
+      "y": 0
+    },
+    "colour=8,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_339d60f5fd28",
+      "y": 0
+    },
+    "colour=8,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_207b68d2a293",
+      "y": 0
+    },
+    "colour=8,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=9,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_ceb3c10f54db",
+      "y": 0
+    },
+    "colour=9,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_facacb680dd4",
+      "y": 0
+    },
+    "colour=9,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_3d752301f0cf",
+      "y": 0
+    },
+    "colour=9,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_73124524f730",
+      "y": 0
+    },
+    "colour=9,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_b0afb3f34b20",
+      "y": 0
+    },
+    "colour=9,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_a4f74f3c0794",
+      "y": 0
+    },
+    "colour=9,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_ef38e8b5535a",
+      "y": 0
+    },
+    "colour=9,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_3ebadb39e714",
+      "y": 0
+    },
+    "colour=9,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=10,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_1e695d8e72b8",
+      "y": 0
+    },
+    "colour=10,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_83e8fed695e5",
+      "y": 0
+    },
+    "colour=10,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b0582a0a66c4",
+      "y": 0
+    },
+    "colour=10,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_fb33db98a38c",
+      "y": 0
+    },
+    "colour=10,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_d8157af50aba",
+      "y": 0
+    },
+    "colour=10,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_eadd8face9f4",
+      "y": 0
+    },
+    "colour=10,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_b1694cd5b0a2",
+      "y": 0
+    },
+    "colour=10,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_e8b631bd9b4b",
+      "y": 0
+    },
+    "colour=10,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=11,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_ebd9c9be8c32",
+      "y": 0
+    },
+    "colour=11,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_633074079c5b",
+      "y": 0
+    },
+    "colour=11,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_8eb303cc39be",
+      "y": 0
+    },
+    "colour=11,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_a7cde46eb7b5",
+      "y": 0
+    },
+    "colour=11,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_a9f07cf3fb88",
+      "y": 0
+    },
+    "colour=11,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_103ba239eb85",
+      "y": 0
+    },
+    "colour=11,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_1cce1e5acfb5",
+      "y": 0
+    },
+    "colour=11,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_67b8833f63a4",
+      "y": 0
+    },
+    "colour=11,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=12,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_dd547dde0c92",
+      "y": 0
+    },
+    "colour=12,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_f1889fd31b6b",
+      "y": 0
+    },
+    "colour=12,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_4f296c9f2742",
+      "y": 0
+    },
+    "colour=12,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_edc92e269723",
+      "y": 0
+    },
+    "colour=12,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_3052e627b6c0",
+      "y": 0
+    },
+    "colour=12,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_e68b1dfe9bcf",
+      "y": 0
+    },
+    "colour=12,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_51a8da76c932",
+      "y": 0
+    },
+    "colour=12,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_33255c81a202",
+      "y": 0
+    },
+    "colour=12,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=13,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_013d1c2854fd",
+      "y": 0
+    },
+    "colour=13,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_ce8441b8e95d",
+      "y": 0
+    },
+    "colour=13,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_132be4fc3d55",
+      "y": 0
+    },
+    "colour=13,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_4fe21af0a0a2",
+      "y": 0
+    },
+    "colour=13,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_ff1c69eb2a47",
+      "y": 0
+    },
+    "colour=13,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_f86c1781205c",
+      "y": 0
+    },
+    "colour=13,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_c9a941b8c76a",
+      "y": 0
+    },
+    "colour=13,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_a4fe7979cf01",
+      "y": 0
+    },
+    "colour=13,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=14,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_2df30326128d",
+      "y": 0
+    },
+    "colour=14,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_a2d00041fa18",
+      "y": 0
+    },
+    "colour=14,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_a5bbf893c229",
+      "y": 0
+    },
+    "colour=14,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_a10f3a5c66c4",
+      "y": 0
+    },
+    "colour=14,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_748d7e3cd751",
+      "y": 0
+    },
+    "colour=14,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_bbad89126375",
+      "y": 0
+    },
+    "colour=14,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_ef4e9437db00",
+      "y": 0
+    },
+    "colour=14,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_2a24efea90a5",
+      "y": 0
+    },
+    "colour=14,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=15,facing=east,type=default": {
+      "model": "cfm:block/gen/curtains_open_9960fdaa1431",
+      "y": 0
+    },
+    "colour=15,facing=east,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_9d1359fc667d",
+      "y": 0
+    },
+    "colour=15,facing=east,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_83c2441fc306",
+      "y": 0
+    },
+    "colour=15,facing=east,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_dfd79c22eb24",
+      "y": 0
+    },
+    "colour=15,facing=east,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_63e20dea12d9",
+      "y": 0
+    },
+    "colour=15,facing=east,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_218858e141b7",
+      "y": 0
+    },
+    "colour=15,facing=east,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_e91cba142591",
+      "y": 0
+    },
+    "colour=15,facing=east,type=both": {
+      "model": "cfm:block/gen/curtains_both_af3fbec2c2b8",
+      "y": 0
+    },
+    "colour=15,facing=east,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 0
+    },
+    "colour=0,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_654af1fdf395",
+      "y": 90
+    },
+    "colour=0,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_37e1bb176780",
+      "y": 90
+    },
+    "colour=0,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_f77ebdd697e4",
+      "y": 90
+    },
+    "colour=0,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_5d7f6c885f8e",
+      "y": 90
+    },
+    "colour=0,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_7741fb9dfade",
+      "y": 90
+    },
+    "colour=0,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_c92ca98ff476",
+      "y": 90
+    },
+    "colour=0,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_873eb5e108eb",
+      "y": 90
+    },
+    "colour=0,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_0464cb81b70f",
+      "y": 90
+    },
+    "colour=0,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=1,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_f5f44500a883",
+      "y": 90
+    },
+    "colour=1,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_c5345ad91c8a",
+      "y": 90
+    },
+    "colour=1,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_d472f8e5af88",
+      "y": 90
+    },
+    "colour=1,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_d2bed208cb94",
+      "y": 90
+    },
+    "colour=1,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_bd8483083efc",
+      "y": 90
+    },
+    "colour=1,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_01a03b872b6a",
+      "y": 90
+    },
+    "colour=1,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_dc3ae3e36cba",
+      "y": 90
+    },
+    "colour=1,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_9ec57e3cdd28",
+      "y": 90
+    },
+    "colour=1,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=2,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_bc8c1c12a286",
+      "y": 90
+    },
+    "colour=2,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_ce326769ab98",
+      "y": 90
+    },
+    "colour=2,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_8b1101f4681c",
+      "y": 90
+    },
+    "colour=2,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_e11ab20ea53a",
+      "y": 90
+    },
+    "colour=2,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_f98a0ad2277a",
+      "y": 90
+    },
+    "colour=2,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_f481c9e646c6",
+      "y": 90
+    },
+    "colour=2,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_cf77963f2f66",
+      "y": 90
+    },
+    "colour=2,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_492a8025080d",
+      "y": 90
+    },
+    "colour=2,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=3,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_bfdf01b2e60d",
+      "y": 90
+    },
+    "colour=3,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_8eec56a6d06f",
+      "y": 90
+    },
+    "colour=3,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b3c6538ce0c8",
+      "y": 90
+    },
+    "colour=3,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_d6b182a06442",
+      "y": 90
+    },
+    "colour=3,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_0b5106217cf4",
+      "y": 90
+    },
+    "colour=3,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_44de98b07a1a",
+      "y": 90
+    },
+    "colour=3,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_d9b31b92ba1c",
+      "y": 90
+    },
+    "colour=3,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_0607e9da6074",
+      "y": 90
+    },
+    "colour=3,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=4,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_787dbd074205",
+      "y": 90
+    },
+    "colour=4,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_a6a0f5fcb89d",
+      "y": 90
+    },
+    "colour=4,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_59711955dfbb",
+      "y": 90
+    },
+    "colour=4,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_09e8b5a4422d",
+      "y": 90
+    },
+    "colour=4,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_cd781ed7e142",
+      "y": 90
+    },
+    "colour=4,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_b56ccefb5aeb",
+      "y": 90
+    },
+    "colour=4,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_54d757f5edfe",
+      "y": 90
+    },
+    "colour=4,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_1191ff001e09",
+      "y": 90
+    },
+    "colour=4,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=5,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_cd48cf427242",
+      "y": 90
+    },
+    "colour=5,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_c34a41c613a1",
+      "y": 90
+    },
+    "colour=5,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_a4d6b9d25d8e",
+      "y": 90
+    },
+    "colour=5,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_e872de0c8a6b",
+      "y": 90
+    },
+    "colour=5,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_64acbeb65a6e",
+      "y": 90
+    },
+    "colour=5,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_72d55a7c15b2",
+      "y": 90
+    },
+    "colour=5,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_e530100223fb",
+      "y": 90
+    },
+    "colour=5,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_f625db9eb21c",
+      "y": 90
+    },
+    "colour=5,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=6,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_e269076591c1",
+      "y": 90
+    },
+    "colour=6,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_d32b5145f0ce",
+      "y": 90
+    },
+    "colour=6,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_2ce5111b2161",
+      "y": 90
+    },
+    "colour=6,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_227cc5a7655e",
+      "y": 90
+    },
+    "colour=6,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_35736688aafd",
+      "y": 90
+    },
+    "colour=6,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_5432ecd7810d",
+      "y": 90
+    },
+    "colour=6,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_84cfd69eb4f5",
+      "y": 90
+    },
+    "colour=6,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_662f2aab0498",
+      "y": 90
+    },
+    "colour=6,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=7,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_bd8eb92eafe4",
+      "y": 90
+    },
+    "colour=7,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_d2b907d8c7f9",
+      "y": 90
+    },
+    "colour=7,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_43a4e4634423",
+      "y": 90
+    },
+    "colour=7,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_ee40c97e3e88",
+      "y": 90
+    },
+    "colour=7,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_9415d1e6d235",
+      "y": 90
+    },
+    "colour=7,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_d51ab258914a",
+      "y": 90
+    },
+    "colour=7,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_552939dad4a7",
+      "y": 90
+    },
+    "colour=7,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_d6c80c52330a",
+      "y": 90
+    },
+    "colour=7,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=8,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_f343d24c0e44",
+      "y": 90
+    },
+    "colour=8,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_15a8bbbd5eb2",
+      "y": 90
+    },
+    "colour=8,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b7ab7c566e52",
+      "y": 90
+    },
+    "colour=8,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_3d42015d4c54",
+      "y": 90
+    },
+    "colour=8,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_0234af5b4bed",
+      "y": 90
+    },
+    "colour=8,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_fd6fe1897979",
+      "y": 90
+    },
+    "colour=8,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_339d60f5fd28",
+      "y": 90
+    },
+    "colour=8,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_207b68d2a293",
+      "y": 90
+    },
+    "colour=8,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=9,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_ceb3c10f54db",
+      "y": 90
+    },
+    "colour=9,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_facacb680dd4",
+      "y": 90
+    },
+    "colour=9,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_3d752301f0cf",
+      "y": 90
+    },
+    "colour=9,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_73124524f730",
+      "y": 90
+    },
+    "colour=9,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_b0afb3f34b20",
+      "y": 90
+    },
+    "colour=9,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_a4f74f3c0794",
+      "y": 90
+    },
+    "colour=9,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_ef38e8b5535a",
+      "y": 90
+    },
+    "colour=9,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_3ebadb39e714",
+      "y": 90
+    },
+    "colour=9,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=10,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_1e695d8e72b8",
+      "y": 90
+    },
+    "colour=10,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_83e8fed695e5",
+      "y": 90
+    },
+    "colour=10,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b0582a0a66c4",
+      "y": 90
+    },
+    "colour=10,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_fb33db98a38c",
+      "y": 90
+    },
+    "colour=10,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_d8157af50aba",
+      "y": 90
+    },
+    "colour=10,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_eadd8face9f4",
+      "y": 90
+    },
+    "colour=10,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_b1694cd5b0a2",
+      "y": 90
+    },
+    "colour=10,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_e8b631bd9b4b",
+      "y": 90
+    },
+    "colour=10,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=11,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_ebd9c9be8c32",
+      "y": 90
+    },
+    "colour=11,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_633074079c5b",
+      "y": 90
+    },
+    "colour=11,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_8eb303cc39be",
+      "y": 90
+    },
+    "colour=11,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_a7cde46eb7b5",
+      "y": 90
+    },
+    "colour=11,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_a9f07cf3fb88",
+      "y": 90
+    },
+    "colour=11,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_103ba239eb85",
+      "y": 90
+    },
+    "colour=11,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_1cce1e5acfb5",
+      "y": 90
+    },
+    "colour=11,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_67b8833f63a4",
+      "y": 90
+    },
+    "colour=11,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=12,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_dd547dde0c92",
+      "y": 90
+    },
+    "colour=12,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_f1889fd31b6b",
+      "y": 90
+    },
+    "colour=12,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_4f296c9f2742",
+      "y": 90
+    },
+    "colour=12,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_edc92e269723",
+      "y": 90
+    },
+    "colour=12,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_3052e627b6c0",
+      "y": 90
+    },
+    "colour=12,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_e68b1dfe9bcf",
+      "y": 90
+    },
+    "colour=12,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_51a8da76c932",
+      "y": 90
+    },
+    "colour=12,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_33255c81a202",
+      "y": 90
+    },
+    "colour=12,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=13,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_013d1c2854fd",
+      "y": 90
+    },
+    "colour=13,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_ce8441b8e95d",
+      "y": 90
+    },
+    "colour=13,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_132be4fc3d55",
+      "y": 90
+    },
+    "colour=13,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_4fe21af0a0a2",
+      "y": 90
+    },
+    "colour=13,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_ff1c69eb2a47",
+      "y": 90
+    },
+    "colour=13,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_f86c1781205c",
+      "y": 90
+    },
+    "colour=13,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_c9a941b8c76a",
+      "y": 90
+    },
+    "colour=13,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_a4fe7979cf01",
+      "y": 90
+    },
+    "colour=13,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=14,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_2df30326128d",
+      "y": 90
+    },
+    "colour=14,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_a2d00041fa18",
+      "y": 90
+    },
+    "colour=14,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_a5bbf893c229",
+      "y": 90
+    },
+    "colour=14,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_a10f3a5c66c4",
+      "y": 90
+    },
+    "colour=14,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_748d7e3cd751",
+      "y": 90
+    },
+    "colour=14,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_bbad89126375",
+      "y": 90
+    },
+    "colour=14,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_ef4e9437db00",
+      "y": 90
+    },
+    "colour=14,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_2a24efea90a5",
+      "y": 90
+    },
+    "colour=14,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=15,facing=south,type=default": {
+      "model": "cfm:block/gen/curtains_open_9960fdaa1431",
+      "y": 90
+    },
+    "colour=15,facing=south,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_9d1359fc667d",
+      "y": 90
+    },
+    "colour=15,facing=south,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_83c2441fc306",
+      "y": 90
+    },
+    "colour=15,facing=south,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_dfd79c22eb24",
+      "y": 90
+    },
+    "colour=15,facing=south,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_63e20dea12d9",
+      "y": 90
+    },
+    "colour=15,facing=south,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_218858e141b7",
+      "y": 90
+    },
+    "colour=15,facing=south,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_e91cba142591",
+      "y": 90
+    },
+    "colour=15,facing=south,type=both": {
+      "model": "cfm:block/gen/curtains_both_af3fbec2c2b8",
+      "y": 90
+    },
+    "colour=15,facing=south,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 90
+    },
+    "colour=0,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_654af1fdf395",
+      "y": 180
+    },
+    "colour=0,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_37e1bb176780",
+      "y": 180
+    },
+    "colour=0,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_f77ebdd697e4",
+      "y": 180
+    },
+    "colour=0,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_5d7f6c885f8e",
+      "y": 180
+    },
+    "colour=0,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_7741fb9dfade",
+      "y": 180
+    },
+    "colour=0,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_c92ca98ff476",
+      "y": 180
+    },
+    "colour=0,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_873eb5e108eb",
+      "y": 180
+    },
+    "colour=0,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_0464cb81b70f",
+      "y": 180
+    },
+    "colour=0,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=1,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_f5f44500a883",
+      "y": 180
+    },
+    "colour=1,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_c5345ad91c8a",
+      "y": 180
+    },
+    "colour=1,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_d472f8e5af88",
+      "y": 180
+    },
+    "colour=1,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_d2bed208cb94",
+      "y": 180
+    },
+    "colour=1,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_bd8483083efc",
+      "y": 180
+    },
+    "colour=1,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_01a03b872b6a",
+      "y": 180
+    },
+    "colour=1,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_dc3ae3e36cba",
+      "y": 180
+    },
+    "colour=1,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_9ec57e3cdd28",
+      "y": 180
+    },
+    "colour=1,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=2,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_bc8c1c12a286",
+      "y": 180
+    },
+    "colour=2,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_ce326769ab98",
+      "y": 180
+    },
+    "colour=2,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_8b1101f4681c",
+      "y": 180
+    },
+    "colour=2,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_e11ab20ea53a",
+      "y": 180
+    },
+    "colour=2,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_f98a0ad2277a",
+      "y": 180
+    },
+    "colour=2,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_f481c9e646c6",
+      "y": 180
+    },
+    "colour=2,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_cf77963f2f66",
+      "y": 180
+    },
+    "colour=2,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_492a8025080d",
+      "y": 180
+    },
+    "colour=2,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=3,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_bfdf01b2e60d",
+      "y": 180
+    },
+    "colour=3,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_8eec56a6d06f",
+      "y": 180
+    },
+    "colour=3,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b3c6538ce0c8",
+      "y": 180
+    },
+    "colour=3,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_d6b182a06442",
+      "y": 180
+    },
+    "colour=3,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_0b5106217cf4",
+      "y": 180
+    },
+    "colour=3,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_44de98b07a1a",
+      "y": 180
+    },
+    "colour=3,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_d9b31b92ba1c",
+      "y": 180
+    },
+    "colour=3,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_0607e9da6074",
+      "y": 180
+    },
+    "colour=3,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=4,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_787dbd074205",
+      "y": 180
+    },
+    "colour=4,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_a6a0f5fcb89d",
+      "y": 180
+    },
+    "colour=4,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_59711955dfbb",
+      "y": 180
+    },
+    "colour=4,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_09e8b5a4422d",
+      "y": 180
+    },
+    "colour=4,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_cd781ed7e142",
+      "y": 180
+    },
+    "colour=4,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_b56ccefb5aeb",
+      "y": 180
+    },
+    "colour=4,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_54d757f5edfe",
+      "y": 180
+    },
+    "colour=4,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_1191ff001e09",
+      "y": 180
+    },
+    "colour=4,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=5,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_cd48cf427242",
+      "y": 180
+    },
+    "colour=5,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_c34a41c613a1",
+      "y": 180
+    },
+    "colour=5,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_a4d6b9d25d8e",
+      "y": 180
+    },
+    "colour=5,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_e872de0c8a6b",
+      "y": 180
+    },
+    "colour=5,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_64acbeb65a6e",
+      "y": 180
+    },
+    "colour=5,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_72d55a7c15b2",
+      "y": 180
+    },
+    "colour=5,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_e530100223fb",
+      "y": 180
+    },
+    "colour=5,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_f625db9eb21c",
+      "y": 180
+    },
+    "colour=5,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=6,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_e269076591c1",
+      "y": 180
+    },
+    "colour=6,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_d32b5145f0ce",
+      "y": 180
+    },
+    "colour=6,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_2ce5111b2161",
+      "y": 180
+    },
+    "colour=6,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_227cc5a7655e",
+      "y": 180
+    },
+    "colour=6,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_35736688aafd",
+      "y": 180
+    },
+    "colour=6,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_5432ecd7810d",
+      "y": 180
+    },
+    "colour=6,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_84cfd69eb4f5",
+      "y": 180
+    },
+    "colour=6,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_662f2aab0498",
+      "y": 180
+    },
+    "colour=6,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=7,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_bd8eb92eafe4",
+      "y": 180
+    },
+    "colour=7,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_d2b907d8c7f9",
+      "y": 180
+    },
+    "colour=7,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_43a4e4634423",
+      "y": 180
+    },
+    "colour=7,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_ee40c97e3e88",
+      "y": 180
+    },
+    "colour=7,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_9415d1e6d235",
+      "y": 180
+    },
+    "colour=7,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_d51ab258914a",
+      "y": 180
+    },
+    "colour=7,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_552939dad4a7",
+      "y": 180
+    },
+    "colour=7,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_d6c80c52330a",
+      "y": 180
+    },
+    "colour=7,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=8,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_f343d24c0e44",
+      "y": 180
+    },
+    "colour=8,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_15a8bbbd5eb2",
+      "y": 180
+    },
+    "colour=8,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b7ab7c566e52",
+      "y": 180
+    },
+    "colour=8,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_3d42015d4c54",
+      "y": 180
+    },
+    "colour=8,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_0234af5b4bed",
+      "y": 180
+    },
+    "colour=8,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_fd6fe1897979",
+      "y": 180
+    },
+    "colour=8,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_339d60f5fd28",
+      "y": 180
+    },
+    "colour=8,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_207b68d2a293",
+      "y": 180
+    },
+    "colour=8,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=9,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_ceb3c10f54db",
+      "y": 180
+    },
+    "colour=9,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_facacb680dd4",
+      "y": 180
+    },
+    "colour=9,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_3d752301f0cf",
+      "y": 180
+    },
+    "colour=9,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_73124524f730",
+      "y": 180
+    },
+    "colour=9,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_b0afb3f34b20",
+      "y": 180
+    },
+    "colour=9,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_a4f74f3c0794",
+      "y": 180
+    },
+    "colour=9,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_ef38e8b5535a",
+      "y": 180
+    },
+    "colour=9,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_3ebadb39e714",
+      "y": 180
+    },
+    "colour=9,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=10,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_1e695d8e72b8",
+      "y": 180
+    },
+    "colour=10,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_83e8fed695e5",
+      "y": 180
+    },
+    "colour=10,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_b0582a0a66c4",
+      "y": 180
+    },
+    "colour=10,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_fb33db98a38c",
+      "y": 180
+    },
+    "colour=10,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_d8157af50aba",
+      "y": 180
+    },
+    "colour=10,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_eadd8face9f4",
+      "y": 180
+    },
+    "colour=10,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_b1694cd5b0a2",
+      "y": 180
+    },
+    "colour=10,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_e8b631bd9b4b",
+      "y": 180
+    },
+    "colour=10,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=11,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_ebd9c9be8c32",
+      "y": 180
+    },
+    "colour=11,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_633074079c5b",
+      "y": 180
+    },
+    "colour=11,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_8eb303cc39be",
+      "y": 180
+    },
+    "colour=11,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_a7cde46eb7b5",
+      "y": 180
+    },
+    "colour=11,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_a9f07cf3fb88",
+      "y": 180
+    },
+    "colour=11,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_103ba239eb85",
+      "y": 180
+    },
+    "colour=11,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_1cce1e5acfb5",
+      "y": 180
+    },
+    "colour=11,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_67b8833f63a4",
+      "y": 180
+    },
+    "colour=11,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=12,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_dd547dde0c92",
+      "y": 180
+    },
+    "colour=12,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_f1889fd31b6b",
+      "y": 180
+    },
+    "colour=12,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_4f296c9f2742",
+      "y": 180
+    },
+    "colour=12,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_edc92e269723",
+      "y": 180
+    },
+    "colour=12,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_3052e627b6c0",
+      "y": 180
+    },
+    "colour=12,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_e68b1dfe9bcf",
+      "y": 180
+    },
+    "colour=12,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_51a8da76c932",
+      "y": 180
+    },
+    "colour=12,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_33255c81a202",
+      "y": 180
+    },
+    "colour=12,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=13,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_013d1c2854fd",
+      "y": 180
+    },
+    "colour=13,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_ce8441b8e95d",
+      "y": 180
+    },
+    "colour=13,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_132be4fc3d55",
+      "y": 180
+    },
+    "colour=13,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_4fe21af0a0a2",
+      "y": 180
+    },
+    "colour=13,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_ff1c69eb2a47",
+      "y": 180
+    },
+    "colour=13,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_f86c1781205c",
+      "y": 180
+    },
+    "colour=13,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_c9a941b8c76a",
+      "y": 180
+    },
+    "colour=13,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_a4fe7979cf01",
+      "y": 180
+    },
+    "colour=13,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=14,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_2df30326128d",
+      "y": 180
+    },
+    "colour=14,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_a2d00041fa18",
+      "y": 180
+    },
+    "colour=14,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_a5bbf893c229",
+      "y": 180
+    },
+    "colour=14,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_a10f3a5c66c4",
+      "y": 180
+    },
+    "colour=14,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_748d7e3cd751",
+      "y": 180
+    },
+    "colour=14,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_bbad89126375",
+      "y": 180
+    },
+    "colour=14,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_ef4e9437db00",
+      "y": 180
+    },
+    "colour=14,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_2a24efea90a5",
+      "y": 180
+    },
+    "colour=14,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    },
+    "colour=15,facing=west,type=default": {
+      "model": "cfm:block/gen/curtains_open_9960fdaa1431",
+      "y": 180
+    },
+    "colour=15,facing=west,type=right": {
+      "model": "cfm:block/gen/curtains_open_right_9d1359fc667d",
+      "y": 180
+    },
+    "colour=15,facing=west,type=left": {
+      "model": "cfm:block/gen/curtains_open_left_83c2441fc306",
+      "y": 180
+    },
+    "colour=15,facing=west,type=right_open": {
+      "model": "cfm:block/gen/curtains_open_right_open_dfd79c22eb24",
+      "y": 180
+    },
+    "colour=15,facing=west,type=left_open": {
+      "model": "cfm:block/gen/curtains_open_left_open_63e20dea12d9",
+      "y": 180
+    },
+    "colour=15,facing=west,type=right_closed": {
+      "model": "cfm:block/gen/curtains_open_right_closed_218858e141b7",
+      "y": 180
+    },
+    "colour=15,facing=west,type=left_closed": {
+      "model": "cfm:block/gen/curtains_open_left_closed_e91cba142591",
+      "y": 180
+    },
+    "colour=15,facing=west,type=both": {
+      "model": "cfm:block/gen/curtains_both_af3fbec2c2b8",
+      "y": 180
+    },
+    "colour=15,facing=west,type=none": {
+      "model": "cfm:block/gen/curtains_none_7b799c2e4add",
+      "y": 180
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "O",
+    "S",
+    "G"
+  ],
+  "key": {
+    "S": "minecraft:light_gray_concrete",
+    "G": "minecraft:glowstone",
+    "O": "minecraft:gray_concrete"
+  },
+  "result": {
+    "id": "cfm:ceiling_light_off",
+    "count": 4
+  }
+}

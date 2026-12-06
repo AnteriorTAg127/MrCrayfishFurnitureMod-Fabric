@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "SSS",
+    "LLL"
+  ],
+  "key": {
+    "S": "minecraft:oak_slab",
+    "L": "minecraft:oak_log"
+  },
+  "result": {
+    "id": "cfm:chopping_board",
+    "count": 1
+  }
+}

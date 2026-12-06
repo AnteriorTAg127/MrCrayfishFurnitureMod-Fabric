@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,type=both": {
+      "model": "cfm:block/gen/birch_park_bench_single_33d434c0333d",
+      "y": 0
+    },
+    "facing=north,type=left": {
+      "model": "cfm:block/gen/birch_park_bench_left_43bf4483796d",
+      "y": 0
+    },
+    "facing=north,type=right": {
+      "model": "cfm:block/gen/birch_park_bench_right_3f0309fd17ef",
+      "y": 0
+    },
+    "facing=north,type=none": {
+      "model": "cfm:block/gen/birch_park_bench_middle_79b348bc713d",
+      "y": 0
+    },
+    "facing=east,type=both": {
+      "model": "cfm:block/gen/birch_park_bench_single_33d434c0333d",
+      "y": 90
+    },
+    "facing=east,type=left": {
+      "model": "cfm:block/gen/birch_park_bench_left_43bf4483796d",
+      "y": 90
+    },
+    "facing=east,type=right": {
+      "model": "cfm:block/gen/birch_park_bench_right_3f0309fd17ef",
+      "y": 90
+    },
+    "facing=east,type=none": {
+      "model": "cfm:block/gen/birch_park_bench_middle_79b348bc713d",
+      "y": 90
+    },
+    "facing=south,type=both": {
+      "model": "cfm:block/gen/birch_park_bench_single_33d434c0333d",
+      "y": 180
+    },
+    "facing=south,type=left": {
+      "model": "cfm:block/gen/birch_park_bench_left_43bf4483796d",
+      "y": 180
+    },
+    "facing=south,type=right": {
+      "model": "cfm:block/gen/birch_park_bench_right_3f0309fd17ef",
+      "y": 180
+    },
+    "facing=south,type=none": {
+      "model": "cfm:block/gen/birch_park_bench_middle_79b348bc713d",
+      "y": 180
+    },
+    "facing=west,type=both": {
+      "model": "cfm:block/gen/birch_park_bench_single_33d434c0333d",
+      "y": 270
+    },
+    "facing=west,type=left": {
+      "model": "cfm:block/gen/birch_park_bench_left_43bf4483796d",
+      "y": 270
+    },
+    "facing=west,type=right": {
+      "model": "cfm:block/gen/birch_park_bench_right_3f0309fd17ef",
+      "y": 270
+    },
+    "facing=west,type=none": {
+      "model": "cfm:block/gen/birch_park_bench_middle_79b348bc713d",
+      "y": 270
+    }
+  }
+}

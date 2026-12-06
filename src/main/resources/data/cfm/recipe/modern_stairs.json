@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C  ",
+    "IC ",
+    " IC"
+  ],
+  "key": {
+    "C": "minecraft:white_concrete",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cfm:modern_stair",
+    "count": 4
+  }
+}

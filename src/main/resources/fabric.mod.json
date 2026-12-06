@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "cfm",
+	"version": "${version}",
+	"name": "MrCrayfish's Furniture Mod",
+	"description": "Adds functional furniture to Minecraft. Fabric port of MrCrayfish's Furniture Mod (1.12.2) for Minecraft ${mc_version}.",
+	"authors": [
+		"MrCrayfish",
+		"Fabric port contributors"
+	],
+	"contact": {
+		"homepage": "https://github.com/MrCrayfish/MrCrayfishFurnitureMod",
+		"sources": "https://github.com/MrCrayfish/MrCrayfishFurnitureMod"
+	},
+	"license": "GPL-3.0-only",
+	"icon": "assets/cfm/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mrcrayfish.furniture.FurnitureMod"
+		],
+		"client": [
+			"com.mrcrayfish.furniture.client.FurnitureModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

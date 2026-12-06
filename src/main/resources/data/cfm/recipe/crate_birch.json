@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DOD",
+    "O O",
+    "DOD"
+  ],
+  "key": {
+    "D": "minecraft:birch_log",
+    "O": "minecraft:birch_planks"
+  },
+  "result": {
+    "id": "cfm:crate_birch",
+    "count": 1
+  }
+}

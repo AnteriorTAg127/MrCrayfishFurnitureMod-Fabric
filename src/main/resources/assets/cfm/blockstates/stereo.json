@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/stereo_d4816d3f860c",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/stereo_d4816d3f860c",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/stereo_d4816d3f860c"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/stereo_d4816d3f860c",
+      "y": 180
+    }
+  }
+}

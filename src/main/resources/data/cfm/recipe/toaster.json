@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QBQ",
+    "QPS",
+    "WWW"
+  ],
+  "key": {
+    "P": "minecraft:piston",
+    "Q": "minecraft:quartz_block",
+    "B": "minecraft:iron_bars",
+    "S": "minecraft:stone",
+    "W": "minecraft:black_wool"
+  },
+  "result": {
+    "id": "cfm:toaster",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/mail_box_66261650c0d8",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/mail_box_66261650c0d8",
+      "y": 0
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/mail_box_66261650c0d8",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/mail_box_66261650c0d8",
+      "y": 180
+    }
+  }
+}

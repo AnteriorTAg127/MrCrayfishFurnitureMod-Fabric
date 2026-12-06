@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:clay_ball",
+    "minecraft:black_dye",
+    "minecraft:brown_dye"
+  ],
+  "result": {
+    "id": "cfm:item_soap",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:note_block",
+    "minecraft:stone_button",
+    "minecraft:jungle_log"
+  ],
+  "result": {
+    "id": "cfm:door_bell_jungle",
+    "count": 1
+  }
+}

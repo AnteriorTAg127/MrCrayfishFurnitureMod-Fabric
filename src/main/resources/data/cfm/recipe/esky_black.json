@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "Q Q",
+    "BBB"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "B": "minecraft:black_terracotta"
+  },
+  "result": {
+    "id": "cfm:esky",
+    "count": 1
+  }
+}

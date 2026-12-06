@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QQQ",
+    "HCH",
+    "QQQ"
+  ],
+  "key": {
+    "Q": "minecraft:white_concrete",
+    "C": "minecraft:chest",
+    "H": "minecraft:purple_terracotta"
+  },
+  "result": {
+    "id": "cfm:cabinet_kitchen",
+    "count": 1
+  }
+}

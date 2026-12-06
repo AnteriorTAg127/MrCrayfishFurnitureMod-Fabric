@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/oven_00a34086fcad",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/oven_00a34086fcad"
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/oven_00a34086fcad",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/oven_00a34086fcad",
+      "y": 180
+    }
+  }
+}

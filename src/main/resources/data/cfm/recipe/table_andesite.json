@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    " * ",
+    " * "
+  ],
+  "key": {
+    "*": "minecraft:andesite"
+  },
+  "result": {
+    "id": "cfm:table_andesite",
+    "count": 1
+  }
+}

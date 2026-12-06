@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QQQ",
+    "QCQ",
+    "QQQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "cfm:wall_cabinet",
+    "count": 1
+  }
+}

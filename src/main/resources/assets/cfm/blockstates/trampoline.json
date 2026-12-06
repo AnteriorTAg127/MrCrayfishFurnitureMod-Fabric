@@ -1,0 +1,60 @@
+{
+  "variants": {
+    "back=false,forward=true,left=false,right=true": {
+      "model": "cfm:block/gen/trampoline_two_1_43ea7bdb0c1d"
+    },
+    "back=false,forward=true,left=true,right=false": {
+      "model": "cfm:block/gen/trampoline_two_2_49f0a032639a",
+      "y": 180
+    },
+    "back=true,forward=false,left=false,right=true": {
+      "model": "cfm:block/gen/trampoline_two_2_49f0a032639a"
+    },
+    "back=true,forward=false,left=true,right=false": {
+      "model": "cfm:block/gen/trampoline_two_1_43ea7bdb0c1d",
+      "y": 180
+    },
+    "back=false,forward=true,left=false,right=false": {
+      "model": "cfm:block/gen/trampoline_one_1_351a2d802d2e"
+    },
+    "back=false,forward=false,left=false,right=true": {
+      "model": "cfm:block/gen/trampoline_one_2_b62af86ad88f"
+    },
+    "back=false,forward=false,left=true,right=false": {
+      "model": "cfm:block/gen/trampoline_one_2_b62af86ad88f",
+      "y": 180
+    },
+    "back=true,forward=false,left=false,right=false": {
+      "model": "cfm:block/gen/trampoline_one_1_351a2d802d2e",
+      "y": 180
+    },
+    "back=false,forward=false,left=false,right=false": {
+      "model": "cfm:block/gen/trampoline_af19b80ae54f"
+    },
+    "back=true,forward=true,left=false,right=false": {
+      "model": "cfm:block/gen/trampoline_two_3_d40f6b4fcf10"
+    },
+    "back=true,forward=true,left=true,right=false": {
+      "model": "cfm:block/gen/trampoline_three_1_49cd4a19f8d3",
+      "y": 180
+    },
+    "back=true,forward=true,left=false,right=true": {
+      "model": "cfm:block/gen/trampoline_three_1_49cd4a19f8d3"
+    },
+    "back=false,forward=false,left=true,right=true": {
+      "model": "cfm:block/gen/trampoline_two_4_6d214e230999",
+      "y": 90
+    },
+    "back=false,forward=true,left=true,right=true": {
+      "model": "cfm:block/gen/trampoline_three_2_3cbe097004b8",
+      "y": 270
+    },
+    "back=true,forward=false,left=true,right=true": {
+      "model": "cfm:block/gen/trampoline_three_2_3cbe097004b8",
+      "y": 90
+    },
+    "back=true,forward=true,left=true,right=true": {
+      "model": "cfm:block/gen/trampoline_four_2_fb622b34683b"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "C": "minecraft:white_concrete",
+    "T": "minecraft:pink_terracotta"
+  },
+  "result": {
+    "id": "cfm:counter",
+    "count": 1
+  }
+}

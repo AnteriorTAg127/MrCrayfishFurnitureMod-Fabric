@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "cookie_count=0": {
+      "model": "cfm:block/gen/cookie_jar_pre_bce80f9bbeb5"
+    },
+    "cookie_count=1": {
+      "model": "cfm:block/gen/cookie_jar_pre_bce80f9bbeb5"
+    },
+    "cookie_count=2": {
+      "model": "cfm:block/gen/cookie_jar_pre_bce80f9bbeb5"
+    },
+    "cookie_count=3": {
+      "model": "cfm:block/gen/cookie_jar_pre_bce80f9bbeb5"
+    },
+    "cookie_count=4": {
+      "model": "cfm:block/gen/cookie_jar_pre_bce80f9bbeb5"
+    },
+    "cookie_count=5": {
+      "model": "cfm:block/gen/cookie_jar_pre_bce80f9bbeb5"
+    },
+    "cookie_count=6": {
+      "model": "cfm:block/gen/cookie_jar_pre_bce80f9bbeb5"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#minecraft:logs"
+  ],
+  "result": {
+    "id": "cfm:item_log",
+    "count": 8
+  },
+  "group": "cfm:item_log"
+}

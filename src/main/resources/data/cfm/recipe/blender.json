@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GBG",
+    "GIG",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:black_wool",
+    "G": "minecraft:glass_pane",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cfm:blender",
+    "count": 1
+  }
+}

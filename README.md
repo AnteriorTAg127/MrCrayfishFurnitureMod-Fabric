@@ -1,0 +1,75 @@
+# MrCrayfish's Furniture Mod — Fabric port (Minecraft 26.2)
+
+Fabric port of [MrCrayfish's Furniture Mod](https://github.com/MrCrayfish/MrCrayfishFurnitureMod)
+(upstream branch `1.12.2`, mod version 6.3.2) targeting **Minecraft 26.2**, **Fabric Loader 0.20.1** and
+**Fabric API 0.161.x**.
+
+Licensed under the **GNU General Public License v3.0** — see [LICENSE](LICENSE). The upstream project is
+also GPLv3; the original Forge-specific license notes are kept in
+[MinecraftForge-Credits.txt](MinecraftForge-Credits.txt) and [LICENSE-Forge.txt](LICENSE-Forge.txt).
+
+## Status
+
+This is an in-progress port. The current build targets a data-driven reconstruction of the mod's content:
+
+| Area | State |
+| --- | --- |
+| 216 furniture blocks registered with their full 1.12 state space (5 354 block states) | done |
+| Converted blockstate / model / texture assets (vanilla model format, baked per variant) | done |
+| Per-state collision & outline shapes derived from the original models | done |
+| Creative inventory tab with all blocks and items | done |
+| Item models (`items/*.json`, `minecraft:model`) | done |
+| Crafting recipes (430) converted from the 1.12 JSON format | done |
+| Loot tables (blocks drop themselves) | done |
+| Translations (15 locales) converted from `.lang` to JSON | done |
+| Block behaviours (seating, storage GUIs, oven/microwave/fridge, blinds, lights, doors) | pending |
+| Block entities and their renderers (49 tile entities upstream) | pending |
+| Items (hammer, knife, soap, drinks, packages, …) — registered, no behaviour yet | partial |
+| Sounds | pending |
+
+## How the conversion works
+
+Everything under `src/main/resources/assets/cfm` and `src/main/resources/data/cfm` is generated from the
+upstream 1.12.2 resources by the scripts in `tools/`:
+
+```bash
+python3 tools/convert_assets.py        # blockstates, models, textures, shapes, loot tables
+python3 tools/convert_recipes_lang.py  # recipes and lang files
+python3 tools/validate_assets.py       # consistency checks (coverage, models, textures)
+```
+
+`tools/convert_assets.py` reads the upstream `blockstates/*.json` (including Forge's
+`forge_marker`/per-property variant style and `multipart` fences), flattens every model parent chain,
+resolves texture variables, bakes one standalone model per variant and writes a compact
+`data/cfm/furniture.json` describing each block's state properties and its per-state collision boxes.
+`FurnitureBlock` then builds its `StateDefinition` from that data at registration time, so the Java state
+space always matches the JSON asset state space.
+
+## Building
+
+Requires JDK 25. A local Gradle distribution is used through the wrapper:
+
+```bash
+./gradlew build          # jar in build/libs
+./gradlew runClient      # dev client
+./gradlew runServer      # dev server
+```
+
+The build is configured so that the JDK, Gradle home and caches can all live inside a single parent
+directory (`org.gradle.java.home` and `GRADLE_USER_HOME`), which keeps the host system untouched.
+
+## Known deviations from the 1.12.2 original
+
+* Items cannot carry block states in modern Minecraft, so coloured furniture (couch, counter, present,
+  lamp, …) is crafted as a single block and re-coloured in game with dye. Colour-specific recipes are
+  therefore collapsed into one recipe per shape.
+* The custom `cfm:cutting_shapeless` recipe type is replaced by a shapeless recipe using the
+  `minecraft:logs` tag (the tool requirement is dropped).
+* Blocks whose 1.12 models relied on Forge-only `submodel` entries (e.g. `castle_netting`) fall back to a
+  simple cube model.
+* Functional behaviour of block entities, GUIs and rendering is not implemented yet.
+
+## Credits
+
+* MrCrayfish and the MCFM contributors — original mod, assets and code (GPLv3).
+* Fabric, Fabric API and Loom teams — toolchain.

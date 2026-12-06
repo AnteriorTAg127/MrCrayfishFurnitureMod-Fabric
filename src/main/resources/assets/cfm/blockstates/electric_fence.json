@@ -1,0 +1,48 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "cfm:block/gen/electric_fence_post_739a5bb505ce"
+      },
+      "when": {
+        "post": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/electric_fence_side_dcbc3801369a",
+        "y": 90
+      },
+      "when": {
+        "north": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/electric_fence_side_dcbc3801369a",
+        "y": 180
+      },
+      "when": {
+        "east": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/electric_fence_side_dcbc3801369a",
+        "y": 270
+      },
+      "when": {
+        "south": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/electric_fence_side_dcbc3801369a",
+        "y": 0
+      },
+      "when": {
+        "west": true
+      }
+    }
+  ]
+}

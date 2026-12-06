@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "RGR"
+  ],
+  "key": {
+    "R": "minecraft:red_stained_glass",
+    "S": "minecraft:string",
+    "G": "minecraft:green_stained_glass"
+  },
+  "result": {
+    "id": "cfm:fairy_light",
+    "count": 1
+  }
+}

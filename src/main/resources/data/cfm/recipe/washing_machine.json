@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QQQ",
+    "QGQ",
+    "QFQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "F": "minecraft:furnace",
+    "G": "minecraft:glass_pane"
+  },
+  "result": {
+    "id": "cfm:washing_machine",
+    "count": 1
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "variants": {
+    "east=false,north=false,south=false,west=false": {
+      "model": "cfm:block/gen/coffee_table_all_23afe596e9cf",
+      "uvlock": true
+    },
+    "east=false,north=true,south=false,west=false": {
+      "model": "cfm:block/gen/coffee_table_two_leg_ac5d058a699a",
+      "uvlock": true
+    },
+    "east=true,north=false,south=false,west=false": {
+      "model": "cfm:block/gen/coffee_table_two_leg_ac5d058a699a",
+      "y": 90,
+      "uvlock": true
+    },
+    "east=false,north=false,south=true,west=false": {
+      "model": "cfm:block/gen/coffee_table_two_leg_ac5d058a699a",
+      "y": 180,
+      "uvlock": true
+    },
+    "east=false,north=false,south=false,west=true": {
+      "model": "cfm:block/gen/coffee_table_two_leg_ac5d058a699a",
+      "y": 270,
+      "uvlock": true
+    },
+    "east=true,north=true,south=false,west=false": {
+      "model": "cfm:block/gen/coffee_table_one_leg_05815b04bd80",
+      "y": 90,
+      "uvlock": true
+    },
+    "east=false,north=true,south=true,west=false": {
+      "model": "cfm:block/gen/coffee_table_none_71f289f4d076",
+      "uvlock": true
+    },
+    "east=false,north=true,south=false,west=true": {
+      "model": "cfm:block/gen/coffee_table_one_leg_05815b04bd80",
+      "uvlock": true
+    },
+    "east=true,north=false,south=false,west=true": {
+      "model": "cfm:block/gen/coffee_table_one_leg_05815b04bd80",
+      "y": 90,
+      "uvlock": true
+    },
+    "east=true,north=false,south=true,west=false": {
+      "model": "cfm:block/gen/coffee_table_one_leg_05815b04bd80",
+      "y": 180,
+      "uvlock": true
+    },
+    "east=false,north=false,south=true,west=true": {
+      "model": "cfm:block/gen/coffee_table_one_leg_05815b04bd80",
+      "y": 270,
+      "uvlock": true
+    },
+    "east=true,north=true,south=true,west=true": {
+      "model": "cfm:block/gen/coffee_table_none_71f289f4d076",
+      "uvlock": true
+    },
+    "east=true,north=true,south=true,west=false": {
+      "model": "cfm:block/gen/coffee_table_none_71f289f4d076",
+      "uvlock": true
+    },
+    "east=true,north=true,south=false,west=true": {
+      "model": "cfm:block/gen/coffee_table_none_71f289f4d076",
+      "uvlock": true
+    },
+    "east=false,north=true,south=true,west=true": {
+      "model": "cfm:block/gen/coffee_table_none_71f289f4d076",
+      "uvlock": true
+    },
+    "east=true,north=false,south=true,west=true": {
+      "model": "cfm:block/gen/coffee_table_none_71f289f4d076",
+      "uvlock": true
+    }
+  }
+}

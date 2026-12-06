@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:jungle_fence_gate",
+    "minecraft:jungle_log"
+  ],
+  "result": {
+    "id": "cfm:upgraded_gate_jungle",
+    "count": 2
+  }
+}

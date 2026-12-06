@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SDS",
+    "SSS"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "D": "minecraft:white_dye"
+  },
+  "result": {
+    "id": "cfm:castle_netting",
+    "count": 16
+  }
+}

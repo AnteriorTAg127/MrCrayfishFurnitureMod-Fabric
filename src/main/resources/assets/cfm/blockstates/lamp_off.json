@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "colour=0,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_white_3d1fe0fc21f8"
+    },
+    "colour=1,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_orange_4c5cabd4e8b1"
+    },
+    "colour=2,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_magenta_ea1c297e2591"
+    },
+    "colour=3,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_light_blue_4c2a8abc7b6b"
+    },
+    "colour=4,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_yellow_e691200ed2c4"
+    },
+    "colour=5,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_lime_e8bf348ddf53"
+    },
+    "colour=6,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_pink_3cc82069f60f"
+    },
+    "colour=7,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_grey_d1696125c33f"
+    },
+    "colour=8,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_light_grey_6b06fdd063a8"
+    },
+    "colour=9,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_cyan_143522e6a413"
+    },
+    "colour=10,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_purple_9481e6a50407"
+    },
+    "colour=11,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_blue_4734dfa32a8c"
+    },
+    "colour=12,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_brown_bbdfead17ec7"
+    },
+    "colour=13,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_green_10d737f503f3"
+    },
+    "colour=14,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_red_04615b48702d"
+    },
+    "colour=15,down=false,up=false": {
+      "model": "cfm:block/gen/lamp_black_2ca8d431cf2b"
+    },
+    "colour=0,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=1,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=2,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=3,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=4,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=5,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=6,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=7,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=8,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=9,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=10,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=11,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=12,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=13,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=14,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=15,down=false,up=true": {
+      "model": "cfm:block/gen/lamp_bottom_3b884a2e0021"
+    },
+    "colour=0,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_white_769ae8c186f8"
+    },
+    "colour=1,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_orange_764ef931e9ad"
+    },
+    "colour=2,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_magenta_563662ba76fd"
+    },
+    "colour=3,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_light_blue_3a92f42885e6"
+    },
+    "colour=4,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_yellow_fb8edee9a49b"
+    },
+    "colour=5,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_lime_72ad90c40ab1"
+    },
+    "colour=6,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_pink_ec60ff3d0821"
+    },
+    "colour=7,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_grey_54c80c1966b9"
+    },
+    "colour=8,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_light_grey_10eeaccd2bc9"
+    },
+    "colour=9,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_cyan_01ef4ee39b56"
+    },
+    "colour=10,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_purple_249287ba69ef"
+    },
+    "colour=11,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_blue_d4e010ecbd6e"
+    },
+    "colour=12,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_brown_ee2f2e2ab043"
+    },
+    "colour=13,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_green_ef161a53b1d5"
+    },
+    "colour=14,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_red_42cad7ee3a1b"
+    },
+    "colour=15,down=true,up=false": {
+      "model": "cfm:block/gen/lamp_top_black_51691cba09f7"
+    },
+    "colour=0,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=1,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=2,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=3,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=4,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=5,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=6,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=7,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=8,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=9,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=10,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=11,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=12,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=13,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=14,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    },
+    "colour=15,down=true,up=true": {
+      "model": "cfm:block/gen/lamp_middle_089d10b15a76"
+    }
+  }
+}

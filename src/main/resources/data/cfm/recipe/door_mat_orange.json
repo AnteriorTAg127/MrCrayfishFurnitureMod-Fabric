@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "C": "minecraft:orange_carpet"
+  },
+  "result": {
+    "id": "cfm:door_mat",
+    "count": 1
+  }
+}

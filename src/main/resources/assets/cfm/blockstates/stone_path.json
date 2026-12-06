@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "cfm:block/gen/stone_path_1_pre_ff0278a90885"
+      },
+      {
+        "model": "cfm:block/gen/stone_path_1_pre_ff0278a90885",
+        "y": 90
+      },
+      {
+        "model": "cfm:block/gen/stone_path_1_pre_ff0278a90885",
+        "y": 180
+      },
+      {
+        "model": "cfm:block/gen/stone_path_1_pre_ff0278a90885",
+        "y": 270
+      },
+      {
+        "model": "cfm:block/gen/stone_path_2_pre_d3cab95bdb08"
+      },
+      {
+        "model": "cfm:block/gen/stone_path_2_pre_d3cab95bdb08",
+        "y": 90
+      },
+      {
+        "model": "cfm:block/gen/stone_path_2_pre_d3cab95bdb08",
+        "y": 180
+      },
+      {
+        "model": "cfm:block/gen/stone_path_2_pre_d3cab95bdb08",
+        "y": 270
+      }
+    ]
+  }
+}

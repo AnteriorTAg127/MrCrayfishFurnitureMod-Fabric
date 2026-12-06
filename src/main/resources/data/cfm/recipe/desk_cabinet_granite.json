@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "PCP",
+    "P P"
+  ],
+  "key": {
+    "L": "minecraft:polished_granite",
+    "P": "minecraft:granite",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "cfm:desk_cabinet_granite",
+    "count": 1
+  }
+}

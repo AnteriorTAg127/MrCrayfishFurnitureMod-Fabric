@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OCO",
+    " S "
+  ],
+  "key": {
+    "O": "minecraft:oak_planks",
+    "C": "cfm:couch",
+    "S": "minecraft:spruce_planks"
+  },
+  "result": {
+    "id": "cfm:modern_couch",
+    "count": 1
+  }
+}

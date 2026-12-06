@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LBL",
+    "PPP",
+    " P "
+  ],
+  "key": {
+    "B": "minecraft:book",
+    "P": "minecraft:oak_planks",
+    "L": "minecraft:oak_log"
+  },
+  "result": {
+    "id": "cfm:mail_box",
+    "count": 1
+  }
+}

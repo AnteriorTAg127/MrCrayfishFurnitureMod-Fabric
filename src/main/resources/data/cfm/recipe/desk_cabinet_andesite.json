@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "PCP",
+    "P P"
+  ],
+  "key": {
+    "L": "minecraft:polished_andesite",
+    "P": "minecraft:andesite",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "cfm:desk_cabinet_andesite",
+    "count": 1
+  }
+}

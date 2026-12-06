@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "*@*",
+    "*#*"
+  ],
+  "key": {
+    "@": "cfm:white_fence",
+    "#": "minecraft:redstone_torch",
+    "*": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cfm:electric_fence",
+    "count": 8
+  }
+}

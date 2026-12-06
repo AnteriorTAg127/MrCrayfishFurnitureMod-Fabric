@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/cabinet_b2c6450da86b",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/cabinet_b2c6450da86b",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/cabinet_b2c6450da86b"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/cabinet_b2c6450da86b",
+      "y": 180
+    }
+  }
+}

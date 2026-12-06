@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TST",
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "C": "minecraft:white_concrete",
+    "T": "minecraft:pink_terracotta",
+    "S": "cfm:basin"
+  },
+  "result": {
+    "id": "cfm:counter_sink",
+    "count": 1
+  }
+}

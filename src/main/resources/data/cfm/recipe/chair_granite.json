@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "*  ",
+    "***",
+    "* *"
+  ],
+  "key": {
+    "*": "minecraft:granite"
+  },
+  "result": {
+    "id": "cfm:chair_granite",
+    "count": 1
+  }
+}

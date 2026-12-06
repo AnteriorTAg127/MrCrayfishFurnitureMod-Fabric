@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "*#*",
+    "*@*"
+  ],
+  "key": {
+    "@": "minecraft:note_block",
+    "#": "minecraft:redstone",
+    "*": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cfm:fire_alarm_off",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IIQ",
+    "GGB",
+    "IIQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "B": "minecraft:stone_button",
+    "G": "minecraft:glass_pane",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cfm:microwave",
+    "count": 1
+  }
+}

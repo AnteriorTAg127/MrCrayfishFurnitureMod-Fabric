@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/microwave_pre_34360f1cbe01",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/microwave_pre_34360f1cbe01",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/microwave_pre_34360f1cbe01"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/microwave_pre_34360f1cbe01",
+      "y": 180
+    }
+  }
+}

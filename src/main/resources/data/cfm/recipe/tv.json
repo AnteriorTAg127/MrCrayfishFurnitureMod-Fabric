@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "LGL",
+    "LRL"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "R": "minecraft:redstone",
+    "L": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cfm:tv",
+    "count": 1
+  }
+}

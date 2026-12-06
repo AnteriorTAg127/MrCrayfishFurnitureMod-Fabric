@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/divingboard_plank_0e6e9fe1c6bb",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/divingboard_plank_0e6e9fe1c6bb"
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/divingboard_plank_0e6e9fe1c6bb",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/divingboard_plank_0e6e9fe1c6bb",
+      "y": 270
+    }
+  }
+}

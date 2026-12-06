@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "***"
+  ],
+  "key": {
+    "*": "minecraft:paper"
+  },
+  "result": {
+    "id": "cfm:item_package",
+    "count": 1
+  }
+}

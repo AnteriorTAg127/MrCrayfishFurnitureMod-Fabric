@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  W",
+    "RRW",
+    "W W"
+  ],
+  "key": {
+    "R": "minecraft:red_wool",
+    "W": "minecraft:dark_oak_planks"
+  },
+  "result": {
+    "id": "cfm:grand_chair_bottom",
+    "count": 1
+  }
+}

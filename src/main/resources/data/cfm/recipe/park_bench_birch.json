@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PPP",
+    "L L"
+  ],
+  "key": {
+    "P": "minecraft:birch_planks",
+    "L": "minecraft:birch_log"
+  },
+  "result": {
+    "id": "cfm:park_bench_birch",
+    "count": 2
+  }
+}

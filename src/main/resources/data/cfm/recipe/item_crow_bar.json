@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  I",
+    " C ",
+    "I  "
+  ],
+  "key": {
+    "C": "minecraft:red_terracotta",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "cfm:item_crow_bar",
+    "count": 1
+  }
+}

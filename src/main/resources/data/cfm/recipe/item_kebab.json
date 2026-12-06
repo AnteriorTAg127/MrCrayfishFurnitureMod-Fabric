@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  S",
+    " C ",
+    "S  "
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "C": "minecraft:chicken"
+  },
+  "result": {
+    "id": "cfm:item_kebab",
+    "count": 2
+  }
+}

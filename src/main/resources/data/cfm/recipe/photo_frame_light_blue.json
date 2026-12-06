@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "CFC",
+    "CWC"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "C": "minecraft:light_blue_concrete",
+    "F": "minecraft:item_frame",
+    "W": "minecraft:oak_planks"
+  },
+  "result": {
+    "id": "cfm:photo_frame",
+    "count": 1
+  }
+}

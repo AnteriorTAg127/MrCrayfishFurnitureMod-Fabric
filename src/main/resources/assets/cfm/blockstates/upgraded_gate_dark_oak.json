@@ -1,0 +1,660 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_closed_9219fcba4738",
+        "y": 0
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_closed_9219fcba4738",
+        "y": 90
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_closed_9219fcba4738",
+        "y": 180
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_closed_9219fcba4738",
+        "y": 270
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_closed_alt_8bc36b3151df",
+        "y": 0
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": false
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_closed_alt_8bc36b3151df",
+        "y": 90
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": false
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_closed_alt_8bc36b3151df",
+        "y": 180
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": false
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_closed_alt_8bc36b3151df",
+        "y": 270
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": false
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_closed_b8c77a2d2101",
+        "y": 0
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_closed_b8c77a2d2101",
+        "y": 90
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_closed_b8c77a2d2101",
+        "y": 180
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_closed_b8c77a2d2101",
+        "y": 270
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_closed_alt_0a7a8d270014",
+        "y": 0
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": false
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_closed_alt_0a7a8d270014",
+        "y": 90
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": false
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_closed_alt_0a7a8d270014",
+        "y": 180
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": false
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_closed_alt_0a7a8d270014",
+        "y": 270
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": false
+          },
+          {
+            "pole": false
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_opened_5c67d9247dce",
+        "y": 0
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_opened_5c67d9247dce",
+        "y": 90
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_opened_5c67d9247dce",
+        "y": 180
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_left_opened_5c67d9247dce",
+        "y": 270
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "opened": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_opened_1cea3a30143b",
+        "y": 0
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_opened_1cea3a30143b",
+        "y": 90
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_opened_1cea3a30143b",
+        "y": 180
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_right_opened_1cea3a30143b",
+        "y": 270
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "opened": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_pole_600c25e97007",
+        "y": 0
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_pole_600c25e97007",
+        "y": 90
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_pole_600c25e97007",
+        "y": 180
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_pole_600c25e97007",
+        "y": 270
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "hinge": "left"
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_pole_600c25e97007",
+        "y": 180
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_pole_600c25e97007",
+        "y": 270
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_pole_600c25e97007",
+        "y": 0
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/dark_oak_upgraded_gate_pole_600c25e97007",
+        "y": 90
+      },
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "hinge": "right"
+          },
+          {
+            "pole": true
+          }
+        ]
+      }
+    }
+  ]
+}

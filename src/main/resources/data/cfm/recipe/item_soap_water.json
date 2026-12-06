@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "cfm:item_soap",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "cfm:item_soap_water",
+    "count": 1
+  }
+}

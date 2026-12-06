@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QQQ",
+    "CBC",
+    "CFC"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "B": "minecraft:iron_bars",
+    "C": "minecraft:cyan_terracotta",
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "cfm:dishwasher",
+    "count": 1
+  }
+}

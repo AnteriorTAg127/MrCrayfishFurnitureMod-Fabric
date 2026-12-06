@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/chopping_board_8d839cd8d19a",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/chopping_board_8d839cd8d19a",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/chopping_board_8d839cd8d19a"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/chopping_board_8d839cd8d19a",
+      "y": 180
+    }
+  }
+}

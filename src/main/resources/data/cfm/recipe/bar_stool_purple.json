@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "CCC",
+    "Q Q"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "C": "minecraft:cyan_terracotta",
+    "W": "minecraft:purple_wool"
+  },
+  "result": {
+    "id": "cfm:bar_stool",
+    "count": 1
+  }
+}

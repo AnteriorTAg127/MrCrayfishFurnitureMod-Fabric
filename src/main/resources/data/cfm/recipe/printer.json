@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "*@*",
+    "&R&",
+    "***"
+  ],
+  "key": {
+    "@": "minecraft:paper",
+    "R": "minecraft:redstone",
+    "&": "minecraft:iron_block",
+    "*": "minecraft:stone"
+  },
+  "result": {
+    "id": "cfm:printer",
+    "count": 1
+  }
+}

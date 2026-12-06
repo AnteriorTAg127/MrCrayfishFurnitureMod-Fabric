@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "QSQ",
+    "QQQ"
+  ],
+  "key": {
+    "Q": "minecraft:white_concrete",
+    "C": "minecraft:red_terracotta",
+    "S": "minecraft:chest"
+  },
+  "result": {
+    "id": "cfm:counter_drawer",
+    "count": 1
+  }
+}

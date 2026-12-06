@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "*@*",
+    "***"
+  ],
+  "key": {
+    "@": "minecraft:water_bucket",
+    "*": "minecraft:glass"
+  },
+  "result": {
+    "id": "cfm:item_cool_pack",
+    "count": 2
+  }
+}

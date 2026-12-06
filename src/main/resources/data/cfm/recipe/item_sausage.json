@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " B ",
+    "B  "
+  ],
+  "key": {
+    "B": "minecraft:beef"
+  },
+  "result": {
+    "id": "cfm:item_sausage",
+    "count": 16
+  }
+}

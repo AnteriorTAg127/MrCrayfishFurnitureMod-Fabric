@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/wreath_0bd294aaa220"
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/wreath_0bd294aaa220",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/wreath_0bd294aaa220",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/wreath_0bd294aaa220",
+      "y": 270
+    }
+  }
+}

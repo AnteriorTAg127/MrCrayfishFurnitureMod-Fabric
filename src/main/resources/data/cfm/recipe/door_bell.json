@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:note_block",
+    "minecraft:stone_button",
+    "minecraft:oak_log"
+  ],
+  "result": {
+    "id": "cfm:door_bell",
+    "count": 1
+  }
+}

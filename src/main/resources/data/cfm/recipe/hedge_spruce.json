@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "***"
+  ],
+  "key": {
+    "*": "minecraft:spruce_leaves"
+  },
+  "result": {
+    "id": "cfm:hedge_spruce",
+    "count": 4
+  }
+}

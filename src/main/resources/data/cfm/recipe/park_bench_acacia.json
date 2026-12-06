@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PPP",
+    "L L"
+  ],
+  "key": {
+    "P": "minecraft:acacia_planks",
+    "L": "minecraft:acacia_log"
+  },
+  "result": {
+    "id": "cfm:park_bench_acacia",
+    "count": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FFF",
+    "FLF",
+    "FFF"
+  ],
+  "key": {
+    "F": "minecraft:jungle_fence",
+    "L": "minecraft:jungle_log"
+  },
+  "result": {
+    "id": "cfm:upgraded_fence_jungle",
+    "count": 8
+  }
+}

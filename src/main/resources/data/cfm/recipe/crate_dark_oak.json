@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DOD",
+    "O O",
+    "DOD"
+  ],
+  "key": {
+    "D": "minecraft:dark_oak_log",
+    "O": "minecraft:dark_oak_planks"
+  },
+  "result": {
+    "id": "cfm:crate_dark_oak",
+    "count": 1
+  }
+}

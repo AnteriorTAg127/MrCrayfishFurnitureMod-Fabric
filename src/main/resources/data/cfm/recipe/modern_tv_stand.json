@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CTC",
+    "CSC"
+  ],
+  "key": {
+    "C": "minecraft:gray_concrete",
+    "T": "cfm:modern_table",
+    "S": "minecraft:chest"
+  },
+  "result": {
+    "id": "cfm:tv_stand",
+    "count": 1
+  }
+}

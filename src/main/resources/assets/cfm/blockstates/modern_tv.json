@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,mounted=true": {
+      "model": "cfm:block/gen/modern_tv_wall_9e48cab38b74",
+      "y": 0
+    },
+    "facing=north,mounted=false": {
+      "model": "cfm:block/gen/modern_tv_ea6cc7b07b46",
+      "y": 0
+    },
+    "facing=east,mounted=true": {
+      "model": "cfm:block/gen/modern_tv_wall_9e48cab38b74",
+      "y": 90
+    },
+    "facing=east,mounted=false": {
+      "model": "cfm:block/gen/modern_tv_ea6cc7b07b46",
+      "y": 90
+    },
+    "facing=south,mounted=true": {
+      "model": "cfm:block/gen/modern_tv_wall_9e48cab38b74",
+      "y": 180
+    },
+    "facing=south,mounted=false": {
+      "model": "cfm:block/gen/modern_tv_ea6cc7b07b46",
+      "y": 180
+    },
+    "facing=west,mounted=true": {
+      "model": "cfm:block/gen/modern_tv_wall_9e48cab38b74",
+      "y": 270
+    },
+    "facing=west,mounted=false": {
+      "model": "cfm:block/gen/modern_tv_ea6cc7b07b46",
+      "y": 270
+    }
+  }
+}

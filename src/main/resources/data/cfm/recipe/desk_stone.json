@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "L": "minecraft:stone",
+    "P": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "cfm:desk_stone",
+    "count": 1
+  }
+}

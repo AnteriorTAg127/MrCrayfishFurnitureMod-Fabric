@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "L": "minecraft:birch_log",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "cfm:blinds_birch_open",
+    "count": 2
+  }
+}

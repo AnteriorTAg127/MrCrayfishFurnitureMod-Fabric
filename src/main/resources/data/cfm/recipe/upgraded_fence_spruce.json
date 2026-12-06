@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FFF",
+    "FLF",
+    "FFF"
+  ],
+  "key": {
+    "F": "minecraft:spruce_fence",
+    "L": "minecraft:spruce_log"
+  },
+  "result": {
+    "id": "cfm:upgraded_fence_spruce",
+    "count": 8
+  }
+}

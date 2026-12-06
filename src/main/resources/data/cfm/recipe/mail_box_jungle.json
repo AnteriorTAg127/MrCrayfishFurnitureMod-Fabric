@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LBL",
+    "PPP",
+    " P "
+  ],
+  "key": {
+    "B": "minecraft:book",
+    "P": "minecraft:jungle_planks",
+    "L": "minecraft:jungle_log"
+  },
+  "result": {
+    "id": "cfm:mail_box_jungle",
+    "count": 1
+  }
+}

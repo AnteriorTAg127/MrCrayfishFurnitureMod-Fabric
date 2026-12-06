@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "LLL",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:flower_pot",
+    "L": "minecraft:oak_leaves"
+  },
+  "result": {
+    "id": "cfm:tree_bottom",
+    "count": 1
+  }
+}

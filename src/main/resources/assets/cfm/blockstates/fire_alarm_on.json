@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/fire_alarm_on_pre_c1aa77f8302e",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/fire_alarm_on_pre_c1aa77f8302e",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/fire_alarm_on_pre_c1aa77f8302e"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/fire_alarm_on_pre_c1aa77f8302e",
+      "y": 180
+    }
+  }
+}

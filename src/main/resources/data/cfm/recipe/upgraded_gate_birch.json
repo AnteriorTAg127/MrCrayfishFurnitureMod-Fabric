@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:birch_fence_gate",
+    "minecraft:birch_log"
+  ],
+  "result": {
+    "id": "cfm:upgraded_gate_birch",
+    "count": 2
+  }
+}

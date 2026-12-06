@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "L": "minecraft:dark_oak_log",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "cfm:blinds_dark_oak_open",
+    "count": 2
+  }
+}

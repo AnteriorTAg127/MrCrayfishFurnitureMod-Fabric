@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:note_block",
+    "minecraft:stone_button",
+    "minecraft:spruce_log"
+  ],
+  "result": {
+    "id": "cfm:door_bell_spruce",
+    "count": 1
+  }
+}

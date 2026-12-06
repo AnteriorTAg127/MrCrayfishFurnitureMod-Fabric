@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QGQ",
+    "QGQ",
+    "QGQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "cfm:shower_bottom",
+    "count": 1
+  }
+}

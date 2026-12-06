@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,type=both": {
+      "model": "cfm:block/gen/tv_stand_both_975d2c5f2904",
+      "y": 0
+    },
+    "facing=north,type=left": {
+      "model": "cfm:block/gen/tv_stand_left_2acd660161b5",
+      "y": 0
+    },
+    "facing=north,type=right": {
+      "model": "cfm:block/gen/tv_stand_right_9a3e28dd75c6",
+      "y": 0
+    },
+    "facing=north,type=none": {
+      "model": "cfm:block/gen/tv_stand_b71e20d2af79",
+      "y": 0
+    },
+    "facing=east,type=both": {
+      "model": "cfm:block/gen/tv_stand_both_975d2c5f2904",
+      "y": 90
+    },
+    "facing=east,type=left": {
+      "model": "cfm:block/gen/tv_stand_left_2acd660161b5",
+      "y": 90
+    },
+    "facing=east,type=right": {
+      "model": "cfm:block/gen/tv_stand_right_9a3e28dd75c6",
+      "y": 90
+    },
+    "facing=east,type=none": {
+      "model": "cfm:block/gen/tv_stand_b71e20d2af79",
+      "y": 90
+    },
+    "facing=south,type=both": {
+      "model": "cfm:block/gen/tv_stand_both_975d2c5f2904",
+      "y": 180
+    },
+    "facing=south,type=left": {
+      "model": "cfm:block/gen/tv_stand_left_2acd660161b5",
+      "y": 180
+    },
+    "facing=south,type=right": {
+      "model": "cfm:block/gen/tv_stand_right_9a3e28dd75c6",
+      "y": 180
+    },
+    "facing=south,type=none": {
+      "model": "cfm:block/gen/tv_stand_b71e20d2af79",
+      "y": 180
+    },
+    "facing=west,type=both": {
+      "model": "cfm:block/gen/tv_stand_both_975d2c5f2904",
+      "y": 270
+    },
+    "facing=west,type=left": {
+      "model": "cfm:block/gen/tv_stand_left_2acd660161b5",
+      "y": 270
+    },
+    "facing=west,type=right": {
+      "model": "cfm:block/gen/tv_stand_right_9a3e28dd75c6",
+      "y": 270
+    },
+    "facing=west,type=none": {
+      "model": "cfm:block/gen/tv_stand_b71e20d2af79",
+      "y": 270
+    }
+  }
+}

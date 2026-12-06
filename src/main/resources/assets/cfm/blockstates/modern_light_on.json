@@ -1,0 +1,29 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/modern_light_on_5f0e21359415",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/modern_light_on_5f0e21359415",
+      "x": -90,
+      "y": -90
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/modern_light_on_5f0e21359415",
+      "x": -90
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/modern_light_on_5f0e21359415",
+      "x": -90,
+      "y": 90
+    },
+    "facing=up": {
+      "model": "cfm:block/gen/modern_light_on_5f0e21359415"
+    },
+    "facing=down": {
+      "model": "cfm:block/gen/modern_light_on_5f0e21359415",
+      "x": 180
+    }
+  }
+}

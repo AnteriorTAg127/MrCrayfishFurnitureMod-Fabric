@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LGL",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "P": "minecraft:oak_planks",
+    "G": "minecraft:brown_stained_glass",
+    "L": "minecraft:oak_log"
+  },
+  "result": {
+    "id": "cfm:table_outdoor",
+    "count": 1
+  }
+}

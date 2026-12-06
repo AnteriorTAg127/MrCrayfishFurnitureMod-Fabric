@@ -1,0 +1,593 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_8311803c8123"
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_no_glass_9cbfb100e72b",
+        "y": 0
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_up_no_glass_50f43a619e69",
+        "y": 0
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_down_no_glass_5c7e16591f85",
+        "y": 0
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_both_no_glass_095375307fe5",
+        "y": 0
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_glass_dbfbf6625c8c",
+        "y": 90
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": false,
+        "north": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_glass_dbfbf6625c8c",
+        "y": 180
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": false,
+        "east": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_glass_dbfbf6625c8c",
+        "y": 270
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": false,
+        "south": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_glass_dbfbf6625c8c",
+        "y": 0
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": false,
+        "west": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_up_glass_170542bcf706",
+        "y": 90
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": false,
+        "north": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_up_glass_170542bcf706",
+        "y": 180
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": false,
+        "east": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_up_glass_170542bcf706",
+        "y": 270
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": false,
+        "south": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_up_glass_170542bcf706",
+        "y": 0
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": false,
+        "west": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_down_glass_f2cdbacc9c73",
+        "y": 90
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": true,
+        "north": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_down_glass_f2cdbacc9c73",
+        "y": 180
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": true,
+        "east": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_down_glass_f2cdbacc9c73",
+        "y": 270
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": true,
+        "south": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_down_glass_f2cdbacc9c73",
+        "y": 0
+      },
+      "when": {
+        "pane_up": false,
+        "pane_down": true,
+        "west": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_both_glass_a4985529bf84",
+        "y": 90
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": true,
+        "north": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_both_glass_a4985529bf84",
+        "y": 180
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": true,
+        "east": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_both_glass_a4985529bf84",
+        "y": 270
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": true,
+        "south": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_middle_both_glass_a4985529bf84",
+        "y": 0
+      },
+      "when": {
+        "pane_up": true,
+        "pane_down": true,
+        "west": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_859bac6b77e7",
+        "y": 90
+      },
+      "when": {
+        "north": true,
+        "pane_up": false,
+        "pane_down": false,
+        "pane_north": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_859bac6b77e7",
+        "y": 180
+      },
+      "when": {
+        "east": true,
+        "pane_up": false,
+        "pane_down": false,
+        "pane_east": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_859bac6b77e7",
+        "y": 270
+      },
+      "when": {
+        "south": true,
+        "pane_up": false,
+        "pane_down": false,
+        "pane_south": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_859bac6b77e7",
+        "y": 0
+      },
+      "when": {
+        "west": true,
+        "pane_up": false,
+        "pane_down": false,
+        "pane_west": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_up_48c8c52972c9",
+        "y": 90
+      },
+      "when": {
+        "north": true,
+        "pane_up": true,
+        "pane_down": false,
+        "pane_north": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_up_48c8c52972c9",
+        "y": 180
+      },
+      "when": {
+        "east": true,
+        "pane_up": true,
+        "pane_down": false,
+        "pane_east": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_up_48c8c52972c9",
+        "y": 270
+      },
+      "when": {
+        "south": true,
+        "pane_up": true,
+        "pane_down": false,
+        "pane_south": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_up_48c8c52972c9",
+        "y": 0
+      },
+      "when": {
+        "west": true,
+        "pane_up": true,
+        "pane_down": false,
+        "pane_west": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_down_8c69de60f12d",
+        "y": 90
+      },
+      "when": {
+        "north": true,
+        "pane_up": false,
+        "pane_down": true,
+        "pane_north": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_down_8c69de60f12d",
+        "y": 180
+      },
+      "when": {
+        "east": true,
+        "pane_up": false,
+        "pane_down": true,
+        "pane_east": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_down_8c69de60f12d",
+        "y": 270
+      },
+      "when": {
+        "south": true,
+        "pane_up": false,
+        "pane_down": true,
+        "pane_south": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_down_8c69de60f12d",
+        "y": 0
+      },
+      "when": {
+        "west": true,
+        "pane_up": false,
+        "pane_down": true,
+        "pane_west": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_both_90c1bb1a6f39",
+        "y": 90
+      },
+      "when": {
+        "north": true,
+        "pane_up": true,
+        "pane_down": true,
+        "pane_north": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_both_90c1bb1a6f39",
+        "y": 180
+      },
+      "when": {
+        "east": true,
+        "pane_up": true,
+        "pane_down": true,
+        "pane_east": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_both_90c1bb1a6f39",
+        "y": 270
+      },
+      "when": {
+        "south": true,
+        "pane_up": true,
+        "pane_down": true,
+        "pane_south": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_both_90c1bb1a6f39",
+        "y": 0
+      },
+      "when": {
+        "west": true,
+        "pane_up": true,
+        "pane_down": true,
+        "pane_west": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_a7a2f80a0305",
+        "y": 90
+      },
+      "when": {
+        "pane_north": true,
+        "pane_up": false,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_a7a2f80a0305",
+        "y": 180
+      },
+      "when": {
+        "pane_east": true,
+        "pane_up": false,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_a7a2f80a0305",
+        "y": 270
+      },
+      "when": {
+        "pane_south": true,
+        "pane_up": false,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_a7a2f80a0305",
+        "y": 0
+      },
+      "when": {
+        "pane_west": true,
+        "pane_up": false,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_up_070d32b1b755",
+        "y": 90
+      },
+      "when": {
+        "pane_north": true,
+        "pane_up": true,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_up_070d32b1b755",
+        "y": 180
+      },
+      "when": {
+        "pane_east": true,
+        "pane_up": true,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_up_070d32b1b755",
+        "y": 270
+      },
+      "when": {
+        "pane_south": true,
+        "pane_up": true,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_up_070d32b1b755",
+        "y": 0
+      },
+      "when": {
+        "pane_west": true,
+        "pane_up": true,
+        "pane_down": false
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_down_af01814e4a78",
+        "y": 90
+      },
+      "when": {
+        "pane_north": true,
+        "pane_up": false,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_down_af01814e4a78",
+        "y": 180
+      },
+      "when": {
+        "pane_east": true,
+        "pane_up": false,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_down_af01814e4a78",
+        "y": 270
+      },
+      "when": {
+        "pane_south": true,
+        "pane_up": false,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_down_af01814e4a78",
+        "y": 0
+      },
+      "when": {
+        "pane_west": true,
+        "pane_up": false,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_both_180c69b4b822",
+        "y": 90
+      },
+      "when": {
+        "pane_north": true,
+        "pane_up": true,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_both_180c69b4b822",
+        "y": 180
+      },
+      "when": {
+        "pane_east": true,
+        "pane_up": true,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_both_180c69b4b822",
+        "y": 270
+      },
+      "when": {
+        "pane_south": true,
+        "pane_up": true,
+        "pane_down": true
+      }
+    },
+    {
+      "apply": {
+        "model": "cfm:block/gen/modern_window_side_glass_both_180c69b4b822",
+        "y": 0
+      },
+      "when": {
+        "pane_west": true,
+        "pane_up": true,
+        "pane_down": true
+      }
+    }
+  ]
+}

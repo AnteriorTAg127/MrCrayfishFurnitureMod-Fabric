@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cfm:block/gen/fridge_9a11375a3b2d",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "cfm:block/gen/fridge_9a11375a3b2d",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "cfm:block/gen/fridge_9a11375a3b2d"
+    },
+    "facing=west": {
+      "model": "cfm:block/gen/fridge_9a11375a3b2d",
+      "y": 180
+    }
+  }
+}

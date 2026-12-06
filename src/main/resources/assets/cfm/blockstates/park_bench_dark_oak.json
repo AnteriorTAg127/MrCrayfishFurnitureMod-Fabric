@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,type=both": {
+      "model": "cfm:block/gen/dark_oak_park_bench_single_467182ff8f13",
+      "y": 0
+    },
+    "facing=north,type=left": {
+      "model": "cfm:block/gen/dark_oak_park_bench_left_28b75f0c57ba",
+      "y": 0
+    },
+    "facing=north,type=right": {
+      "model": "cfm:block/gen/dark_oak_park_bench_right_a26dbe62c4bc",
+      "y": 0
+    },
+    "facing=north,type=none": {
+      "model": "cfm:block/gen/dark_oak_park_bench_middle_5f38f3ec418e",
+      "y": 0
+    },
+    "facing=east,type=both": {
+      "model": "cfm:block/gen/dark_oak_park_bench_single_467182ff8f13",
+      "y": 90
+    },
+    "facing=east,type=left": {
+      "model": "cfm:block/gen/dark_oak_park_bench_left_28b75f0c57ba",
+      "y": 90
+    },
+    "facing=east,type=right": {
+      "model": "cfm:block/gen/dark_oak_park_bench_right_a26dbe62c4bc",
+      "y": 90
+    },
+    "facing=east,type=none": {
+      "model": "cfm:block/gen/dark_oak_park_bench_middle_5f38f3ec418e",
+      "y": 90
+    },
+    "facing=south,type=both": {
+      "model": "cfm:block/gen/dark_oak_park_bench_single_467182ff8f13",
+      "y": 180
+    },
+    "facing=south,type=left": {
+      "model": "cfm:block/gen/dark_oak_park_bench_left_28b75f0c57ba",
+      "y": 180
+    },
+    "facing=south,type=right": {
+      "model": "cfm:block/gen/dark_oak_park_bench_right_a26dbe62c4bc",
+      "y": 180
+    },
+    "facing=south,type=none": {
+      "model": "cfm:block/gen/dark_oak_park_bench_middle_5f38f3ec418e",
+      "y": 180
+    },
+    "facing=west,type=both": {
+      "model": "cfm:block/gen/dark_oak_park_bench_single_467182ff8f13",
+      "y": 270
+    },
+    "facing=west,type=left": {
+      "model": "cfm:block/gen/dark_oak_park_bench_left_28b75f0c57ba",
+      "y": 270
+    },
+    "facing=west,type=right": {
+      "model": "cfm:block/gen/dark_oak_park_bench_right_a26dbe62c4bc",
+      "y": 270
+    },
+    "facing=west,type=none": {
+      "model": "cfm:block/gen/dark_oak_park_bench_middle_5f38f3ec418e",
+      "y": 270
+    }
+  }
+}
