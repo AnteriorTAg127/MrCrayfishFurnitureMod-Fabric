@@ -1,0 +1,48 @@
+{
+  "recipes": [
+    {
+      "ingredients": [
+        "minecraft:apple",
+        "minecraft:carrot",
+        "minecraft:melon_slice"
+      ],
+      "name": "Garden Smoothie",
+      "colour": 16747088,
+      "heal": 5,
+      "count": 6
+    },
+    {
+      "ingredients": [
+        "minecraft:sweet_berries",
+        "minecraft:glow_berries",
+        "minecraft:sugar"
+      ],
+      "name": "Berry Blast",
+      "colour": 12595306,
+      "heal": 4,
+      "count": 6
+    },
+    {
+      "ingredients": [
+        "minecraft:beetroot",
+        "minecraft:apple",
+        "minecraft:carrot"
+      ],
+      "name": "Ruby Cooler",
+      "colour": 10165066,
+      "heal": 4,
+      "count": 6
+    },
+    {
+      "ingredients": [
+        "minecraft:cocoa_beans",
+        "minecraft:milk_bucket",
+        "minecraft:sugar"
+      ],
+      "name": "Cocoa Shake",
+      "colour": 7029286,
+      "heal": 6,
+      "count": 6
+    }
+  ]
+}

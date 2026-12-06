@@ -23,9 +23,12 @@ public class FurnitureMod implements ModInitializer
     public void onInitialize()
     {
         FurnitureEntities.init();
+        com.mrcrayfish.furniture.net.FurniturePayloads.register();
+        com.mrcrayfish.furniture.appliance.BlenderRecipes.load();
         data = FurnitureData.load("/data/cfm/furniture.json");
         LOGGER.info("Loaded {} furniture blocks and {} items", data.blocks().size(), data.items().size());
         FurnitureRegistry.register(data);
+        com.mrcrayfish.furniture.shop.MineBay.load();
         FurnitureSounds.register();
         FurnitureSelfTest.register();
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, FurnitureRegistry.TAB_KEY, FabricCreativeModeTab.builder()

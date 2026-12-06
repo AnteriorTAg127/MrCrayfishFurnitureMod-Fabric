@@ -34,6 +34,10 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Tool and food items (hammer rotates furniture, knife is a sword, meals carry food components, drinks consume into a cup) | done |
 | Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
 | Toaster (inserts bread slices, toasts for 200 ticks, pops out toast, comparator output) | done |
+| Blender (four ingredients, 200 tick blend, drink count/colour/heal from recipes, cup filling, comparator) | done |
+| Computer + MineBay shop panel (local `data/cfm/minebay.json` catalogue paid with coin items) | done |
+| Television (channel cycling plus a channel panel, channel saved in the block entity) | done |
+| Stereo (plays any jukebox song item, ejects with a click, comparator follows the song) | done |
 | Oven (three input slots, fuel slot, four output slots, cooks vanilla smelting recipes in 100 ticks) | done |
 | Grill (same cooker with a 140 tick cooking time) and microwave (40 ticks, no fuel needed) | done |
 | Trampoline bounce, fire pit ignition, electric fence damage | done |

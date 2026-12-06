@@ -45,6 +45,9 @@ public final class FurnitureRegistry
     public static void register(FurnitureData data)
     {
         List<Block> washBlocks = new ArrayList<>();
+        List<Block> stereoBlocks = new ArrayList<>();
+        List<Block> blenderBlocks = new ArrayList<>();
+        List<Block> tvBlocks = new ArrayList<>();
         for(Map.Entry<String, FurnitureData.BlockDefinition> entry : data.blocks().entrySet())
         {
             String id = entry.getKey();
@@ -74,6 +77,25 @@ public final class FurnitureRegistry
             else if(id.equals("oven") || id.equals("grill") || id.equals("microwave"))
             {
                 block = com.mrcrayfish.furniture.appliance.OvenBlock.create(definition, properties);
+            }
+            else if(id.equals("computer"))
+            {
+                block = com.mrcrayfish.furniture.appliance.ComputerBlock.create(definition, properties);
+            }
+            else if(id.equals("tv"))
+            {
+                block = com.mrcrayfish.furniture.appliance.TvBlock.create(definition, properties);
+                tvBlocks.add(block);
+            }
+            else if(id.equals("blender"))
+            {
+                block = com.mrcrayfish.furniture.appliance.BlenderBlock.create(definition, properties);
+                blenderBlocks.add(block);
+            }
+            else if(id.equals("stereo"))
+            {
+                block = com.mrcrayfish.furniture.appliance.StereoBlock.create(definition, properties);
+                stereoBlocks.add(block);
             }
             else if(FurnitureStorage.isStorage(id))
             {
@@ -120,6 +142,9 @@ public final class FurnitureRegistry
         }
         InteractiveFurnitureBlock.buildTogglePartners(BLOCKS.keySet());
         FurnitureBlockEntities.registerWash(washBlocks);
+        FurnitureBlockEntities.registerStereo(stereoBlocks);
+        FurnitureBlockEntities.registerBlender(blenderBlocks);
+        FurnitureBlockEntities.registerTv(tvBlocks);
         FurnitureBlockEntities.registerToaster(BLOCKS.entrySet().stream()
                 .filter(entry -> entry.getValue() instanceof com.mrcrayfish.furniture.appliance.ToasterBlock)
                 .map(Map.Entry::getValue)

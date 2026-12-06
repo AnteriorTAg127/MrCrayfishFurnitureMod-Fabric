@@ -31,6 +31,9 @@ public final class FurnitureSelfTest
 {
     private static final java.util.Set<String> WASH_IDS = java.util.Set.of("dishwasher", "washing_machine");
 
+    private static final java.util.Set<String> TECHNICAL_IDS = java.util.Set.of("toaster", "tv", "blender",
+            "stereo", "light_switch_off", "light_switch_on");
+
     private static int failures;
 
     private static MinecraftServer server;
@@ -108,8 +111,7 @@ public final class FurnitureSelfTest
         for(Map.Entry<String, Block> entry : FurnitureRegistry.blocks().entrySet())
         {
             boolean expected = FurnitureStorage.isStorage(entry.getKey()) || COOKER_IDS.contains(entry.getKey())
-                    || entry.getKey().equals("toaster")
-                    || entry.getKey().equals("light_switch_off") || entry.getKey().equals("light_switch_on");
+                    || TECHNICAL_IDS.contains(entry.getKey());
             boolean actual = entry.getValue() instanceof EntityBlock;
             if(expected != actual)
             {
@@ -134,6 +136,8 @@ public final class FurnitureSelfTest
         checkLightSwitch();
         checkWashMachines();
         checkFireAlarm();
+        checkBlender();
+        checkMineBay();
 
         int seats = 0;
         for(String id : FurnitureRegistry.blocks().keySet())
@@ -351,6 +355,71 @@ public final class FurnitureSelfTest
             if(machine.isWashing() || machine.comparatorOutput() != 0)
             {
                 fail(id + " kept washing after the stop");
+            }
+        }
+    }
+
+    /**
+     * Checks the blender: the block entity exists, accepts four ingredients, recognises a recipe and can
+     * hand out a drink stack with a food component.
+     */
+    private static void checkBlender()
+    {
+        Block block = FurnitureRegistry.blocks().get("blender");
+        if(!(block instanceof com.mrcrayfish.furniture.appliance.BlenderBlock))
+        {
+            fail("blender is not a blender block");
+            return;
+        }
+        if(!FurnitureBlockEntities.blenderType().isValid(block.defaultBlockState()))
+        {
+            fail("the blender block entity type does not accept the blender block");
+        }
+        if(com.mrcrayfish.furniture.appliance.BlenderRecipes.recipes().isEmpty())
+        {
+            fail("no blender recipes were loaded");
+            return;
+        }
+        var blender = new com.mrcrayfish.furniture.appliance.BlenderBlockEntity(BlockPos.ZERO, block.defaultBlockState());
+        if(blender.items().size() != com.mrcrayfish.furniture.appliance.BlenderBlockEntity.INGREDIENTS)
+        {
+            fail("the blender has " + blender.items().size() + " ingredient slots");
+        }
+        var recipe = com.mrcrayfish.furniture.appliance.BlenderRecipes.recipes().get(0);
+        for(Item ingredient : recipe.ingredients())
+        {
+            if(!blender.addIngredient(new ItemStack(ingredient)))
+            {
+                fail("the blender refused " + BuiltInRegistries.ITEM.getKey(ingredient));
+            }
+        }
+        if(!blender.startBlending())
+        {
+            fail("the blender refused to blend a known recipe");
+        }
+        ItemStack drink = com.mrcrayfish.furniture.appliance.BlenderBlock.createDrink(blender);
+        if(drink.isEmpty() || drink.get(net.minecraft.core.component.DataComponents.FOOD) == null)
+        {
+            fail("the blender drink has no food component");
+        }
+    }
+
+    /** Checks that the shipped MineBay catalogue only names registered items. */
+    private static void checkMineBay()
+    {
+        if(com.mrcrayfish.furniture.shop.MineBay.entries().isEmpty())
+        {
+            fail("the MineBay catalogue is empty");
+        }
+        if(com.mrcrayfish.furniture.shop.MineBay.currencyItem() == Items.AIR)
+        {
+            fail("the MineBay currency item is missing");
+        }
+        for(var entry : com.mrcrayfish.furniture.shop.MineBay.entries())
+        {
+            if(entry.price() <= 0 || entry.count() <= 0)
+            {
+                fail("invalid MineBay entry for " + BuiltInRegistries.ITEM.getKey(entry.item()));
             }
         }
     }

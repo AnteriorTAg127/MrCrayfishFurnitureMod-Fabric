@@ -22,6 +22,9 @@ public final class FurnitureBlockEntities
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.LightSwitchBlockEntity> lightSwitch;
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.OvenBlockEntity> oven;
     private static BlockEntityType<com.mrcrayfish.furniture.appliance.WashBlockEntity> wash;
+    private static BlockEntityType<com.mrcrayfish.furniture.appliance.StereoBlockEntity> stereo;
+    private static BlockEntityType<com.mrcrayfish.furniture.appliance.BlenderBlockEntity> blender;
+    private static BlockEntityType<com.mrcrayfish.furniture.appliance.TvBlockEntity> tv;
 
     public static void register(Iterable<Block> storageBlocks)
     {
@@ -76,6 +79,63 @@ public final class FurnitureBlockEntities
         oven = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
                 ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
                 new BlockEntityType<>((pos, state) -> new com.mrcrayfish.furniture.appliance.OvenBlockEntity(pos, state), validBlocks));
+    }
+
+    public static void registerStereo(Iterable<Block> stereoBlocks)
+    {
+        Set<Block> validBlocks = new LinkedHashSet<>();
+        stereoBlocks.forEach(validBlocks::add);
+        Identifier id = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "stereo");
+        stereo = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+                ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
+                new BlockEntityType<>(com.mrcrayfish.furniture.appliance.StereoBlockEntity::new, validBlocks));
+    }
+
+    public static BlockEntityType<com.mrcrayfish.furniture.appliance.StereoBlockEntity> stereoType()
+    {
+        if(stereo == null)
+        {
+            throw new IllegalStateException("The stereo block entity type is not registered yet");
+        }
+        return stereo;
+    }
+
+    public static void registerBlender(Iterable<Block> blenderBlocks)
+    {
+        Set<Block> validBlocks = new LinkedHashSet<>();
+        blenderBlocks.forEach(validBlocks::add);
+        Identifier id = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "blender");
+        blender = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+                ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
+                new BlockEntityType<>(com.mrcrayfish.furniture.appliance.BlenderBlockEntity::new, validBlocks));
+    }
+
+    public static BlockEntityType<com.mrcrayfish.furniture.appliance.BlenderBlockEntity> blenderType()
+    {
+        if(blender == null)
+        {
+            throw new IllegalStateException("The blender block entity type is not registered yet");
+        }
+        return blender;
+    }
+
+    public static void registerTv(Iterable<Block> tvBlocks)
+    {
+        Set<Block> validBlocks = new LinkedHashSet<>();
+        tvBlocks.forEach(validBlocks::add);
+        Identifier id = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "tv");
+        tv = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+                ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
+                new BlockEntityType<>(com.mrcrayfish.furniture.appliance.TvBlockEntity::new, validBlocks));
+    }
+
+    public static BlockEntityType<com.mrcrayfish.furniture.appliance.TvBlockEntity> tvType()
+    {
+        if(tv == null)
+        {
+            throw new IllegalStateException("The television block entity type is not registered yet");
+        }
+        return tv;
     }
 
     public static BlockEntityType<com.mrcrayfish.furniture.appliance.WashBlockEntity> washType()

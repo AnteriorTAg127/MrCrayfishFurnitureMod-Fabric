@@ -90,3 +90,19 @@ content (state counts, shapes, items, loot tables, recipes, block entity wiring,
 `tools/itest/run.sh` boots a dedicated server with the `tools/itest/cfmtest` data pack, which places a
 toaster, a cabinet and a fire alarm, waits 300 ticks and asserts the results in the server log
 (toast popped out with the right id, inventory persisted, alarm ringing and lighting a redstone lamp).
+
+## Information screens without menu types
+
+`net.minecraft.client.gui.screens.MenuScreens.register` is private in 26.2, so a mod that wants its own
+menu screen needs an access widener. The 1.12 guis of this mod (MineBay, the television value editor,
+the stereo) only show text and buttons, so the port avoids menus entirely:
+
+1. the block server side builds the panel contents and sends `cfm:open_panel` with a title, text lines
+   and one label per action;
+2. the client opens `PanelScreen`, which draws the card and the buttons in `extractRenderState`;
+3. pressing a button sends `cfm:panel_action` back with the button index and the server performs the
+   action (buy from MineBay, switch channel) and refreshes the panel.
+
+`Panels` (main source set) owns the text, `FurniturePayloads` the two payloads and their receivers.
+The catalogue lives in `data/cfm/minebay.json` and the blender recipes in `data/cfm/blender.json`, so a
+data pack can replace them without touching code.

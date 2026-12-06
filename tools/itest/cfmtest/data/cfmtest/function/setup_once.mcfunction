@@ -27,3 +27,8 @@ say CFMTEST_LIGHT_SWITCH_SETUP
 setblock 9 -50 3 cfm:washing_machine[facing=north]
 data merge block 9 -50 3 {Items:[{Slot:0b,id:"minecraft:leather_boots",count:1},{Slot:4b,id:"cfm:item_soap_water",count:1}],Washing:1b,TimeRemaining:5000,Progress:0}
 say CFMTEST_WASH_SETUP
+
+# blender with a known smoothie recipe, blending from the first tick
+setblock 12 -50 3 cfm:blender[facing=north]
+data merge block 12 -50 3 {Blending:1b,Progress:0,Item0:{id:"minecraft:apple",count:1},Item1:{id:"minecraft:carrot",count:1},Item2:{id:"minecraft:melon_slice",count:1}}
+say CFMTEST_BLENDER_PLACED

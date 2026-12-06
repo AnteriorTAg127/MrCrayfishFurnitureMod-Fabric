@@ -336,6 +336,18 @@ def fill_missing_names(mapped):
         mapped[key] = name or title_case(item_id)
 
 
+GUI_KEYS = {
+    "gui.cfm.close": "Close",
+    "gui.cfm.minebay.title": "MineBay",
+    "gui.cfm.minebay.balance": "Coins: %s",
+    "gui.cfm.minebay.empty": "The catalogue is empty",
+    "gui.cfm.minebay.poor": "Not enough coins",
+    "gui.cfm.minebay.bought": "Bought %s x%s",
+    "gui.cfm.tv.title": "Television",
+    "gui.cfm.tv.channel": "Channel: %s",
+}
+
+
 def convert_lang():
     outdir = os.path.join(OUT, "assets", "cfm", "lang")
     os.makedirs(outdir, exist_ok=True)
@@ -361,6 +373,7 @@ def convert_lang():
         if locale == "en_us":
             mapped.setdefault("itemGroup.cfm.furniture", "MrCrayfish's Furniture Mod")
             fill_missing_names(mapped)
+            mapped.update(GUI_KEYS)
         with open(os.path.join(outdir, locale + ".json"), "w", encoding="utf-8") as fh:
             json.dump(mapped, fh, indent=2, ensure_ascii=False, sort_keys=True)
             fh.write("\n")
