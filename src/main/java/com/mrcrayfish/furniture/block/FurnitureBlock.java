@@ -1,14 +1,21 @@
 package com.mrcrayfish.furniture.block;
 
 import com.mrcrayfish.furniture.data.FurnitureData;
+import com.mrcrayfish.furniture.sound.FurnitureSounds;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.InsideBlockEffectApplier;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.Property;
+import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -244,6 +251,44 @@ public class FurnitureBlock extends Block
     protected VoxelShape getInteractionShape(BlockState state, BlockGetter level, BlockPos pos)
     {
         return this.shapeCache.getOrDefault(state, Shapes.block());
+    }
+
+    /**
+     * Applies the entity effects some furniture has in the original mod: the trampoline bounces
+     * falling entities, the fire pit sets them on fire and the electric fence hurts them.
+     */
+    @Override
+    protected void entityInside(BlockState state, Level level, BlockPos pos, Entity entity, InsideBlockEffectApplier effectApplier, boolean isPrecise)
+    {
+        String id = this.definition.id();
+        if(id.contains("trampoline"))
+        {
+            Vec3 movement = entity.getDeltaMovement();
+            if(movement.y < -0.08D)
+            {
+                double bounce = Math.min(-movement.y * 0.85D, 1.2D);
+                entity.setDeltaMovement(movement.x * 0.9D, bounce, movement.z * 0.9D);
+                entity.hurtMarked = true;
+                if(!level.isClientSide())
+                {
+                    level.playSound(null, pos, FurnitureSounds.get("bounce"), SoundSource.BLOCKS, 0.6F, 1.0F);
+                }
+            }
+        }
+        else if(id.equals("fire_pit_on"))
+        {
+            if(!level.isClientSide())
+            {
+                entity.igniteForSeconds(3.0F);
+            }
+        }
+        else if(id.contains("electric_fence"))
+        {
+            if(!level.isClientSide() && level.getGameTime() % 20L == 0L && level instanceof ServerLevel serverLevel)
+            {
+                entity.hurtServer(serverLevel, level.damageSources().lightningBolt(), 2.0F);
+            }
+        }
     }
 
     @Override
