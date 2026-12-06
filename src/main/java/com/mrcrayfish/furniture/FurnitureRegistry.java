@@ -3,6 +3,7 @@ package com.mrcrayfish.furniture;
 import com.mrcrayfish.furniture.block.FurnitureBlock;
 import com.mrcrayfish.furniture.block.InteractiveFurnitureBlock;
 import com.mrcrayfish.furniture.data.FurnitureData;
+import com.mrcrayfish.furniture.item.FurnitureItems;
 import com.mrcrayfish.furniture.storage.FurnitureBlockEntities;
 import com.mrcrayfish.furniture.storage.FurnitureStorage;
 import com.mrcrayfish.furniture.storage.StorageFurnitureBlock;
@@ -85,8 +86,9 @@ public final class FurnitureRegistry
                 continue;
             }
             Identifier identifier = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, id);
-            Item item = new Item(new Item.Properties()
-                    .setId(ResourceKey.create(Registries.ITEM, identifier)));
+            Item.Properties properties = new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, identifier));
+            Item item = FurnitureItems.create(id, properties, ITEMS.get("item_cup"));
             Registry.register(BuiltInRegistries.ITEM, identifier, item);
             ITEMS.put(id, item);
         }

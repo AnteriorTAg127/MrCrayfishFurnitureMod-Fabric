@@ -30,7 +30,8 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Runtime self test (states, shapes, items, loot tables, recipes, containers) | done |
 | Block-specific simulation (oven cooking, toaster timer, dishwasher cycles, TV, computer) | pending |
 | Custom block entity renderers for items held by furniture | pending |
-| Items (hammer, knife, soap, drinks, packages, …) — registered, no behaviour yet | partial |
+| Tool and food items (hammer rotates furniture, knife is a sword, meals carry food components, drinks consume into a cup) | done |
+| Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
 
 ## How the conversion works
 
@@ -41,6 +42,7 @@ upstream 1.12.2 resources by the scripts in `tools/`:
 python3 tools/convert_assets.py        # blockstates, models, textures, shapes, loot tables
 python3 tools/convert_recipes_lang.py  # recipes and lang files
 python3 tools/convert_sounds.py        # sounds.json, ogg files and subtitles
+python3 tools/convert_tags.py          # mineable/needs_stone_tool block tags
 python3 tools/validate_assets.py       # consistency checks (coverage, models, textures)
 ```
 

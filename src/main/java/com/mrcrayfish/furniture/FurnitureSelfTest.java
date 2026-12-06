@@ -7,6 +7,7 @@ import com.mrcrayfish.furniture.storage.FurnitureStorage;
 import net.minecraft.world.level.block.EntityBlock;
 import com.mrcrayfish.furniture.storage.StorageBlockEntity;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.item.Item;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -14,6 +15,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.loot.LootTable;
 import java.util.Map;
@@ -113,6 +115,7 @@ public final class FurnitureSelfTest
         }
 
         checkContainers();
+        checkItems();
 
         int seats = 0;
         for(String id : FurnitureRegistry.blocks().keySet())
@@ -174,6 +177,35 @@ public final class FurnitureSelfTest
         if(!storage.isEmpty())
         {
             fail("storage container did not clear its content");
+        }
+    }
+
+    /**
+     * Verifies the item factory produced the expected item classes and data components.
+     */
+    private static void checkItems()
+    {
+        Item hammer = FurnitureRegistry.items().get("item_hammer");
+        if(!(hammer instanceof com.mrcrayfish.furniture.item.HammerItem))
+        {
+            fail("item_hammer is not a HammerItem");
+        }
+        if(!new net.minecraft.world.item.ItemStack(hammer).isDamageableItem())
+        {
+            fail("item_hammer is not damageable");
+        }
+        for(String food : new String[]{"item_toast", "item_flesh_cooked", "item_kebab_cooked", "item_sausage_cooked"})
+        {
+            Item item = FurnitureRegistry.items().get(food);
+            if(item == null || new net.minecraft.world.item.ItemStack(item).get(net.minecraft.core.component.DataComponents.FOOD) == null)
+            {
+                fail("food component missing on " + food);
+            }
+        }
+        Item drink = FurnitureRegistry.items().get("item_drink");
+        if(drink == null || new net.minecraft.world.item.ItemStack(drink).get(net.minecraft.core.component.DataComponents.CONSUMABLE) == null)
+        {
+            fail("item_drink is not consumable");
         }
     }
 
