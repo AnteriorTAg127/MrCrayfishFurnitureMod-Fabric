@@ -37,10 +37,31 @@ if [ -z "${GRADLE_USER_HOME:-}" ] && [ -d "$PWD/../gradle-home" ]; then
     export GRADLE_USER_HOME="$PWD/../gradle-home"
 fi
 
-# The world has to exist before a data pack can be installed into it.
-if [ ! -d run/world ]; then
+# The world has to exist before a data pack can be installed into it. Start the server in the
+# background, wait until it wrote level.dat and stop it again instead of burning the whole timeout.
+if [ ! -f run/world/level.dat ]; then
     echo "creating the test world (first start)"
-    timeout "$TIMEOUT" ./gradlew runServer --console=plain >/dev/null 2>&1 || true
+    BOOT_LOG="${LOG%.log}-bootstrap.log"
+    ./gradlew runServer --console=plain >"$BOOT_LOG" 2>&1 &
+    boot_pid=$!
+    for _ in $(seq 1 300); do
+        if [ -f run/world/level.dat ]; then
+            break
+        fi
+        if ! kill -0 "$boot_pid" 2>/dev/null; then
+            break
+        fi
+        sleep 1
+    done
+    sleep 5
+    kill "$boot_pid" 2>/dev/null || true
+    pkill -f "devlaunchinjector" 2>/dev/null || true
+    wait "$boot_pid" 2>/dev/null || true
+    if [ ! -f run/world/level.dat ]; then
+        echo "integration test FAILED: could not create the test world, see $BOOT_LOG"
+        tail -20 "$BOOT_LOG" || true
+        exit 1
+    fi
 fi
 
 rm -rf run/world/datapacks/cfmtest
@@ -48,7 +69,21 @@ mkdir -p run/world/datapacks
 cp -r tools/itest/cfmtest run/world/datapacks/cfmtest
 
 echo "running the integration test, server log: $LOG"
-timeout "$TIMEOUT" ./gradlew runServer --console=plain >"$LOG" 2>&1 || true
+./gradlew runServer --console=plain >"$LOG" 2>&1 &
+server_pid=$!
+for _ in $(seq 1 "$TIMEOUT"); do
+    if grep -q "CFMTEST_DONE\|Self test reported" "$LOG" 2>/dev/null; then
+        break
+    fi
+    if ! kill -0 "$server_pid" 2>/dev/null; then
+        break
+    fi
+    sleep 1
+done
+sleep 2
+kill "$server_pid" 2>/dev/null || true
+pkill -f "devlaunchinjector" 2>/dev/null || true
+wait "$server_pid" 2>/dev/null || true
 
 if grep -q "CFMTEST_FAIL" "$LOG"; then
     echo "integration test FAILED"
