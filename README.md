@@ -29,8 +29,8 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Sound effects (28 `sounds.json` events, ogg files, subtitles) | done |
 | Runtime self test (states, shapes, items, loot tables, recipes, containers) | done |
 | Washing machine and dishwasher (soapy water bucket, five thousand tick wash, cycle sound, comparator) | done |
-| Remaining appliance simulation (blender, TV, computer, stereo) | pending |
-| Custom block entity renderers for items held by furniture | pending |
+| Appliance simulation (blender, television, computer, stereo) | done |
+| Custom block entity renderers for items held by furniture | pending — 26.2 renders through `BlockEntityRenderState` plus `SubmitNodeCollector`; without a display in this environment there is no way to check the result, so it is left for a client verified pass |
 | Tool and food items (hammer rotates furniture, knife is a sword, meals carry food components, drinks consume into a cup) | done |
 | Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
 | Toaster (inserts bread slices, toasts for 200 ticks, pops out toast, comparator output) | done |
