@@ -1,114 +1,254 @@
 {
-  "door_bell": {
-    "subtitle": "cfm.subtitle.door_bell",
-    "sounds": [{"name": "cfm:door_bell", "stream": false}]
-  },
-  "fire_alarm": {
-    "subtitle": "cfm.subtitle.fire_alarm",
-    "sounds": [{"name": "cfm:fire_alarm", "stream": false}]
-  },
-  "white_noise": {
-    "subtitle": "cfm.subtitle.white_noise",
-    "sounds": [{"name": "cfm:white_noise", "stream": false}]
-  },
-  "zap": {
-    "subtitle": "cfm.subtitle.zap",
-    "sounds": [{"name": "cfm:zap", "stream": false}]
-  },
-  "flush": {
-    "subtitle": "cfm.subtitle.flush",
-    "sounds": [{"name": "cfm:flush", "stream": false}]
-  },
-  "shower": {
-    "subtitle": "cfm.subtitle.shower",
-    "sounds": [{"name": "cfm:shower", "stream": false}]
+  "bin_close": {
+    "sounds": [
+      {
+        "name": "cfm:bin_close",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.bin_close"
   },
   "bin_open": {
-    "subtitle": "cfm.subtitle.bin_open",
-    "sounds": [{"name": "cfm:bin_open", "stream": false}]
-  },
-  "bin_close": {
-    "subtitle": "cfm.subtitle.bin_close",
-    "sounds": [{"name": "cfm:bin_close", "stream": false}]
-  },
-  "tap": {
-    "subtitle": "cfm.subtitle.tap",
-    "sounds": [{"name": "cfm:tap", "stream": false}]
-  },
-  "cabinet_close": {
-    "subtitle": "cfm.subtitle.cabinet_close",
-    "sounds": [{"name": "cfm:cabinet_close", "stream": false}]
-  },
-  "cabinet_open": {
-    "subtitle": "cfm.subtitle.cabinet_open",
-    "sounds": [{"name": "cfm:cabinet_open", "stream": false}]
-  },
-  "fart_1": {
-    "subtitle": "cfm.subtitle.fart_1",
-    "sounds": [{"name": "cfm:fart_1", "stream": false}]
-  },
-  "fart_2": {
-    "subtitle": "cfm.subtitle.fart_2",
-    "sounds": [{"name": "cfm:fart_2", "stream": false}]
-  },
-  "fart_3": {
-    "subtitle": "cfm.subtitle.fart_3",
-    "sounds": [{"name": "cfm:fart_3", "stream": false}]
+    "sounds": [
+      {
+        "name": "cfm:bin_open",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.bin_open"
   },
   "blender": {
-    "subtitle": "cfm.subtitle.blender",
-    "sounds": [{"name": "cfm:blender", "stream": false}]
-  },
-  "dishwasher": {
-    "subtitle": "cfm.subtitle.dishwasher",
-    "sounds": [{"name": "cfm:dishwasher", "stream": false}]
-  },
-  "knife_chop": {
-    "subtitle": "cfm.subtitle.knife_chop",
-    "sounds": [{"name": "cfm:knife_chop", "stream": false}]
-  },
-  "microwave_running": {
-    "subtitle": "cfm.subtitle.microwave_running",
-    "sounds": [{"name": "cfm:microwave_running", "stream": false}]
-  },
-  "microwave_finish": {
-    "subtitle": "cfm.subtitle.microwave_finish",
-    "sounds": [{"name": "cfm:microwave_finish", "stream": false}]
-  },
-  "toaster_down": {
-    "subtitle": "cfm.subtitle.toaster_down",
-    "sounds": [{"name": "cfm:toaster_down", "stream": false}]
-  },
-  "toaster_up": {
-    "subtitle": "cfm.subtitle.toaster_up",
-    "sounds": [{"name": "cfm:toaster_up", "stream": false}]
-  },
-  "washing_machine": {
-    "subtitle": "cfm.subtitle.washing_machine",
-    "sounds": [{"name": "cfm:washing_machine", "stream": false}]
+    "sounds": [
+      {
+        "name": "cfm:blender",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.blender"
   },
   "boing": {
-    "subtitle": "cfm.subtitle.boing",
-    "sounds": [{"name": "cfm:boing", "stream": false}]
-  },
-  "sizzle": {
-    "subtitle": "cfm.subtitle.sizzle",
-    "sounds": [{"name": "cfm:sizzle", "stream": false}]
-  },
-  "light_switch": {
-    "subtitle": "cfm.subtitle.light_switch",
-    "sounds": [{"name": "cfm:light_switch", "stream": false}]
-  },
-  "sliding_door_open": {
-    "subtitle": "cfm.subtitle.sliding_door_open",
-    "sounds": [{"name": "cfm:sliding_door_open", "stream": false}]
-  },
-  "sliding_door_close": {
-    "subtitle": "cfm.subtitle.sliding_door_close",
-    "sounds": [{"name": "cfm:sliding_door_close", "stream": false}]
+    "sounds": [
+      {
+        "name": "cfm:boing",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.boing"
   },
   "bounce": {
-    "subtitle": "cfm.subtitle.bounce",
-    "sounds": [{"name": "cfm:bounce", "stream": false}]
+    "sounds": [
+      {
+        "name": "cfm:bounce",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.bounce"
+  },
+  "cabinet_close": {
+    "sounds": [
+      {
+        "name": "cfm:cabinet_close",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.cabinet_close"
+  },
+  "cabinet_open": {
+    "sounds": [
+      {
+        "name": "cfm:cabinet_open",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.cabinet_open"
+  },
+  "dishwasher": {
+    "sounds": [
+      {
+        "name": "cfm:dishwasher",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.dishwasher"
+  },
+  "door_bell": {
+    "sounds": [
+      {
+        "name": "cfm:door_bell",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.door_bell"
+  },
+  "fart_1": {
+    "sounds": [
+      {
+        "name": "cfm:fart_1",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.fart_1"
+  },
+  "fart_2": {
+    "sounds": [
+      {
+        "name": "cfm:fart_2",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.fart_2"
+  },
+  "fart_3": {
+    "sounds": [
+      {
+        "name": "cfm:fart_3",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.fart_3"
+  },
+  "fire_alarm": {
+    "sounds": [
+      {
+        "name": "cfm:fire_alarm",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.fire_alarm"
+  },
+  "flush": {
+    "sounds": [
+      {
+        "name": "cfm:flush",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.flush"
+  },
+  "knife_chop": {
+    "sounds": [
+      {
+        "name": "cfm:knife_chop",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.knife_chop"
+  },
+  "light_switch": {
+    "sounds": [
+      {
+        "name": "cfm:light_switch",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.light_switch"
+  },
+  "microwave_finish": {
+    "sounds": [
+      {
+        "name": "cfm:microwave_finish",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.microwave_finish"
+  },
+  "microwave_running": {
+    "sounds": [
+      {
+        "name": "cfm:microwave_running",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.microwave_running"
+  },
+  "shower": {
+    "sounds": [
+      {
+        "name": "cfm:shower",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.shower"
+  },
+  "sizzle": {
+    "sounds": [
+      {
+        "name": "cfm:sizzle",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.sizzle"
+  },
+  "sliding_door_close": {
+    "sounds": [
+      {
+        "name": "cfm:sliding_door_close",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.sliding_door_close"
+  },
+  "sliding_door_open": {
+    "sounds": [
+      {
+        "name": "cfm:sliding_door_open",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.sliding_door_open"
+  },
+  "tap": {
+    "sounds": [
+      {
+        "name": "cfm:tap",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.tap"
+  },
+  "toaster_down": {
+    "sounds": [
+      {
+        "name": "cfm:toaster_down",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.toaster_down"
+  },
+  "toaster_up": {
+    "sounds": [
+      {
+        "name": "cfm:toaster_up",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.toaster_up"
+  },
+  "washing_machine": {
+    "sounds": [
+      {
+        "name": "cfm:washing_machine",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.washing_machine"
+  },
+  "white_noise": {
+    "sounds": [
+      {
+        "name": "cfm:white_noise",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.white_noise"
+  },
+  "zap": {
+    "sounds": [
+      {
+        "name": "cfm:zap",
+        "stream": false
+      }
+    ],
+    "subtitle": "cfm.subtitle.zap"
   }
 }

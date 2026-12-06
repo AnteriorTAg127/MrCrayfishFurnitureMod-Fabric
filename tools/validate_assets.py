@@ -93,6 +93,24 @@ def texture_exists(ref):
     return True
 
 
+_VANILLA_MODELS = []
+
+
+def vanilla_models():
+    """Returns the model paths shipped in the vanilla client jar, when it is available."""
+    if _VANILLA_MODELS:
+        return _VANILLA_MODELS[0]
+    jar = find_minecraft_jar()
+    models = None
+    if jar:
+        prefix = "assets/minecraft/models/"
+        with zipfile.ZipFile(jar) as archive:
+            models = set(name[len(prefix):-5] for name in archive.namelist()
+                         if name.startswith(prefix) and name.endswith(".json"))
+    _VANILLA_MODELS.append(models)
+    return models
+
+
 def check_model(ref, state_file):
     if ref in checked_models:
         return
@@ -101,6 +119,13 @@ def check_model(ref, state_file):
     if not path:
         namespace, path = "minecraft", namespace
     if namespace != "cfm":
+        models = vanilla_models()
+        if models is not None:
+            key = path
+            if key.endswith(".json"):
+                key = key[:-5]
+            if key not in models:
+                problems.append("missing vanilla model %s referenced by %s" % (ref, state_file))
         return
     candidates = [os.path.join(MODELS, "block", path + ".json"), os.path.join(MODELS, path + ".json")]
     found = next((c for c in candidates if os.path.exists(c)), None)
@@ -109,6 +134,9 @@ def check_model(ref, state_file):
         return
     with open(found, encoding="utf-8") as fh:
         model = json.load(fh)
+    parent = model.get("parent")
+    if isinstance(parent, str):
+        check_model(parent, found)
     for key, value in (model.get("textures") or {}).items():
         if isinstance(value, str) and not value.startswith("#"):
             texture_exists(value)
@@ -189,6 +217,8 @@ def validate():
         if model:
             check_model(model, "items/" + name)
     validate_data_files(blocks, data, vanilla_ids(find_minecraft_jar()) if find_minecraft_jar() else None)
+    validate_translations(blocks, data)
+    validate_sounds()
 
     print("checked %d blockstates, %d models, %d textures" % (len(state_files), len(checked_models), len(checked_textures)))
     if problems:
@@ -238,6 +268,47 @@ def validate_data_files(blocks, data, vanilla):
         result = (recipe.get("result") or {}).get("id")
         if result not in known_items:
             problems.append("%s: unknown result %s" % (name, result))
+
+
+def validate_translations(blocks, data):
+    """Checks that every block and item has an English name and every sound event a subtitle."""
+    path = os.path.join(ASSETS, "lang", "en_us.json")
+    with open(path, encoding="utf-8") as fh:
+        lang = json.load(fh)
+    for block_id in sorted(blocks):
+        if "block.cfm." + block_id not in lang:
+            problems.append("no en_us name for block " + block_id)
+    for item_id in sorted(data["items"]):
+        if "item.cfm." + item_id not in lang:
+            problems.append("no en_us name for item " + item_id)
+    sounds_path = os.path.join(ASSETS, "sounds.json")
+    with open(sounds_path, encoding="utf-8") as fh:
+        sounds = json.load(fh)
+    for event, definition in sorted(sounds.items()):
+        subtitle = definition.get("subtitle")
+        if not subtitle:
+            problems.append("sound event %s has no subtitle" % event)
+        elif subtitle not in lang:
+            problems.append("sound event %s uses unknown subtitle %s" % (event, subtitle))
+
+
+def validate_sounds():
+    """Checks that every sound event points at an existing ogg file."""
+    sounds_path = os.path.join(ASSETS, "sounds.json")
+    with open(sounds_path, encoding="utf-8") as fh:
+        sounds = json.load(fh)
+    for event, definition in sorted(sounds.items()):
+        for entry in definition.get("sounds") or []:
+            name = entry.get("name") if isinstance(entry, dict) else entry
+            if not isinstance(name, str):
+                problems.append("sound event %s has an unsupported entry" % event)
+                continue
+            namespace, _, sound_path = name.partition(":")
+            if namespace != "cfm":
+                continue
+            full = os.path.join(ASSETS, "sounds", sound_path + ".ogg")
+            if not os.path.exists(full):
+                problems.append("sound event %s points at missing %s" % (event, name))
 
 
 if __name__ == "__main__":

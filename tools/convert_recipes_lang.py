@@ -242,6 +242,100 @@ def read_lang(path):
     return raw.decode("utf-8", errors="replace")
 
 
+COLOUR_NAMES = ["White", "Orange", "Magenta", "Light Blue", "Yellow", "Lime", "Pink", "Gray",
+                "Light Gray", "Cyan", "Purple", "Blue", "Brown", "Green", "Red", "Black"]
+
+# Items whose 1.12 registry name differs from the generated id, or which never had a name at all.
+ITEM_NAMES = {
+    "item_drink": "Drink",
+    "item_money": "Money",
+    "item_hey": "Hey",
+    "item_crayfish": "Crayfish",
+    "item_envelope_signed": "Signed Envelope",
+    "item_package_signed": "Signed Package",
+    "hey": "Hey",
+    "drink": "Drink",
+    "modern_bed": "Modern Bed",
+    "thin_fence": "Thin Fence",
+    "thin_gate": "Thin Gate",
+    "upgraded_fence": "Upgraded Fence",
+    "upgraded_gate": "Upgraded Gate",
+    "ceiling_fan_fans": "Ceiling Fan Blades",
+}
+
+STRIPPED_SUFFIXES = ["_powered", "_open", "_closed", "_top", "_bottom", "_fans", "_plank"]
+
+
+def title_case(identifier):
+    return " ".join(word.capitalize() for word in identifier.split("_"))
+
+
+def strip_colour(value):
+    for colour in COLOUR_NAMES:
+        if value.startswith(colour + " "):
+            return value[len(colour) + 1:]
+    return value
+
+
+def family_name(mapped, block_id):
+    """Names a collapsed colour family after its white variant, or after a sibling suffix."""
+    candidates = [key for key in mapped if key.startswith("block.cfm." + block_id + "_")]
+    if candidates:
+        candidates.sort(key=lambda key: (not key.endswith("_white"), key))
+        return strip_colour(mapped[candidates[0]])
+    for suffix in STRIPPED_SUFFIXES:
+        base = block_id[:-len(suffix)] if block_id.endswith(suffix) else None
+        if base and "block.cfm." + base in mapped:
+            return mapped["block.cfm." + base]
+        if base:
+            parent = family_name(mapped, base)
+            if parent:
+                return parent
+    return None
+
+
+def fill_missing_names(mapped):
+    """Adds an English name for every generated block and item that has none."""
+    data_path = os.path.join(OUT, "data", "cfm", "furniture.json")
+    if not os.path.exists(data_path):
+        return
+    with open(data_path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    for block in data["blocks"]:
+        block_id = block["id"]
+        key = "block.cfm." + block_id
+        if key in mapped:
+            continue
+        name = family_name(mapped, block_id)
+        if name is None and "item.cfm.item_" + block_id in mapped:
+            name = mapped["item.cfm.item_" + block_id]
+        mapped[key] = name or title_case(block_id)
+    sounds_path = os.path.join(OUT, "assets", "cfm", "sounds.json")
+    if os.path.exists(sounds_path):
+        with open(sounds_path, encoding="utf-8") as fh:
+            sounds = json.load(fh)
+        for event, definition in sounds.items():
+            key = definition.get("subtitle") or ("cfm.subtitle." + event)
+            if key not in mapped:
+                mapped[key] = title_case(event)
+            definition["subtitle"] = key
+        with open(sounds_path, "w", encoding="utf-8") as fh:
+            json.dump(sounds, fh, indent=2, ensure_ascii=False, sort_keys=True)
+            fh.write("\n")
+    for item_id in data["items"]:
+        key = "item.cfm." + item_id
+        if key in mapped:
+            continue
+        name = ITEM_NAMES.get(item_id)
+        if name is None and "item.cfm.item_" + item_id in mapped:
+            name = mapped["item.cfm.item_" + item_id]
+        if name is None and "block.cfm." + item_id in mapped:
+            name = mapped["block.cfm." + item_id]
+        if name is None and item_id.endswith("_signed") and "item.cfm." + item_id[:-7] in mapped:
+            name = mapped["item.cfm." + item_id[:-7]] + " (Signed)"
+        mapped[key] = name or title_case(item_id)
+
+
 def convert_lang():
     outdir = os.path.join(OUT, "assets", "cfm", "lang")
     os.makedirs(outdir, exist_ok=True)
@@ -266,6 +360,7 @@ def convert_lang():
                 mapped[key] = value
         if locale == "en_us":
             mapped.setdefault("itemGroup.cfm.furniture", "MrCrayfish's Furniture Mod")
+            fill_missing_names(mapped)
         with open(os.path.join(outdir, locale + ".json"), "w", encoding="utf-8") as fh:
             json.dump(mapped, fh, indent=2, ensure_ascii=False, sort_keys=True)
             fh.write("\n")
