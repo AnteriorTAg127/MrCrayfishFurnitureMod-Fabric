@@ -95,10 +95,9 @@ directory (`org.gradle.java.home` and `GRADLE_USER_HOME`), which keeps the host 
 * Blocks whose 1.12 models relied on Forge-only `submodel` entries (e.g. `castle_netting`) fall back to a
   simple cube model.
 * Storage blocks, the toaster, the oven, the grill, the microwave, sitting, toggles, dyeing and the
-  trampoline/fire pit/electric fence effects are implemented. The remaining appliance GUIs (blender, TV, computer,
-  machine, blender, TV, computer, stereo) and the client side rendering of items held by furniture are
-  still missing; 1.12 fed those GUIs from recipe files generated at runtime, so their defaults were
-  empty anyway.
+  trampoline/fire pit/electric fence effects are implemented. The remaining appliance GUIs (blender, TV,
+  computer, stereo) and the client side rendering of items held by furniture are still missing; 1.12 fed
+  those GUIs from recipe files generated at runtime, so their defaults were empty anyway.
 
 ## Credits
 
