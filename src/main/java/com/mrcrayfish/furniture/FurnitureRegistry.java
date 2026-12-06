@@ -52,7 +52,11 @@ public final class FurnitureRegistry
             BlockBehaviour.Properties properties = createProperties(id)
                     .setId(ResourceKey.create(Registries.BLOCK, identifier));
             FurnitureBlock block;
-            if(FurnitureStorage.isStorage(id))
+            if(id.equals("toaster"))
+            {
+                block = FurnitureBlock.construct(definition, properties, com.mrcrayfish.furniture.appliance.ToasterBlock::new);
+            }
+            else if(FurnitureStorage.isStorage(id))
             {
                 block = StorageFurnitureBlock.create(definition, properties, FurnitureStorage.rows(id));
             }
@@ -93,6 +97,10 @@ public final class FurnitureRegistry
             ITEMS.put(id, item);
         }
         InteractiveFurnitureBlock.buildTogglePartners(BLOCKS.keySet());
+        FurnitureBlockEntities.registerToaster(BLOCKS.entrySet().stream()
+                .filter(entry -> entry.getValue() instanceof com.mrcrayfish.furniture.appliance.ToasterBlock)
+                .map(Map.Entry::getValue)
+                .toList());
         FurnitureBlockEntities.register(BLOCKS.entrySet().stream()
                 .filter(entry -> entry.getValue() instanceof StorageFurnitureBlock)
                 .map(Map.Entry::getValue)

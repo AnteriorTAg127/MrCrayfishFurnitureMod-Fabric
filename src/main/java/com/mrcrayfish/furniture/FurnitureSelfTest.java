@@ -98,7 +98,7 @@ public final class FurnitureSelfTest
         int storage = 0;
         for(Map.Entry<String, Block> entry : FurnitureRegistry.blocks().entrySet())
         {
-            boolean expected = FurnitureStorage.isStorage(entry.getKey());
+            boolean expected = FurnitureStorage.isStorage(entry.getKey()) || entry.getKey().equals("toaster");
             boolean actual = entry.getValue() instanceof EntityBlock;
             if(expected != actual)
             {
@@ -108,7 +108,7 @@ public final class FurnitureSelfTest
             {
                 storage++;
             }
-            if(expected && FurnitureBlockEntities.storageType().isValid(entry.getValue().defaultBlockState()) == false)
+            if(FurnitureStorage.isStorage(entry.getKey()) && !FurnitureBlockEntities.storageType().isValid(entry.getValue().defaultBlockState()))
             {
                 fail("block entity type does not accept " + entry.getKey());
             }
@@ -116,6 +116,7 @@ public final class FurnitureSelfTest
 
         checkContainers();
         checkItems();
+        checkToaster();
 
         int seats = 0;
         for(String id : FurnitureRegistry.blocks().keySet())
@@ -206,6 +207,44 @@ public final class FurnitureSelfTest
         if(drink == null || new net.minecraft.world.item.ItemStack(drink).get(net.minecraft.core.component.DataComponents.CONSUMABLE) == null)
         {
             fail("item_drink is not consumable");
+        }
+    }
+
+    /**
+     * Verifies the toaster block entity type accepts the toaster block and toasts a bread slice.
+     */
+    private static void checkToaster()
+    {
+        Block toasterBlock = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "toaster"));
+        if(toasterBlock == null || !(toasterBlock instanceof EntityBlock))
+        {
+            fail("toaster block is missing its block entity");
+            return;
+        }
+        if(!com.mrcrayfish.furniture.storage.FurnitureBlockEntities.toasterType().isValid(toasterBlock.defaultBlockState()))
+        {
+            fail("toaster block entity type does not accept the toaster block");
+        }
+        com.mrcrayfish.furniture.appliance.ToasterBlockEntity toaster = new com.mrcrayfish.furniture.appliance.ToasterBlockEntity(
+                com.mrcrayfish.furniture.storage.FurnitureBlockEntities.toasterType(), net.minecraft.core.BlockPos.ZERO, toasterBlock.defaultBlockState());
+        Item bread = FurnitureRegistry.items().get("item_bread_slice");
+        if(toaster.getContainerSize() != 2 || !toaster.addSlice(new net.minecraft.world.item.ItemStack(bread, 1)))
+        {
+            fail("toaster does not accept a bread slice");
+        }
+        if(toaster.isToasting())
+        {
+            fail("toaster started toasting without being asked to");
+        }
+        toaster.startToasting();
+        if(!toaster.isToasting() || toaster.comparatorOutput() != 1)
+        {
+            fail("toaster did not enter the toasting state");
+        }
+        net.minecraft.world.item.ItemStack removed = toaster.removeSlice();
+        if(removed.isEmpty() || removed.getItem() != bread)
+        {
+            fail("toaster did not return the inserted bread slice");
         }
     }
 

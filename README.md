@@ -32,6 +32,8 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 | Custom block entity renderers for items held by furniture | pending |
 | Tool and food items (hammer rotates furniture, knife is a sword, meals carry food components, drinks consume into a cup) | done |
 | Block tags (`mineable/axe` 166 blocks, `mineable/pickaxe` 50 blocks, `needs_stone_tool`) | done |
+| Toaster (inserts bread slices, toasts for 200 ticks, pops out toast, comparator output) | done |
+| Trampoline bounce, fire pit ignition, electric fence damage | done |
 
 ## How the conversion works
 

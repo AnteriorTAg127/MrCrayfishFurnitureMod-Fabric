@@ -18,6 +18,7 @@ import java.util.Set;
 public final class FurnitureBlockEntities
 {
     private static BlockEntityType<StorageBlockEntity> storage;
+    private static BlockEntityType<com.mrcrayfish.furniture.appliance.ToasterBlockEntity> toaster;
 
     public static void register(Iterable<Block> storageBlocks)
     {
@@ -27,6 +28,26 @@ public final class FurnitureBlockEntities
         storage = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
                 ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
                 new BlockEntityType<>(StorageBlockEntity::create, validBlocks));
+    }
+
+    /** Registers the toaster block entity type for the blocks that were passed in. */
+    public static void registerToaster(Iterable<Block> toasterBlocks)
+    {
+        Set<Block> validBlocks = new LinkedHashSet<>();
+        toasterBlocks.forEach(validBlocks::add);
+        Identifier id = Identifier.fromNamespaceAndPath(FurnitureMod.MOD_ID, "toaster");
+        toaster = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,
+                ResourceKey.create(Registries.BLOCK_ENTITY_TYPE, id),
+                new BlockEntityType<>((pos, state) -> new com.mrcrayfish.furniture.appliance.ToasterBlockEntity(toasterType(), pos, state), validBlocks));
+    }
+
+    public static BlockEntityType<com.mrcrayfish.furniture.appliance.ToasterBlockEntity> toasterType()
+    {
+        if(toaster == null)
+        {
+            throw new IllegalStateException("Toaster block entity type has not been registered yet");
+        }
+        return toaster;
     }
 
     public static BlockEntityType<StorageBlockEntity> storageType()
