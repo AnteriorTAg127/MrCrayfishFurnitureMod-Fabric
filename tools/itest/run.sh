@@ -19,6 +19,10 @@ if [ -n "${JAVA_HOME:-}" ]; then
     export PATH="$JAVA_HOME/bin:$PATH"
 fi
 
+# The dev server refuses to start until the EULA is accepted.
+mkdir -p run
+printf 'eula=true\n' > run/eula.txt
+
 # The world has to exist before a data pack can be installed into it.
 if [ ! -d run/world ]; then
     echo "creating the test world (first start)"
