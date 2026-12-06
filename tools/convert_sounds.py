@@ -2,9 +2,12 @@
 """Port the 1.12.2 sound assets of MrCrayfish's Furniture Mod to the 26.2 layout.
 
 Inputs (read only):
-    /home/baifeng/dsh/java/upstream-1.12.2/src/main/resources/assets/cfm/sounds.json
-    /home/baifeng/dsh/java/upstream-1.12.2/src/main/resources/assets/cfm/sounds/**.ogg
-    /home/baifeng/dsh/java/upstream-1.12.2/src/main/resources/assets/cfm/lang/en_us.lang
+    <upstream>/src/main/resources/assets/cfm/sounds.json
+    <upstream>/src/main/resources/assets/cfm/sounds/**.ogg
+    <upstream>/src/main/resources/assets/cfm/lang/en_us.lang
+
+<upstream> defaults to the sibling checkout ../upstream-1.12.2 and can be overridden with
+the CFM_UPSTREAM environment variable.
 
 Outputs:
     src/main/resources/assets/cfm/sounds.json       modern sound event registry
@@ -35,9 +38,11 @@ import json
 import shutil
 from pathlib import Path
 
-ROOT = Path("/home/baifeng/dsh/java")
-UPSTREAM_ASSETS = ROOT / "upstream-1.12.2/src/main/resources/assets/cfm"
-PROJECT = ROOT / "MrCrayfishFurnitureMod"
+import os
+
+PROJECT = Path(__file__).resolve().parent.parent
+UPSTREAM_ROOT = Path(os.environ.get("CFM_UPSTREAM") or (PROJECT.parent / "upstream-1.12.2"))
+UPSTREAM_ASSETS = UPSTREAM_ROOT / "src/main/resources/assets/cfm"
 PROJECT_ASSETS = PROJECT / "src/main/resources/assets/cfm"
 SOUNDS_JAVA = PROJECT / "src/main/java/com/mrcrayfish/furniture/sound/FurnitureSounds.java"
 

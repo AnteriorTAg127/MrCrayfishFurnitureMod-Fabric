@@ -42,6 +42,9 @@ This is an in-progress port. The current build targets a data-driven reconstruct
 Everything under `src/main/resources/assets/cfm` and `src/main/resources/data/cfm` is generated from the
 upstream 1.12.2 resources by the scripts in `tools/`:
 
+The generators read the original 1.12.2 checkout from `../upstream-1.12.2` (override with the
+`CFM_UPSTREAM` environment variable) and only write inside this repository:
+
 ```bash
 python3 tools/convert_assets.py        # blockstates, models, textures, shapes, loot tables
 python3 tools/convert_recipes_lang.py  # recipes and lang files

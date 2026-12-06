@@ -3,9 +3,9 @@
 import json
 import shutil, os, glob, hashlib, shutil, itertools, math, sys, collections
 
-ROOT = "/home/baifeng/dsh/java"
-SRC = os.path.join(ROOT, "upstream-1.12.2/src/main/resources/assets/cfm")
-PROJ = os.path.join(ROOT, "MrCrayfishFurnitureMod")
+PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+UPSTREAM = os.environ.get("CFM_UPSTREAM") or os.path.join(os.path.dirname(PROJ), "upstream-1.12.2")
+SRC = os.path.join(UPSTREAM, "src/main/resources/assets/cfm")
 OUT_ASSETS = os.path.join(PROJ, "src/main/resources/assets/cfm")
 OUT_DATA = os.path.join(PROJ, "src/main/resources/data/cfm")
 
@@ -98,7 +98,8 @@ def load_vanilla_block_model(name):
     _vanilla_models[name] = merged
     return merged
 
-MCDATA = os.path.join(ROOT, "mc-src/client")
+# Optional unpacked vanilla resources (only the model JSONs are read, if present).
+MCDATA = os.environ.get("CFM_MC_DATA") or os.path.join(os.path.dirname(PROJ), "mc-src/client")
 
 def resolve_var(var, var_map, depth=0):
     if depth > 12:

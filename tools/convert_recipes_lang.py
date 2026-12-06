@@ -16,7 +16,8 @@ import os
 import glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = "/home/baifeng/dsh/java/upstream-1.12.2/src/main/resources/assets/cfm"
+UPSTREAM = os.environ.get("CFM_UPSTREAM") or os.path.join(HERE, "..", "..", "upstream-1.12.2")
+SRC = os.path.join(UPSTREAM, "src", "main", "resources", "assets", "cfm")
 OUT = os.path.join(HERE, "..", "src", "main", "resources")
 
 COLOURS = ["white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
